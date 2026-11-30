@@ -1,266 +1,215 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 
 public sealed class CharacterProgression
 {
-    private const long TEST_SILVER_AMOUNT = 1_000_000_000;
-    private readonly Func<bool> _save;
+    // 조회 표 콜백
     private readonly Func<string, CsvTable> _getTable;
+    // initializer
+    private readonly CharacterSaveInitializer _initializer;
+    // 스탯 Calculator
+    private readonly CharacterStatCalculator _statCalculator;
+    // 비용 표
+    private readonly CharacterGrowthCostTable _costTable;
+    // 성장 서비스
+    private readonly CharacterGrowthService _growthService;
+    // 장착정보
+    private readonly CharacterLoadout _loadout;
 
+    // 데이터
     public SaveLoadData Data { get; }
+    // 캐릭터목록
     public CsvTable Characters => _getTable("CharacterData");
+#if UNITY_EDITOR
+    // 테스트 장착된 캐릭터 ID
+    private int? _testEquippedCharacterId;
+    // 테스트 모드 활성화 여부
+    internal bool IsTestModeEnabled { get; private set; }
+    // 장착된 캐릭터 ID
+    public int EquippedCharacterId => _testEquippedCharacterId ?? Data.EquippedCharacterId;
+#else
+    // 테스트 모드 활성화 여부
+    internal bool IsTestModeEnabled => false;
+    // 장착된 캐릭터 ID
+    public int EquippedCharacterId => Data.EquippedCharacterId;
+#endif
 
+    /// <summary>
+    /// 캐릭터 성장 초기화
+    /// </summary>
+    /// <param name="data">
+    /// 데이터
+    /// </param>
+    /// <param name="getTable">
+    /// 조회 표 콜백
+    /// </param>
+    /// <param name="save">
+    /// 저장 콜백
+    /// </param>
     public CharacterProgression(SaveLoadData data, Func<string, CsvTable> getTable, Func<bool> save)
     {
-        _save = save;
-        _getTable = getTable;
+        // 데이터에 데이터 설정
         Data = data;
+        // 조회 표에 조회 표 설정
+        _getTable = getTable;
+        // initializer에 캐릭터 저장
+        // Initializer 생성 설정
+        _initializer = new CharacterSaveInitializer(data);
+        // 스탯 Calculator에 캐릭터 스탯
+        // Calculator 생성 설정
+        _statCalculator = new CharacterStatCalculator(getTable);
+        // 비용 표에 캐릭터 성장 비용 표 생성 설정
+        _costTable = new CharacterGrowthCostTable(getTable);
+        // 성장 서비스에 캐릭터 성장 서비스 생성 설정
+        _growthService = new CharacterGrowthService(data, _costTable, save);
+        // 장착정보에 캐릭터 장착정보 생성 설정
+        _loadout = new CharacterLoadout(data, save);
     }
 
+    // 캐릭터 성장 초기화
     public void Initialize()
     {
-        Data.Characters ??= new List<CharacterProgressData>();
-        Data.CharacterMaterials ??= new List<CharacterMaterialData>();
-        foreach (int id in Characters.GetIds())
-        {
-            if (Data.Characters.Exists(value => value.CharacterId == id))
-            {
-                continue;
-            }
-
-            Data.Characters.Add(new CharacterProgressData
-            {
-                CharacterId = id,
-                IsUnlocked = id == 1,
-                Level = Characters.GetInt(id, 4),
-                Stars = Characters.GetInt(id, 5),
-                Rank = Characters.GetInt(id, 6)
-            });
-        }
-
-        if (!Characters.Contains(Data.EquippedCharacterId) || !GetCharacter(Data.EquippedCharacterId).IsAvailable)
-        {
-            Data.EquippedCharacterId = Data.Characters.Find(value => value.IsAvailable)?.CharacterId ?? 1;
-        }
-
-        GrantTestSilver();
+        _initializer.Initialize(Characters);
     }
 
-    private void GrantTestSilver()
-    {
-        if (Data.HasReceivedTestSilver)
-        {
-            return;
-        }
-
-        CharacterMaterialData silver = Data.CharacterMaterials.Find(value => value.ItemType == 0 && value.DetailType == 0);
-        if (silver == null)
-        {
-            silver = new CharacterMaterialData { ItemType = 0, DetailType = 0 };
-            Data.CharacterMaterials.Add(silver);
-        }
-
-        silver.Amount = Math.Max(silver.Amount, TEST_SILVER_AMOUNT);
-        Data.HasReceivedTestSilver = true;
-        _save();
-    }
-
+    /// <summary>
+    /// 캐릭터 조회
+    /// </summary>
+    /// <param name="id">
+    /// ID
+    /// </param>
+    /// <returns>
+    /// 캐릭터
+    /// </returns>
     public CharacterProgressData GetCharacter(int id)
     {
+        // 값 입력
         return Data.Characters.Find(value => value.CharacterId == id);
     }
 
+    /// <summary>
+    /// 수량 조회
+    /// </summary>
+    /// <param name="itemType">
+    /// 아이템 유형
+    /// </param>
+    /// <param name="detailType">
+    /// 상세 유형
+    /// </param>
+    /// <returns>
+    /// 수량
+    /// </returns>
     public long GetAmount(int itemType, int detailType)
     {
-        return Data.CharacterMaterials.Find(value => value.ItemType == itemType && value.DetailType == detailType)?.Amount ?? 0;
+        return _growthService.GetAmount(itemType, detailType);
     }
 
+    /// <summary>
+    /// 장착 캐릭터
+    /// </summary>
+    /// <param name="id">
+    /// ID
+    /// </param>
+    /// <param name="message">
+    /// 메시지 출력
+    /// </param>
+    /// <returns>
+    /// 장착 캐릭터 여부
+    /// </returns>
     public bool EquipCharacter(int id, out string message)
     {
-        if (!GetCharacter(id).IsAvailable)
+        // 캐릭터
+        CharacterProgressData character = GetCharacter(id);
+#if UNITY_EDITOR
+        // 여부 테스트 모드 활성화 그리고 캐릭터 다름 빈 참조
+        // 확인
+        if (IsTestModeEnabled && character != null)
         {
-            message = "아직 해금하지 않은 캐릭터입니다.";
-            return false;
+            // 테스트 장착된 캐릭터 ID에 캐릭터 캐릭터 ID 설정
+            _testEquippedCharacterId = character.CharacterId;
+            // 메시지에 문자열 설정
+            message = "캐릭터를 장착했습니다.";
+            // 참 반환
+            return true;
         }
-
-        int previous = Data.EquippedCharacterId;
-        Data.EquippedCharacterId = id;
-        if (!_save())
-        {
-            Data.EquippedCharacterId = previous;
-            message = "저장하지 못했습니다. 다시 시도해 주세요.";
-            return false;
-        }
-
-        message = "캐릭터를 장착했습니다.";
-        return true;
+#endif
+        // 장착 캐릭터 반환
+        return _loadout.EquipCharacter(character, out message);
     }
 
+#if UNITY_EDITOR
+    /// <summary>
+    /// 테스트 모드 설정
+    /// </summary>
+    /// <param name="isEnabled">
+    /// 활성화 여부
+    /// </param>
+    internal void SetTestMode(bool isEnabled)
+    {
+        IsTestModeEnabled = isEnabled;
+        _testEquippedCharacterId = null;
+        // 캐릭터 순회 항목
+        foreach (CharacterProgressData character in Data.Characters)
+        {
+            character.IsAvailableForTesting = isEnabled;
+        }
+    }
+#endif
+
+    /// <summary>
+    /// 스탯목록 조회
+    /// </summary>
+    /// <param name="id">
+    /// ID
+    /// </param>
+    /// <returns>
+    /// 스탯목록
+    /// </returns>
     public int[] GetStats(int id)
     {
-        CharacterProgressData state = GetCharacter(id);
-        int[] stats = { Characters.GetInt(id, 8), Characters.GetInt(id, 9), Characters.GetInt(id, 10) };
-        if (!state.IsAvailable)
-        {
-            return stats;
-        }
-
-        int birthRank = Characters.GetInt(id, 3);
-        CsvTable levels = _getTable("CharacterLevelUpData");
-        // 구간은 성장 전 레벨을 기준으로 한다. 1레벨 기본 능력치에 완료한 성장만 더한다.
-        for (int level = 1; level < state.Level; level++)
-        {
-            foreach (int row in levels.GetIds())
-            {
-                if (levels.GetInt(row, 0) == birthRank && levels.GetInt(row, 1) <= level && level <= levels.GetInt(row, 2))
-                {
-                    AddStats(stats, levels, row, 3);
-                    break;
-                }
-            }
-        }
-
-        AddGrowthStats(stats, "CharacterStarUpData", birthRank, state.Stars);
-        AddGrowthStats(stats, "CharacterRankUpData", birthRank, state.Rank);
-        return stats;
+        return _statCalculator.GetStats(Characters, GetCharacter(id));
     }
 
-    private void AddGrowthStats(int[] stats, string name, int birthRank, int count)
-    {
-        CsvTable table = _getTable(name);
-        foreach (int row in table.GetIds())
-        {
-            if (table.GetInt(row, 0) == birthRank && table.GetInt(row, 1) < count)
-            {
-                AddStats(stats, table, row, 2);
-            }
-        }
-    }
-
-    private static void AddStats(int[] stats, CsvTable table, int row, int firstField)
-    {
-        for (int i = 0; i < stats.Length; i++)
-        {
-            stats[i] += table.GetInt(row, firstField + i);
-        }
-    }
-
+    /// <summary>
+    /// 성장 비용 조회
+    /// </summary>
+    /// <param name="id">
+    /// ID
+    /// </param>
+    /// <param name="type">
+    /// 유형
+    /// </param>
+    /// <param name="cost">
+    /// 비용 목록 출력
+    /// </param>
+    /// <param name="message">
+    /// 메시지 출력
+    /// </param>
+    /// <returns>
+    /// 성장 비용 조회 여부
+    /// </returns>
     public bool GetGrowthCost(int id, CharacterGrowthType type, out List<CharacterMaterialData> cost, out string message)
     {
-        cost = new List<CharacterMaterialData>();
-        CharacterProgressData state = GetCharacter(id);
-        if (!state.IsAvailable)
-        {
-            message = "아직 해금하지 않은 캐릭터입니다.";
-            return false;
-        }
-
-        int element = Characters.GetInt(id, 7);
-        int row;
-        CsvTable table;
-        switch (type)
-        {
-            case CharacterGrowthType.Level:
-                table = _getTable("CharacterLevelUpMaterialsData");
-                row = state.Level;
-                break;
-            case CharacterGrowthType.Star:
-                table = _getTable("CharacterStarUpMaterialsData");
-                row = element * 5 + state.Stars + 1;
-                if (state.Stars >= 5)
-                {
-                    message = "최대 성급입니다.";
-                    return false;
-                }
-                break;
-            case CharacterGrowthType.Rank:
-                table = _getTable("CharacterRankUpMaterialsData");
-                row = element * 3 + state.Rank + 1;
-                if (state.Rank >= 3)
-                {
-                    message = "최대 등급입니다.";
-                    return false;
-                }
-                break;
-            default:
-                message = "지원하지 않는 성장입니다.";
-                return false;
-        }
-
-        if (!table.Contains(row))
-        {
-            message = "최대 레벨입니다.";
-            return false;
-        }
-
-        int firstField = type == CharacterGrowthType.Level ? 0 : 1;
-        cost.Add(ReadCost(table, row, firstField));
-        if (type == CharacterGrowthType.Star)
-        {
-            cost.Add(ReadCost(table, row, firstField + 3));
-        }
-
-        message = string.Empty;
-        return true;
+        return _costTable.GetGrowthCost(Characters, GetCharacter(id), type, out cost, out message);
     }
 
-    private static CharacterMaterialData ReadCost(CsvTable table, int row, int field)
-    {
-        return new CharacterMaterialData
-        {
-            ItemType = table.GetInt(row, field),
-            DetailType = table.GetInt(row, field + 1),
-            Amount = table.GetInt(row, field + 2)
-        };
-    }
-
+    /// <summary>
+    /// Grow 캐릭터
+    /// </summary>
+    /// <param name="id">
+    /// ID
+    /// </param>
+    /// <param name="type">
+    /// 유형
+    /// </param>
+    /// <param name="message">
+    /// 메시지 출력
+    /// </param>
+    /// <returns>
+    /// Grow 캐릭터 여부
+    /// </returns>
     public bool GrowCharacter(int id, CharacterGrowthType type, out string message)
     {
-        if (!GetGrowthCost(id, type, out List<CharacterMaterialData> cost, out message))
-        {
-            return false;
-        }
-
-        foreach (CharacterMaterialData item in cost)
-        {
-            if (GetAmount(item.ItemType, item.DetailType) < item.Amount)
-            {
-                message = item.ItemType == 0 ? "재화가 부족합니다." : "재료가 부족합니다.";
-                return false;
-            }
-        }
-
-        CharacterProgressData state = GetCharacter(id);
-        int previousLevel = state.Level;
-        int previousStars = state.Stars;
-        int previousRank = state.Rank;
-        foreach (CharacterMaterialData item in cost)
-        {
-            Data.CharacterMaterials.Find(value => value.ItemType == item.ItemType && value.DetailType == item.DetailType).Amount -= item.Amount;
-        }
-
-        switch (type)
-        {
-            case CharacterGrowthType.Level: state.Level++; break;
-            case CharacterGrowthType.Star: state.Stars++; break;
-            case CharacterGrowthType.Rank: state.Rank++; break;
-        }
-
-        if (!_save())
-        {
-            state.Level = previousLevel;
-            state.Stars = previousStars;
-            state.Rank = previousRank;
-            foreach (CharacterMaterialData item in cost)
-            {
-                Data.CharacterMaterials.Find(value => value.ItemType == item.ItemType && value.DetailType == item.DetailType).Amount += item.Amount;
-            }
-
-            message = "저장하지 못했습니다. 변경을 취소했습니다.";
-            return false;
-        }
-
-        message = "성장했습니다.";
-        return true;
+        return _growthService.GrowCharacter(Characters, GetCharacter(id), type, out message);
     }
 }
