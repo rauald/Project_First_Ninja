@@ -1,6 +1,25 @@
 # AI 코드 작성 규칙
 
 > 이 프로젝트에서 AI가 코드를 작성할 때 적용하는 공통 규칙
+>
+> SOLID 원칙을 지키며 코딩을 한다.
+>
+> 각 메인의 Manager 를 중심으로 기능을 연결한다.
+>   - ex) PlayerManager
+>       - PlayerMovement, PlayerStates
+>   - ex) UIManager
+>       - WindowManager
+>           - TitleWindow
+>           - LobbyWindow
+>           - InventoryWindow
+>           - GameWindow
+>       - PopUpManager
+>           - SettingPopUp
+>           - YesPopUp
+>           - YesNoPopUp
+>           - ToastPopUp
+>
+> 스크립트 하나 당 한개의 기능을 담당한다.
 
 ---
 
