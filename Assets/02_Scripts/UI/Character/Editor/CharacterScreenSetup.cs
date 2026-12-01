@@ -1,4 +1,4 @@
-﻿#if UNITY_EDITOR
+#if UNITY_EDITOR
 using TMPro;
 using System;
 using System.Linq;
@@ -186,21 +186,19 @@ public static class CharacterScreenSetup
         UnityEventTools.AddPersistentListener(skillClose.onClick, popup.CloseSkill);
 
         // 설정
-        Set(popup, "_window", window, "_infoPanel", info.gameObject, "_detail", infoDetail, "_equip", equip,
-            // 문자열 인수 전달
-            "_skillPanel", skillOverlay.gameObject, "_skillTitle", skillTitle, "_skillDescription", skillDescription,
-            // 문자열 인수 전달
-            "_skillIcon", skillIcon,
-            // 문자열 인수 전달
-            "_silverIcon", FindBelow(top, "EunjaIcon").GetComponent<Image>().sprite,
-            // 문자열 인수 전달
+        CharacterGrowthControls growthControls = info.gameObject.AddComponent<CharacterGrowthControls>();
+        CharacterSkillView skillView = skillOverlay.gameObject.AddComponent<CharacterSkillView>();
+        CharacterEquipButton equipButton = equip.gameObject.AddComponent<CharacterEquipButton>();
+        Set(popup, "_window", window, "_infoPanel", info.gameObject, "_detail", infoDetail,
+            "_growth", growthControls, "_skill", skillView, "_equipButton", equipButton);
+        Set(skillView, "_skillPanel", skillOverlay.gameObject, "_skillTitle", skillTitle,
+            "_skillDescription", skillDescription, "_skillIcon", skillIcon);
+        Set(equipButton, "_equip", equip);
+        Set(growthControls, "_silverIcon", FindBelow(top, "EunjaIcon").GetComponent<Image>().sprite,
             "_goldIcon", FindBelow(top, "GeumjaIcon").GetComponent<Image>().sprite);
-        // 배열 설정
-        SetArray(popup, "_fragmentIcons", Enumerable.Range(34, 6).Select(Icon).ToArray());
-        // 배열 설정
-        SetArray(popup, "_stoneIcons", Enumerable.Range(40, 6).Select(Icon).ToArray());
-        // 배열 설정
-        SetArray(popup, "_growthButtons", growth);
+        SetArray(growthControls, "_fragmentIcons", Enumerable.Range(34, 6).Select(Icon).ToArray());
+        SetArray(growthControls, "_stoneIcons", Enumerable.Range(40, 6).Select(Icon).ToArray());
+        SetArray(growthControls, "_growthButtons", growth);
         // 게임 객체 비활성화
         skillOverlay.gameObject.SetActive(false);
         // 게임 객체 비활성화
@@ -226,19 +224,13 @@ public static class CharacterScreenSetup
         managerData.ApplyModifiedPropertiesWithoutUndo();
 
         // 설정
-        Set(window, "_detail", detail, "_characterPopUp", popup, "_silver", silver, "_gold", gold);
-        // 배열 설정
-        SetArray(window, "_slots", slots);
-        // Presentations 설정
+        CharacterInventoryView inventoryView = inventory.gameObject.AddComponent<CharacterInventoryView>();
+        Set(window, "_detail", detail, "_characterPopUp", popup, "_inventory", inventoryView);
+        SetArray(inventoryView, "_slots", slots);
         SetPresentations(window, presentations);
-        // 로비 창
-        LobbyWindow lobbyWindow = lobby.GetComponent<LobbyWindow>();
-        // 로비 은자
-        TextMeshProUGUI lobbySilver = ReplaceAmount(lobby.Find("TopBar"), "EunjaAmount");
-        // 로비 금자
-        TextMeshProUGUI lobbyGold = ReplaceAmount(lobby.Find("TopBar"), "GeumjaAmount");
-        // 설정
-        Set(lobbyWindow, "_characterWindow", window, "_silver", lobbySilver, "_gold", lobbyGold);
+        Set(top.GetComponent<CurrencyTopBar>(), "_silver", silver, "_gold", gold);
+        LobbyCharacterDisplay lobbyDisplay = lobby.GetComponentInChildren<LobbyCharacterDisplay>(true);
+        Set(lobbyDisplay, "_characterWindow", window);
 
         // 표식 씬 Dirty
         EditorSceneManager.MarkSceneDirty(scene);
@@ -585,7 +577,16 @@ public static class CharacterScreenSetup
         // status
         TextMeshProUGUI status = Label("Status", panel.transform, .04f, .01f, .96f, .10f, "", 25, INK);
         // 설정
-        Set(settings, "_bgm", bgm, "_sfx", sfx, "_bgmValue", bgmValue, "_sfxValue", sfxValue, "_damageValue", damage, "_status", status);
+        // 설정 팝업의 음량 조절 동작
+        SettingsAudioControls audioControls = settings.gameObject.AddComponent<SettingsAudioControls>();
+        // 피해 표시 상태와 저장 동작
+        SettingsDamageDisplay damageDisplay = damage.gameObject.AddComponent<SettingsDamageDisplay>();
+        // 음량 슬라이더와 수치 문구 연결
+        Set(audioControls, "_bgm", bgm, "_sfx", sfx, "_bgmValue", bgmValue, "_sfxValue", sfxValue);
+        // 피해 표시 문구 연결
+        Set(damageDisplay, "_damageValue", damage);
+        // 팝업에서 각 설정을 호출한다.
+        Set(settings, "_audio", audioControls, "_damage", damageDisplay, "_status", status);
         // 게임 객체 비활성화
         modal.gameObject.SetActive(false);
         // 모달 반환
