@@ -21,6 +21,8 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
     [SerializeField] private GameObject _animation;
     // 두루마리
     [SerializeField] private Image _scroll;
+    [SerializeField] private ShopScrollTransformation _transformation;
+    [SerializeField] private ShopScrollLightning _lightning;
     // 연기
     [SerializeField] private Image _smoke;
     // revealed 아이템
@@ -119,8 +121,6 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
         _definitions = definitions;
         // 경과시간에 0 설정
         _elapsed = 0f;
-        // 아이템 인덱스에 음수 1 설정
-        _itemIndex = -1;
         // 여부 Playing에 참 설정
         IsPlaying = true;
         // 게임 객체 활성화
@@ -143,7 +143,8 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
         // 애니메이션 활성화
         _animation.SetActive(true);
         // Reveal 갱신
-        UpdateReveal(0, 0f);
+        PrepareItem(0);
+        UpdateReveal(0f);
     }
 
     // 상점 뽑기 표시 닫기
@@ -190,21 +191,22 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
             return;
         }
 
-        // 경과시간에 unscaled 프레임경과시간 시간 추가
+        // 현재 아이템의 경과 시간을 누적하고 다음 아이템으로 넘긴다.
         _elapsed += Time.unscaledDeltaTime;
-        // 인덱스
-        int index = (int)(_elapsed / SECONDS_PER_ITEM);
-        // 인덱스 이상 장비 ID목록 길이 확인
-        if (index >= _equipmentIds.Length)
+        float itemDuration = SECONDS_PER_ITEM + (_isSpecial ? ShopScrollTransformation.DURATION : 0f);
+        while (_elapsed >= itemDuration)
         {
-            // Results 표시
-            ShowResults();
-            // 함수 실행 종료
-            return;
+            _elapsed -= itemDuration;
+            int nextIndex = _itemIndex + 1;
+            if (nextIndex >= _equipmentIds.Length)
+            {
+                ShowResults();
+                return;
+            }
+            PrepareItem(nextIndex);
+            itemDuration = SECONDS_PER_ITEM + (_isSpecial ? ShopScrollTransformation.DURATION : 0f);
         }
-
-        // Reveal 갱신
-        UpdateReveal(index, _elapsed - index * SECONDS_PER_ITEM);
+        UpdateReveal(_elapsed);
     }
 
     // Fit 콘텐츠
@@ -217,28 +219,30 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
     /// <summary>
     /// Reveal 갱신
     /// </summary>
-    /// <param name="index">
-    /// 인덱스
-    /// </param>
     /// <param name="time">
     /// 시간
     /// </param>
-    private void UpdateReveal(int index, float time)
+    private void UpdateReveal(float time)
     {
-        // 인덱스 다름 아이템 인덱스 확인
-        if (index != _itemIndex)
+        float transformationEnd = LAND_TIME + ShopScrollTransformation.DURATION;
+        bool isTransforming = _isSpecial && time >= LAND_TIME && time < transformationEnd;
+        _transformation.enabled = isTransforming;
+        _lightning.enabled = isTransforming;
+        if (isTransforming)
         {
-            // 아이템 인덱스에 인덱스 설정
-            _itemIndex = index;
-            // ID
-            int id = _equipmentIds[index];
-            // 여부 Special에 definitions 정수 열
-            // 조회 같음 1 설정
-            _isSpecial = _definitions.GetInt(id, 2) == 1;
-            // revealed 아이템 스프라이트에 아이콘 조회 설정
-            _revealedItem.sprite = _equipmentArt.GetIcon(id);
-            // 게임 객체 활성 상태 설정
-            _revealSpecialBadge.gameObject.SetActive(_isSpecial);
+            float transformationTime = time - LAND_TIME;
+            _transformation.Render(_grayClosed, _goldClosed, transformationTime);
+            _lightning.Render(_transformation.rectTransform, _transformation.GoldRect, transformationTime);
+            SetOpacity(_scroll, 0f);
+            SetOpacity(_smoke, 0f);
+            SetOpacity(_revealedItem, 0f);
+            SetOpacity(_revealSpecialBadge, 0f);
+            return;
+        }
+
+        if (_isSpecial && time >= transformationEnd)
+        {
+            time = LAND_TIME + (time - transformationEnd);
         }
 
         // landing
@@ -251,7 +255,7 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
         bool hasLanded = time >= LAND_TIME;
         // 두루마리 스프라이트에 보유 Landed에 따라 값 선택
         // 설정
-        _scroll.sprite = hasLanded ? (_isSpecial ? _goldOpen : _grayOpen) : (_isSpecial ? _goldClosed : _grayClosed);
+        _scroll.sprite = hasLanded ? (_isSpecial ? _goldOpen : _grayOpen) : _grayClosed;
         // 두루마리
         RectTransform scroll = _scroll.rectTransform;
         // 두루마리 anchored 위치에 벡터 2 위 곱하기
@@ -279,6 +283,15 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
         // 사각영역 트랜스폼 로컬 비율에 벡터 3 one 곱하기
         // 보간 설정
         _revealedItem.rectTransform.localScale = Vector3.one * Mathf.Lerp(0.8f, 1f, Mathf.Clamp01(reveal * 2f));
+    }
+
+    private void PrepareItem(int index)
+    {
+        _itemIndex = index;
+        int id = _equipmentIds[index];
+        _isSpecial = _definitions.GetInt(id, 2) == 1;
+        _revealedItem.sprite = _equipmentArt.GetIcon(id);
+        _revealSpecialBadge.gameObject.SetActive(_isSpecial);
     }
 
     // Results 표시

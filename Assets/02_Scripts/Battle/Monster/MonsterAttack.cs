@@ -48,18 +48,15 @@ public sealed class MonsterAttack : MonoBehaviour
     /// <param name="monster">
     /// 몬스터
     /// </param>
-    /// <param name="stage">
-    /// 스테이지
-    /// </param>
     /// <returns>
     /// 피해 확률계산 결과
     /// </returns>
-    internal float RollDamage(Monster monster, int stage)
+    internal float RollDamage(Monster monster)
     {
         // 패턴
         int pattern = monster.Grade == 3 ? Random.Range(0, 3) : 0;
         // 피해
-        float damage = monster.AttackPower * monster.GetAttackMultiplier(pattern) / 1000f * (1f + stage * .035f);
+        float damage = monster.AttackPower * monster.GetAttackMultiplier(pattern) / 1000f;
         if (Random.value * 1000f < monster.CriticalChance)
         {
             damage *= 1f + monster.CriticalDamage / 1000f;
