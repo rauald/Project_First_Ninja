@@ -540,6 +540,7 @@ GameObject:
   - component: {fileID: 7762795265048465302}
   - component: {fileID: 3301271470670302716}
   - component: {fileID: 7222463603643397885}
+  - component: {fileID: 8400130025}
   m_Layer: 5
   m_Name: TopBar
   m_TagString: Untagged
@@ -700,3 +701,17 @@ MonoBehaviour:
   m_parseCtrlCharacters: 0
   m_ActiveFontFeatures: []
   m_margin: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8400130025
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6425141577260796953}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 393ca8871a324010b439f1bc61490992, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  _silver: {fileID: 3985099268334137401}
+  _gold: {fileID: 2631755442215697390}

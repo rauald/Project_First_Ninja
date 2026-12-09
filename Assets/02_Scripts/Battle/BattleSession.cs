@@ -739,7 +739,7 @@ public sealed class BattleSession : MonoBehaviour
     {
         // 회피
         float dodge = _character.Dodge + TalentValue(TalentEffectType.Dodge) + EquipmentValue(GearEffect.Dodge);
-        _enemyRoster.Advance(delta, player, _playerBodyRadius, _stageId, _character.Passives[7], dodge,
+        _enemyRoster.Advance(delta, player, _playerBodyRadius, _character.Passives[7], dodge,
             RemoveEnemy, ApplyMonsterHit);
     }
 

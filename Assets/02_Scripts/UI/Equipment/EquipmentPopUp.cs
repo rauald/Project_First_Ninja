@@ -1,4 +1,4 @@
-﻿using TMPro;
+using TMPro;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
@@ -51,12 +51,14 @@ public sealed class EquipmentPopUp : MonoBehaviour
     [SerializeField] private Image _rankImage;
     // 아이템 이미지
     [SerializeField] private Image _itemImage;
-    // 은자 아이콘 스프라이트
-    [SerializeField] private Sprite _silverIcon;
-    // 장비 Stone 아이콘 스프라이트
-    [SerializeField] private Sprite _equipmentStoneIcon;
 
-    // 선택
+    // 장비 강화 컴포넌트
+    [SerializeField] private EquipmentGrowthButton _growth;
+
+    // 장착과 해제를 요청하는 버튼 동작
+    [SerializeField] private EquipmentEquipButton _equipAction;
+
+    // 선택한 장비
     private EquipmentInstanceData _selected;
     // 순위 스탯 Alphas 배열
     private float[] _rankStatAlphas;
@@ -129,68 +131,32 @@ public sealed class EquipmentPopUp : MonoBehaviour
         UIManager.Instance.PopUp.Open(PopUpType.Equipment);
     }
 
-    // 레벨 위 표시
-    public void ShowLevelUp()
-    {
-        // 반대 레벨 위 비용 조회 확인
-        // 비용목록 추출 값
-        if (!Inventory.GetLevelUpCost(_selected, out CharacterMaterialData[] costs))
-        {
-            // 메시지 문구에 문자열 설정
-            _message.text = "더 이상 레벨업할 수 없습니다.";
-            // 함수 실행 종료
-            return;
-        }
+    // 선택한 장비의 강화를 요청한다.
+    public void ShowLevelUp() => _growth.ShowLevelUp(_selected, RefreshAfterGrowth, SetMessage);
 
-        // 아이템
-        EquipmentInstanceData item = _selected;
-        // 레벨
-        int level = Inventory.GetLevel(item);
-        // 재료목록
-        // 비용 입력
-        // 비용 입력
-        var materials = costs.Where(cost => cost.Amount > 0).Select(cost => (
-            // 비용 아이템 유형 같음 0에 따라 값 선택 인수 전달
-            cost.ItemType == 0 ? _silverIcon : _equipmentStoneIcon,
-            // 수량 조회 인수 전달
-            GameManager.Instance.Characters.GetAmount(cost.ItemType, cost.DetailType),
-            // 비용 수량 인수 전달
-            cost.Amount, cost.ItemType == 0)).ToArray();
-        // 선택지 표시
-        UIManager.Instance.PopUp.ShowChoice($"레벨업  Lv. {level} → {level + 1}", () => ConfirmGrowth(item), materials);
+    /// <summary>
+    /// 강화한 장비와 결과를 표시한다.
+    /// </summary>
+    /// <param name="item">강화한 장비</param>
+    /// <param name="message">강화 결과 문구</param>
+    private void RefreshAfterGrowth(EquipmentInstanceData item, string message)
+    {
+        _window.ResetUI();
+        ShowEquipment(item);
+        SetMessage(message);
     }
+
+    /// <summary>
+    /// 장비 팝업 문구를 변경한다.
+    /// </summary>
+    /// <param name="message">표시할 문구</param>
+    private void SetMessage(string message) => _message.text = message;
 
     // 순위 위 표시
     public void ShowRankUp()
     {
         Close();
         _window.OpenFusionTab();
-    }
-
-    /// <summary>
-    /// 확인 성장
-    /// </summary>
-    /// <param name="item">
-    /// 아이템
-    /// </param>
-    private void ConfirmGrowth(EquipmentInstanceData item)
-    {
-        // 반대 레벨 위 시도 확인
-        // 메시지 추출 값
-        if (!Inventory.TryLevelUp(item, out string message))
-        {
-            // 알림 표시
-            UIManager.Instance.PopUp.ShowNotice(message);
-            // 함수 실행 종료
-            return;
-        }
-
-        // 화면 초기화
-        _window.ResetUI();
-        // 장비 표시
-        ShowEquipment(item);
-        // 메시지 문구에 메시지 설정
-        _message.text = message;
     }
 
     /// <summary>
@@ -288,23 +254,18 @@ public sealed class EquipmentPopUp : MonoBehaviour
             return;
         }
 
-        // Unequipping 여부
-        bool isUnequipping = _selected.IsEquipped;
-        // 저장된 여부
-        bool isSaved = isUnequipping ? Inventory.TryUnequip(_selected) : Inventory.TryEquip(_selected);
-        // 반대 여부 저장된 확인
-        if (!isSaved)
+        // 장착 상태를 전환하고 결과 문구를 받는다.
+        if (!_equipAction.TryToggle(_selected, out string message))
         {
-            // 메시지 문구에 여부 Unequipping에 따라 값
-            // 선택 설정
-            _message.text = isUnequipping ? "해제 상태를 저장할 수 없습니다." : "장착 상태를 저장할 수 없습니다.";
-            // 함수 실행 종료
+            // 장착 상태를 저장하지 못했다.
+            _message.text = message;
+            // 팝업을 유지한다.
             return;
         }
 
-        // 장비 갱신
+        // 장착 슬롯과 보유 목록을 갱신한다.
         _window.RefreshEquipment();
-        // 닫기
+        // 장착 팝업을 닫는다.
         Close();
     }
 

@@ -261,7 +261,7 @@ internal sealed class BattleEnemyRoster
             // 몬스터
             Monster monster = view.GetComponent<Monster>();
             // 스탯목록 불러오기
-            monster.LoadStats(_monsters);
+            monster.LoadStats(_monsters, stage);
             // 공격
             MonsterAttack attack = view.GetComponent<MonsterAttack>();
             // 재사용대기 초기화
@@ -312,9 +312,6 @@ internal sealed class BattleEnemyRoster
     /// <param name="playerRadius">
     /// 플레이어 반경
     /// </param>
-    /// <param name="stage">
-    /// 스테이지
-    /// </param>
     /// <param name="slowMultiplier">
     /// 감속 배율
     /// </param>
@@ -327,7 +324,7 @@ internal sealed class BattleEnemyRoster
     /// <param name="applyHit">
     /// 적용 타격
     /// </param>
-    public void Advance(float delta, Vector2 player, float playerRadius, int stage, float slowMultiplier, float dodge,
+    public void Advance(float delta, Vector2 player, float playerRadius, float slowMultiplier, float dodge,
         System.Action<Enemy> removeEnemy, System.Action<float> applyHit)
     {
         // 반복인덱스
@@ -337,7 +334,7 @@ internal sealed class BattleEnemyRoster
             Enemy enemy = _enemies[i];
             if (!enemy.IsChest)
             {
-                AdvanceEnemy(enemy, delta, player, playerRadius, stage, slowMultiplier, dodge, removeEnemy, applyHit);
+                AdvanceEnemy(enemy, delta, player, playerRadius, slowMultiplier, dodge, removeEnemy, applyHit);
             }
         }
     }
@@ -357,9 +354,6 @@ internal sealed class BattleEnemyRoster
     /// <param name="playerRadius">
     /// 플레이어 반경
     /// </param>
-    /// <param name="stage">
-    /// 스테이지
-    /// </param>
     /// <param name="slowMultiplier">
     /// 감속 배율
     /// </param>
@@ -373,7 +367,7 @@ internal sealed class BattleEnemyRoster
     /// 적용 타격
     /// </param>
     private void AdvanceEnemy(Enemy enemy, float delta, Vector2 player, float playerRadius,
-        int stage, float slowMultiplier, float dodge,
+        float slowMultiplier, float dodge,
         System.Action<Enemy> removeEnemy, System.Action<float> applyHit)
     {
         // 몬스터 화상 시간 초과 0 확인
@@ -421,7 +415,7 @@ internal sealed class BattleEnemyRoster
         if (Random.value * 1000f >= dodge)
         {
             // 타격 적용
-            applyHit(enemy.Attack.RollDamage(enemy.Monster, stage));
+            applyHit(enemy.Attack.RollDamage(enemy.Monster));
         }
     }
 
