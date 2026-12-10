@@ -1,0 +1,1038 @@
+fileFormatVersion: 2
+guid: 52d90e549fb3a6f46ab0743d338e5b42
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6761229732100069803
+    second: SilverPig_Attack_0
+  - first:
+      213: -7811221320670534939
+    second: SilverPig_Attack_1
+  - first:
+      213: -4373413886230484027
+    second: SilverPig_Attack_2
+  - first:
+      213: -8385307836276516394
+    second: SilverPig_Attack_3
+  - first:
+      213: 3292780870800212797
+    second: SilverPig_Attack_4
+  - first:
+      213: 6347111380453810484
+    second: SilverPig_Attack_5
+  - first:
+      213: 1047144740608527746
+    second: SilverPig_Attack_6
+  - first:
+      213: 3241424118671508347
+    second: SilverPig_Attack_7
+  - first:
+      213: 3253834764261880276
+    second: SilverPig_Attack_8
+  - first:
+      213: 4760762025369561608
+    second: SilverPig_Attack_9
+  - first:
+      213: 8000731500314696634
+    second: SilverPig_Attack_10
+  - first:
+      213: 2531041611756384278
+    second: SilverPig_Attack_11
+  - first:
+      213: -3975772317508186559
+    second: SilverPig_Attack_12
+  - first:
+      213: 2829251909265473115
+    second: SilverPig_Attack_13
+  - first:
+      213: -1477105586472733705
+    second: SilverPig_Attack_14
+  - first:
+      213: 5934143951263721706
+    second: SilverPig_Attack_15
+  - first:
+      213: -664539173105612488
+    second: SilverPig_Attack_16
+  - first:
+      213: 1052273191079611516
+    second: SilverPig_Attack_17
+  - first:
+      213: -9028525678625007627
+    second: SilverPig_Attack_18
+  - first:
+      213: -8539066057036084655
+    second: SilverPig_Attack_19
+  - first:
+      213: 7368797641999495880
+    second: SilverPig_Attack_20
+  - first:
+      213: -4406422085728981481
+    second: SilverPig_Attack_21
+  - first:
+      213: 2456301142986212191
+    second: SilverPig_Attack_22
+  - first:
+      213: 2364834151843117848
+    second: SilverPig_Attack_23
+  - first:
+      213: 6955642088316899362
+    second: SilverPig_Attack_24
+  - first:
+      213: 4234460357289149547
+    second: SilverPig_Attack_25
+  - first:
+      213: 9157066914604058678
+    second: SilverPig_Attack_26
+  - first:
+      213: 6031171798177525108
+    second: SilverPig_Attack_27
+  - first:
+      213: 6819320358053300047
+    second: SilverPig_Attack_28
+  - first:
+      213: 2787264096702623557
+    second: SilverPig_Attack_29
+  - first:
+      213: 7846656866782276993
+    second: SilverPig_Attack_30
+  - first:
+      213: 6956363989278272348
+    second: SilverPig_Attack_31
+  - first:
+      213: 69569688092555083
+    second: SilverPig_Attack_32
+  - first:
+      213: 8124973591637239339
+    second: SilverPig_Attack_33
+  - first:
+      213: -3245792085067655734
+    second: SilverPig_Attack_34
+  - first:
+      213: -6859754226803638580
+    second: SilverPig_Attack_35
+  - first:
+      213: -4029066636990065674
+    second: SilverPig_Attack_36
+  - first:
+      213: -95175042847910754
+    second: SilverPig_Attack_37
+  - first:
+      213: -2097649265416169583
+    second: SilverPig_Attack_38
+  - first:
+      213: -5466557805882631592
+    second: SilverPig_Attack_39
+  - first:
+      213: -6565426557968138182
+    second: SilverPig_Attack_40
+  - first:
+      213: 6057185770168334289
+    second: SilverPig_Attack_41
+  - first:
+      213: -1707505881864332045
+    second: SilverPig_Attack_42
+  - first:
+      213: -2482984789500123807
+    second: SilverPig_Attack_43
+  - first:
+      213: 8930039679581116384
+    second: SilverPig_Attack_44
+  - first:
+      213: -3682688074454066274
+    second: SilverPig_Attack_45
+  - first:
+      213: 463310719819371713
+    second: SilverPig_Attack_46
+  - first:
+      213: -5588885769133184695
+    second: SilverPig_Attack_47
+  - first:
+      213: -792200840289564751
+    second: SilverPig_Attack_48
+  - first:
+      213: 5569633699254086627
+    second: SilverPig_Attack_49
+  - first:
+      213: -30449381265245826
+    second: SilverPig_Attack_50
+  - first:
+      213: -663251393668653102
+    second: SilverPig_Attack_51
+  - first:
+      213: -5128037807699858528
+    second: SilverPig_Attack_52
+  - first:
+      213: 5359375784411332016
+    second: SilverPig_Attack_53
+  - first:
+      213: 8081019693183511888
+    second: SilverPig_Attack_54
+  - first:
+      213: -4231693907461184223
+    second: SilverPig_Attack_55
+  - first:
+      213: -8867954682959719361
+    second: SilverPig_Attack_56
+  - first:
+      213: -8735673047539214399
+    second: SilverPig_Attack_57
+  - first:
+      213: -1786136859471237672
+    second: SilverPig_Attack_58
+  - first:
+      213: 2790455936220583228
+    second: SilverPig_Attack_59
+  - first:
+      213: -3208197094938555179
+    second: SilverPig_Attack_60
+  - first:
+      213: -3257575535522016240
+    second: SilverPig_Attack_61
+  - first:
+      213: 7979156568989713410
+    second: SilverPig_Attack_62
+  - first:
+      213: 3524680442768820888
+    second: SilverPig_Attack_63
+  - first:
+      213: 3492424430209789683
+    second: SilverPig_Attack_64
+  - first:
+      213: -4797464152403375255
+    second: SilverPig_Attack_65
+  - first:
+      213: -7398178988468741049
+    second: SilverPig_Attack_66
+  - first:
+      213: -3184462972829451442
+    second: SilverPig_Attack_67
+  - first:
+      213: -1110379003427646809
+    second: SilverPig_Attack_68
+  - first:
+      213: -3686601140624241180
+    second: SilverPig_Attack_69
+  - first:
+      213: -1042485862117631820
+    second: SilverPig_Attack_70
+  - first:
+      213: 9194347114628809452
+    second: SilverPig_Attack_71
+  - first:
+      213: -639688477464733534
+    second: SilverPig_Attack_72
+  - first:
+      213: -6992875534690485835
+    second: SilverPig_Attack_73
+  - first:
+      213: 7603756290642271149
+    second: SilverPig_Attack_74
+  - first:
+      213: -5505434179997955217
+    second: SilverPig_Attack_75
+  - first:
+      213: -1813761338188717788
+    second: SilverPig_Attack_76
+  - first:
+      213: -3541171960895441631
+    second: SilverPig_Attack_77
+  - first:
+      213: 8624138553381707207
+    second: SilverPig_Attack_78
+  - first:
+      213: 7116051492059211295
+    second: SilverPig_Attack_79
+  - first:
+      213: -2141012643494933901
+    second: SilverPig_Attack_80
+  - first:
+      213: -2528293427155714676
+    second: SilverPig_Attack_81
+  - first:
+      213: 201320187444359609
+    second: SilverPig_Attack_82
+  - first:
+      213: -2036464630235306386
+    second: SilverPig_Attack_83
+  - first:
+      213: -8546250223738211131
+    second: SilverPig_Attack_84
+  - first:
+      213: 6812808191317766129
+    second: SilverPig_Attack_85
+  - first:
+      213: 4489840933304969031
+    second: SilverPig_Attack_86
+  - first:
+      213: -6915125555938309156
+    second: SilverPig_Attack_87
+  - first:
+      213: -7387761725329297513
+    second: SilverPig_Attack_88
+  - first:
+      213: 6597852354457662580
+    second: SilverPig_Attack_89
+  - first:
+      213: 1860730296528710176
+    second: SilverPig_Attack_90
+  - first:
+      213: -752484708368390989
+    second: SilverPig_Attack_91
+  - first:
+      213: 3450235225784662554
+    second: SilverPig_Attack_92
+  - first:
+      213: -6711107580634030075
+    second: SilverPig_Attack_93
+  - first:
+      213: 4706717453524735507
+    second: SilverPig_Attack_94
+  - first:
+      213: 7461121257399583460
+    second: SilverPig_Attack_95
+  - first:
+      213: -5366158544678323077
+    second: SilverPig_Attack_96
+  - first:
+      213: 6746565269181541580
+    second: SilverPig_Attack_97
+  - first:
+      213: -6388329512554697410
+    second: SilverPig_Attack_98
+  - first:
+      213: 4571813088919661920
+    second: SilverPig_Attack_99
+  - first:
+      213: -185815618724061973
+    second: SilverPig_Attack_100
+  - first:
+      213: -1128240029978188779
+    second: SilverPig_Attack_101
+  - first:
+      213: -8319082165531932181
+    second: SilverPig_Attack_102
+  - first:
+      213: 5669323560970236534
+    second: SilverPig_Attack_103
+  - first:
+      213: -5537399362004793215
+    second: SilverPig_Attack_104
+  - first:
+      213: -6294571418077371321
+    second: SilverPig_Attack_105
+  - first:
+      213: 9100399560040735029
+    second: SilverPig_Attack_106
+  - first:
+      213: 1726784401730667976
+    second: SilverPig_Attack_107
+  - first:
+      213: 3217292739635309312
+    second: SilverPig_Attack_108
+  - first:
+      213: -7903613772591639540
+    second: SilverPig_Attack_109
+  - first:
+      213: 3810433779665884404
+    second: SilverPig_Attack_110
+  - first:
+      213: -2386483401592480111
+    second: SilverPig_Attack_111
+  - first:
+      213: 4272801759325757578
+    second: SilverPig_Attack_112
+  - first:
+      213: 7557070978560881729
+    second: SilverPig_Attack_113
+  - first:
+      213: 6262356011186484686
+    second: SilverPig_Attack_114
+  - first:
+      213: -4373154135446133996
+    second: SilverPig_Attack_115
+  - first:
+      213: -6310796203673852451
+    second: SilverPig_Attack_116
+  - first:
+      213: 3755150936013747863
+    second: SilverPig_Attack_117
+  - first:
+      213: -2284004368101223383
+    second: SilverPig_Attack_118
+  - first:
+      213: -4614735912010282893
+    second: SilverPig_Attack_119
+  - first:
+      213: 7017931127276785032
+    second: SilverPig_Attack_120
+  - first:
+      213: -2523996516476700062
+    second: SilverPig_Attack_121
+  - first:
+      213: -7616339233100973543
+    second: SilverPig_Attack_122
+  - first:
+      213: -7435495579070689245
+    second: SilverPig_Attack_123
+  - first:
+      213: 5979812737698596728
+    second: SilverPig_Attack_124
+  - first:
+      213: -439256761444519740
+    second: SilverPig_Attack_125
+  - first:
+      213: 965960115916587259
+    second: SilverPig_Attack_126
+  - first:
+      213: -4728083942481823265
+    second: SilverPig_Attack_127
+  - first:
+      213: 3250484973634594683
+    second: SilverPig_Attack_128
+  - first:
+      213: 5602067486084047036
+    second: SilverPig_Attack_129
+  - first:
+      213: 3496672964048380886
+    second: SilverPig_Attack_130
+  - first:
+      213: 953802231572348975
+    second: SilverPig_Attack_131
+  - first:
+      213: -7939740308096412563
+    second: SilverPig_Attack_132
+  - first:
+      213: 4363839014440011430
+    second: SilverPig_Attack_133
+  - first:
+      213: -3149343614399550974
+    second: SilverPig_Attack_134
+  - first:
+      213: -8352251561574911672
+    second: SilverPig_Attack_135
+  - first:
+      213: -6071376881269010603
+    second: SilverPig_Attack_136
+  - first:
+      213: -2687416941371857411
+    second: SilverPig_Attack_137
+  - first:
+      213: -3330438400241952208
+    second: SilverPig_Attack_138
+  - first:
+      213: 4067906391420001318
+    second: SilverPig_Attack_139
+  - first:
+      213: -3722736041135481373
+    second: SilverPig_Attack_140
+  - first:
+      213: 4116417051857008732
+    second: SilverPig_Attack_141
+  - first:
+      213: 2821413269708384689
+    second: SilverPig_Attack_142
+  - first:
+      213: -7002162087384721407
+    second: SilverPig_Attack_143
+  - first:
+      213: 7160340550192885668
+    second: SilverPig_Attack_144
+  - first:
+      213: 5259536409722846090
+    second: SilverPig_Attack_145
+  - first:
+      213: -8582423777844619386
+    second: SilverPig_Attack_146
+  - first:
+      213: 5191964877586562639
+    second: SilverPig_Attack_147
+  - first:
+      213: -2441840407376376719
+    second: SilverPig_Attack_148
+  - first:
+      213: 8949716140590588554
+    second: SilverPig_Attack_149
+  - first:
+      213: -6554535682091202919
+    second: SilverPig_Attack_150
+  - first:
+      213: -9195298819630423873
+    second: SilverPig_Attack_151
+  - first:
+      213: -5240795085332308592
+    second: SilverPig_Attack_152
+  - first:
+      213: -7111851680509193451
+    second: SilverPig_Attack_153
+  - first:
+      213: -7912394099797394436
+    second: SilverPig_Attack_154
+  - first:
+      213: -301403988744518280
+    second: SilverPig_Attack_155
+  - first:
+      213: -3320699183591773143
+    second: SilverPig_Attack_156
+  - first:
+      213: -79377439351607014
+    second: SilverPig_Attack_157
+  - first:
+      213: 2800415183286764337
+    second: SilverPig_Attack_158
+  - first:
+      213: 2204829611891069518
+    second: SilverPig_Attack_159
+  - first:
+      213: -6498372097270862041
+    second: SilverPig_Attack_160
+  - first:
+      213: 5399266783429827797
+    second: SilverPig_Attack_161
+  - first:
+      213: 8403731014026763902
+    second: SilverPig_Attack_162
+  - first:
+      213: 5030242392881660253
+    second: SilverPig_Attack_163
+  - first:
+      213: 2287671118524320376
+    second: SilverPig_Attack_164
+  - first:
+      213: -4688483968426837345
+    second: SilverPig_Attack_165
+  - first:
+      213: 1698539557615032312
+    second: SilverPig_Attack_166
+  - first:
+      213: 7942877349161144856
+    second: SilverPig_Attack_167
+  - first:
+      213: 2480790174942114680
+    second: SilverPig_Attack_168
+  - first:
+      213: -8749283879182882533
+    second: SilverPig_Attack_169
+  - first:
+      213: -1883182056248216446
+    second: SilverPig_Attack_170
+  - first:
+      213: 1048804277778679369
+    second: SilverPig_Attack_171
+  - first:
+      213: 347620489120423799
+    second: SilverPig_Attack_172
+  - first:
+      213: 2162997274828851588
+    second: SilverPig_Attack_173
+  - first:
+      213: 8062863795694595193
+    second: SilverPig_Attack_174
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SilverPig_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556ad5591694b22a0800000000000000
+      internalID: -6761229732100069803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2a97f2897f89390800000000000000
+      internalID: -7811221320670534939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cba877ed338e43c0800000000000000
+      internalID: -4373413886230484027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9507e33f661ab80800000000000000
+      internalID: -8385307836276516394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d338f3f81ce42bd20800000000000000
+      internalID: 3292780870800212797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431e9cd0c28751850800000000000000
+      internalID: 6347111380453810484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28dc364f794388e00800000000000000
+      internalID: 1047144740608527746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b738cc7ef0adbfc20800000000000000
+      internalID: 3241424118671508347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d175a18a71f72d20800000000000000
+      internalID: 3253834764261880276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a6256a6df911240800000000000000
+      internalID: 4760762025369561608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb198be8ee480f60800000000000000
+      internalID: 8000731500314696634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610b8749fe0102320800000000000000
+      internalID: 2531041611756384278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ec71b442833d8c0800000000000000
+      internalID: -3975772317508186559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e3dd71f95834720800000000000000
+      internalID: 2829251909265473115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f33c8e8b44408be0800000000000000
+      internalID: -1477105586472733705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Attack_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae86b15bb705a5250800000000000000
+      internalID: 5934143951263721706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9f1eb7d63a1d13344aca4e1078d2f41a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SilverPig_Attack_0: -6761229732100069803
+      SilverPig_Attack_1: -7811221320670534939
+      SilverPig_Attack_10: 8000731500314696634
+      SilverPig_Attack_11: 2531041611756384278
+      SilverPig_Attack_12: -3975772317508186559
+      SilverPig_Attack_13: 2829251909265473115
+      SilverPig_Attack_14: -1477105586472733705
+      SilverPig_Attack_15: 5934143951263721706
+      SilverPig_Attack_2: -4373413886230484027
+      SilverPig_Attack_3: -8385307836276516394
+      SilverPig_Attack_4: 3292780870800212797
+      SilverPig_Attack_5: 6347111380453810484
+      SilverPig_Attack_6: 1047144740608527746
+      SilverPig_Attack_7: 3241424118671508347
+      SilverPig_Attack_8: 3253834764261880276
+      SilverPig_Attack_9: 4760762025369561608
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

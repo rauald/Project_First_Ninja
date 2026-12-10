@@ -90,6 +90,7 @@ public enum WindowType
     Talent,
     // 전투 구분 값
     Battle,
+    Dungeon,
     // 최대 구분 값
     Max
 }

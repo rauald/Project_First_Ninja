@@ -1,0 +1,513 @@
+fileFormatVersion: 2
+guid: aedf9cea71fb2c449b0127d2d97b044d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5025725368327530534
+    second: Etc_Sheet_4_0
+  - first:
+      213: -1472590852038620928
+    second: Etc_Sheet_4_1
+  - first:
+      213: -915628365406249544
+    second: Etc_Sheet_4_2
+  - first:
+      213: 4310717767240393158
+    second: Etc_Sheet_4_3
+  - first:
+      213: 480769772227341010
+    second: Etc_Sheet_4_4
+  - first:
+      213: -4476750116706569902
+    second: Etc_Sheet_4_5
+  - first:
+      213: -8435610491124614405
+    second: Etc_Sheet_4_6
+  - first:
+      213: 2074246361568340634
+    second: Etc_Sheet_4_7
+  - first:
+      213: -3960087742462989342
+    second: Etc_Sheet_4_8
+  - first:
+      213: -3118644761485039801
+    second: Etc_Sheet_4_9
+  - first:
+      213: -4128302310984524328
+    second: Etc_Sheet_4_10
+  - first:
+      213: 7575387672222475720
+    second: Etc_Sheet_4_11
+  - first:
+      213: -8344873730639551221
+    second: Etc_Sheet_4_12
+  - first:
+      213: -4057688531443388311
+    second: Etc_Sheet_4_13
+  - first:
+      213: -7457841636187453018
+    second: Etc_Sheet_4_14
+  - first:
+      213: -7632029818201130591
+    second: Etc_Sheet_4_15
+  - first:
+      213: -2688166288919294627
+    second: Etc_Sheet_4_16
+  - first:
+      213: -4687678340679888382
+    second: Etc_Sheet_4_17
+  - first:
+      213: -584384579759621251
+    second: Etc_Sheet_4_18
+  - first:
+      213: -6571273056402595580
+    second: Etc_Sheet_4_19
+  - first:
+      213: -4380846121974851107
+    second: Etc_Sheet_4_20
+  - first:
+      213: 1224578462584176595
+    second: Etc_Sheet_4_21
+  - first:
+      213: -784246449912722029
+    second: Etc_Sheet_4_22
+  - first:
+      213: 6219081217888719664
+    second: Etc_Sheet_4_23
+  - first:
+      213: 7674152395652661815
+    second: Etc_Sheet_4_24
+  - first:
+      213: 6020265356261246203
+    second: Etc_Sheet_4_25
+  - first:
+      213: -5650053556579807336
+    second: Etc_Sheet_4_26
+  - first:
+      213: 3159860680782751105
+    second: Etc_Sheet_4_27
+  - first:
+      213: 7212712059713593330
+    second: Etc_Sheet_4_28
+  - first:
+      213: 8606760722461229784
+    second: Etc_Sheet_4_29
+  - first:
+      213: -8763034003499632545
+    second: Etc_Sheet_4_30
+  - first:
+      213: -9057927794765539606
+    second: Etc_Sheet_4_31
+  - first:
+      213: -7422764790907657912
+    second: Etc_Sheet_4_32
+  - first:
+      213: 5554732082433211091
+    second: Etc_Sheet_4_33
+  - first:
+      213: 1475080945151130064
+    second: Etc_Sheet_4_34
+  - first:
+      213: -5711099839505396100
+    second: Etc_Sheet_4_35
+  - first:
+      213: 6923760462756325432
+    second: Etc_Sheet_4_36
+  - first:
+      213: 8591081195065806769
+    second: Etc_Sheet_4_37
+  - first:
+      213: 4538234100750551968
+    second: Etc_Sheet_4_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Etc_Sheet_4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 963
+        width: 128
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c42bc94a525bb1242ba11cb3a46c02aa
+      internalID: 292681313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 963
+        width: 128
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff1d4455c2b324458fe45b1960d9978
+      internalID: -1664218608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 983
+        width: 166
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de4716120cdc55a4d85254ace6b11670
+      internalID: -1805624266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_3
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 983
+        width: 168
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f58a61eb5f7f0f49a8470505f05cdf4
+      internalID: -700252963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_4
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 983
+        width: 168
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cccf747a494abcb41b504936c1b17ca2
+      internalID: -656546983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_5
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 994
+        width: 121
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3aea12c650bc454f9c7880c5bb182ad
+      internalID: 1938337555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_6
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac9886335ade35943b79d9599891ad69
+      internalID: -1393099423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_7
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 960
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b965b95ce8cb7c478016eadbec1a396
+      internalID: 543869218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 926
+        height: 926
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f214bbabd85fcdb49a4924e47babc108
+      internalID: 829414660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_9
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 895
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c7d7b74c3ae6e4d899641e6d9f0c9c
+      internalID: -701418092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_4_10
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 830
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3758560c3dcc7534f8941df041fbce5e
+      internalID: -214981013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fc5888d84998f9e4eaceb7a796bc82a8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Etc_Sheet_4_0: 292681313
+      Etc_Sheet_4_1: -1664218608
+      Etc_Sheet_4_10: -214981013
+      Etc_Sheet_4_2: -1805624266
+      Etc_Sheet_4_3: -700252963
+      Etc_Sheet_4_4: -656546983
+      Etc_Sheet_4_5: 1938337555
+      Etc_Sheet_4_6: -1393099423
+      Etc_Sheet_4_7: 543869218
+      Etc_Sheet_4_8: 829414660
+      Etc_Sheet_4_9: -701418092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

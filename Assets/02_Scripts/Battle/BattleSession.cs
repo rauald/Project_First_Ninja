@@ -231,6 +231,10 @@ public sealed class BattleSession : MonoBehaviour
     private readonly BattleDrops _drops = new();
     // waves
     private BattleWaveProgression _waves;
+    private float _dungeonTimeRemaining;
+    private bool _hasSpawnedDungeonWave;
+    private int _dungeonChoicesRemaining;
+    private readonly DungeonEnemyBehavior _dungeonEnemy = new();
     // 캐릭터
     private BattleCharacterSetup _character;
     // 플레이어 몸체 반경
@@ -472,6 +476,10 @@ public sealed class BattleSession : MonoBehaviour
     {
         // 게임에 게임 설정
         _game = game;
+        if (_game.IsDungeonBattle)
+        {
+            _dungeonEnemy.Prepare(_actors, _attackIcons[7], _attackIcons);
+        }
         // 데이터
         DataManager data = DataManager.Instance;
         // 전투 레벨 데이터에 표 조회 설정
@@ -479,17 +487,11 @@ public sealed class BattleSession : MonoBehaviour
         // 풀 설정에 전투 풀 설정 생성 설정
         _poolSetup = new BattlePoolSetup(_actors, _attackIcons[7], _monsterPrefabs);
         // 몬스터 목록에 전투 몬스터 목록 생성 설정
-        _enemyRoster = new BattleEnemyRoster(this, _poolSetup, _map, _monsterPrefabs,
-            // 표 조회 인수 전달
-            data.GetTable("StageData"), data.GetTable("MonsterData"), data.GetTable("DefaultData"));
+        CreateEnemyRoster(data);
         // 스킬 Combat에 전투 스킬 Combat 생성 설정
-        _skillCombat = new BattleSkillCombat(this, _player, _camera, _map, _hud, _attackIcons, _elementalRanges,
-            // 이동 인수 전달
-            _movement, _playerHealth, Enemies, () => _kills, RemoveEnemy, MoveEnemy);
+        CreateSkillCombat();
         // waves에 전투 파동 성장 생성 설정
-        _waves = new BattleWaveProgression(_enemyRoster.HasLivingMonsters, TrySpawnEnemy,
-            // 몬스터 목록 비우기 몬스터목록 인수 전달
-            _enemyRoster.ClearMonsters, _hud.ShowSpawnWarning);
+        CreateWaveProgression();
         // 풀 설정 준비까지 대기
         yield return _poolSetup.Prepare(CHEST_COUNT);
         // 효과 풀목록 준비까지 대기
@@ -511,6 +513,12 @@ public sealed class BattleSession : MonoBehaviour
         StopAllCoroutines();
         // 몬스터 목록 초기화
         _enemyRoster.Reset();
+        if (_game.IsDungeonBattle)
+        {
+            CreateEnemyRoster(DataManager.Instance);
+            CreateWaveProgression();
+            CreateSkillCombat();
+        }
         // 풀 순회 항목
         foreach (var pool in _skillPools.Values) pool.ReturnAll();
         // 풀 순회 항목
@@ -529,6 +537,11 @@ public sealed class BattleSession : MonoBehaviour
         _kills = 0;
         // 레벨 위 초기화
         _levelUp.Reset(_battleLevelData);
+        _hasSpawnedDungeonWave = false;
+        _dungeonEnemy.Reset();
+        _dungeonChoicesRemaining = _game.IsDungeonBattle ? 20 : 0;
+        _dungeonTimeRemaining = _game.IsDungeonBattle
+            ? _game.Dungeons.GetTimeLimit(_game.ActiveDungeon, _stageId) : 0f;
         // 각성기 초기화
         _awakening.Reset();
         // 결과 초기화
@@ -542,7 +555,7 @@ public sealed class BattleSession : MonoBehaviour
         // 이동 초기화
         _movement.Reset();
         // 지형 설정
-        _map.SetTerrain(_game.Stages.GetMapType(_stageId));
+        _map.SetTerrain(_game.Stages.GetMapType(_game.IsDungeonBattle ? 1 : _stageId));
         // 캐릭터목록
         CharacterProgression characters = _game.Characters;
         // 캐릭터
@@ -560,12 +573,19 @@ public sealed class BattleSession : MonoBehaviour
             // 캐릭터목록 항목 인수 전달
             _characters[character - 1], _characterAnimations[character - 1]);
         // 상자목록 소환
-        _enemyRoster.SpawnChests(CHEST_COUNT, _chestSprite);
+        if (!_game.IsDungeonBattle)
+        {
+            _enemyRoster.SpawnChests(CHEST_COUNT, _chestSprite);
+        }
 
         // Stick 초기화
         _input.ResetStick();
         // 모달 닫기
         _hud.CloseModal();
+        if (_dungeonChoicesRemaining > 0)
+        {
+            DrawDungeonChoice();
+        }
         // 플레이어 추적
         FollowPlayer();
         // 전투화면 갱신
@@ -596,7 +616,8 @@ public sealed class BattleSession : MonoBehaviour
     {
         // 보너스
         int bonus = TalentValue(TalentEffectType.MoveSpeed) + EquipmentValue(GearEffect.MoveSpeed);
-        return _character.MoveSpeed * .32f * (1f + bonus / 1000f) * (1f + Skills.GetPassiveBonus(6) / 1000f);
+        float dungeonSlow = _dungeonEnemy.SlowRemaining > 0f ? .65f : 1f;
+        return _character.MoveSpeed * .32f * (1f + bonus / 1000f) * (1f + Skills.GetPassiveBonus(6) / 1000f) * dungeonSlow;
     }
 
 
@@ -628,7 +649,17 @@ public sealed class BattleSession : MonoBehaviour
             _playerBodyRadius, _map, Enemies);
 
         // waves 진행
-        _waves.Advance(delta, _waveInterval);
+        if (_game.IsDungeonBattle)
+        {
+            if (!AdvanceDungeonWave(delta))
+            {
+                return;
+            }
+        }
+        else
+        {
+            _waves.Advance(delta, _waveInterval);
+        }
         // 몬스터목록 이동
         MoveEnemies(delta, position);
         // 플레이어 체력 현재 이하 0 확인
@@ -653,7 +684,8 @@ public sealed class BattleSession : MonoBehaviour
         // 계산값 그리고 계산값 그리고 반대 계산값 그리고 반대
         // 드롭목록 보유 대기중 획득 확인
         // 몬스터 입력
-        if (_waves.HasFinalBossSpawned && !Enemies.Any(enemy => !enemy.IsChest) && !_hud.HasModal
+        if ((_game.IsDungeonBattle ? _hasSpawnedDungeonWave : _waves.HasFinalBossSpawned)
+            && !Enemies.Any(enemy => !enemy.IsChest) && !_hud.HasModal
             // 반대 드롭목록 보유 대기중 획득도 검사
             && !_drops.HasPendingPickup)
         {
@@ -711,6 +743,78 @@ public sealed class BattleSession : MonoBehaviour
         return _enemyRoster.TrySpawn(_stageId, field, experienceRow, wave, _player.transform.position, _playerBodyRadius);
     }
 
+    private bool AdvanceDungeonWave(float delta)
+    {
+        if (!_hasSpawnedDungeonWave)
+        {
+            _hasSpawnedDungeonWave = _enemyRoster.TrySpawn(_stageId, 2, 8, 1,
+                _player.transform.position, _playerBodyRadius);
+            if (_hasSpawnedDungeonWave)
+            {
+                Enemy enemy = Enemies[0];
+                Vector2 player = _player.transform.position;
+                float distance = Mathf.Max(3f, enemy.BodyRadius + _playerBodyRadius + .5f);
+                enemy.BodyPosition = _map.ClampInside(player + Vector2.up * distance, enemy.BodyRadius);
+                enemy.View.transform.position = enemy.BodyPosition;
+            }
+        }
+
+        _dungeonTimeRemaining = Mathf.Max(0f, _dungeonTimeRemaining - delta);
+        if (_dungeonTimeRemaining > 0f)
+        {
+            return true;
+        }
+
+        RefreshHud();
+        Finish(false);
+        return false;
+    }
+
+    private void CreateEnemyRoster(DataManager data)
+    {
+        CsvTable stages = data.GetTable("StageData");
+        CsvTable monsters = data.GetTable("MonsterData");
+        if (_game.IsDungeonBattle)
+        {
+            int stage = _game.ActiveStageId;
+            int id = _game.Dungeons.GetMonsterId(_game.ActiveDungeon, stage);
+            stages = DungeonBattleTables.CreateStage(stage, id);
+            monsters = DungeonBattleTables.CreateMonster(monsters, id, stage);
+        }
+
+        _enemyRoster = new BattleEnemyRoster(this, _poolSetup, _map, _monsterPrefabs,
+            stages, monsters, data.GetTable("DefaultData"));
+    }
+
+    private void CreateWaveProgression()
+    {
+        _waves = new BattleWaveProgression(_enemyRoster.HasLivingMonsters, TrySpawnEnemy,
+            _enemyRoster.ClearMonsters, _hud.ShowSpawnWarning);
+    }
+
+    private void CreateSkillCombat()
+    {
+        _skillCombat = new BattleSkillCombat(this, _player, _camera, _map, _hud, _attackIcons, _elementalRanges,
+            _movement, _playerHealth, Enemies, () => _kills, RemoveEnemy, MoveEnemy);
+    }
+
+    private void DrawDungeonChoice()
+    {
+        if (_dungeonChoicesRemaining == 0)
+        {
+            return;
+        }
+
+        if (DrawChoices())
+        {
+            _levelUp.AdvanceDungeonLevel();
+        }
+        else
+        {
+            _dungeonChoicesRemaining = 0;
+        }
+    }
+
     /// <summary>
     /// 몬스터 이동
     /// </summary>
@@ -739,8 +843,27 @@ public sealed class BattleSession : MonoBehaviour
     {
         // 회피
         float dodge = _character.Dodge + TalentValue(TalentEffectType.Dodge) + EquipmentValue(GearEffect.Dodge);
+        if (_game.IsDungeonBattle)
+        {
+            if (Enemies.Count > 0)
+            {
+                _dungeonEnemy.Advance(Enemies[0], player, delta, _character.Passives[7], dodge, MoveEnemy,
+                    RemoveEnemy, ApplyMonsterHit, () => _playerHealth.ApplyDamage(float.MaxValue), GetDungeonSafePosition,
+                    _map, _camera);
+            }
+            return;
+        }
+
         _enemyRoster.Advance(delta, player, _playerBodyRadius, _stageId, _character.Passives[7], dodge,
             RemoveEnemy, ApplyMonsterHit);
+    }
+
+    private Vector2 GetDungeonSafePosition(Vector2 player)
+    {
+        Vector2 viewCenter = _camera.transform.position;
+        float radius = Mathf.Min(_camera.orthographicSize * _camera.aspect, _camera.orthographicSize) - 1.25f;
+        Vector2 candidate = viewCenter + Random.insideUnitCircle.normalized * Mathf.Max(0f, radius * .8f);
+        return _map.ClampInside(candidate, 1.25f);
     }
 
     /// <summary>
@@ -775,6 +898,10 @@ public sealed class BattleSession : MonoBehaviour
     /// </param>
     private void RemoveEnemy(Enemy enemy)
     {
+        if (_game.IsDungeonBattle)
+        {
+            _dungeonEnemy.HideSafeZone();
+        }
         // 위치 위치
         Vector2 position = enemy.View.transform.position;
         // 유형
@@ -803,9 +930,11 @@ public sealed class BattleSession : MonoBehaviour
             }
         }
         // 수량
-        int amount = type == 0 ? enemy.ExperienceReward : type == 1 ? 100 : 1;
-        // 드롭목록 소환
-        _drops.Spawn(_poolSetup, type, amount, position, _experienceSprites, _silverSprite, _goldSprite);
+        if (!_game.IsDungeonBattle)
+        {
+            int amount = type == 0 ? enemy.ExperienceReward : type == 1 ? 100 : 1;
+            _drops.Spawn(_poolSetup, type, amount, position, _experienceSprites, _silverSprite, _goldSprite);
+        }
         // 몬스터 목록 몬스터 제거
         _enemyRoster.Remove(enemy);
     }
@@ -973,6 +1102,12 @@ public sealed class BattleSession : MonoBehaviour
                 // 트랜스폼 위치 인수 전달
                 _player.transform.position, .75f, .65f, 1);
         }
+        if (_dungeonChoicesRemaining > 0)
+        {
+            _dungeonChoicesRemaining--;
+            DrawDungeonChoice();
+        }
+
         // 전투화면 갱신
         RefreshHud();
     }
@@ -1044,7 +1179,14 @@ public sealed class BattleSession : MonoBehaviour
         int target = TargetExperience;
         _hud.Refresh(_levelUp.Level, target > 0 ? Mathf.Clamp01(_levelUp.Experience / target) : 1f, _playerHealth.Current / MaxHealth, _drops.Silver, _drops.Gold,
             _character.HasAwakening, _awakening.HasCast);
-        _hud.SetWaveStatus(_waves.Wave, BattleWaveProgression.FINAL_WAVE, _waves.Remaining);
+        if (_game.IsDungeonBattle)
+        {
+            _hud.SetDungeonTime(_dungeonTimeRemaining);
+        }
+        else
+        {
+            _hud.SetWaveStatus(_waves.Wave, BattleWaveProgression.FINAL_WAVE, _waves.Remaining);
+        }
     }
 
     /// <summary>
@@ -1055,6 +1197,7 @@ public sealed class BattleSession : MonoBehaviour
     /// </param>
     private void Finish(bool isVictory)
     {
+        _dungeonEnemy.HideSafeZone();
         // 결과 종료
         _result.Finish(isVictory);
         // Flights 종료

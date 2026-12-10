@@ -191,6 +191,13 @@ public sealed class BattleHud : MonoBehaviour
         _waveTimer.text = wave == finalWave ? "최종 웨이브" : $"다음 웨이브까지 {seconds}초";
     }
 
+    internal void SetDungeonTime(float remaining)
+    {
+        int seconds = Mathf.CeilToInt(remaining);
+        _waveLabel.text = "웨이브 1 / 1";
+        _waveTimer.text = $"남은 시간 {seconds / 60:00}:{seconds % 60:00}";
+    }
+
     /// <summary>
     /// 소환 경고 표시
     /// </summary>
@@ -741,13 +748,15 @@ public sealed class BattleHud : MonoBehaviour
     /// <param name="canAdvance">
     /// 진행 여부
     /// </param>
-    public void ShowResult(bool isVictory, int kills, long silver, long gold, bool isSaved, bool canAdvance)
+    public void ShowResult(bool isVictory, int kills, long silver, long gold, bool isSaved, bool canAdvance,
+        string materialReward = null)
     {
         // 결과 제목 문구에 여부 승리에 따라 값 선택 설정
         _resultTitle.text = isVictory ? "승리" : "실패";
         // 결과 Details 문구에 식의 값 더하기 계산값에
         // 따라 값 선택 설정
         _resultDetails.text = $"처치한 몬스터  {kills:N0}\n획득 은자  {silver:N0}\n획득 금자  {gold:N0}"
+            + (materialReward == null ? string.Empty : $"\n{materialReward}")
             // 여부 저장된 처리
             + (isSaved ? string.Empty : "\n보상을 저장하지 못했습니다.");
         // 로비 interactable에 여부 저장된 설정

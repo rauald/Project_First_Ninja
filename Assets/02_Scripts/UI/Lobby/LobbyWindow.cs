@@ -264,6 +264,11 @@ public sealed class LobbyWindow : MonoBehaviour, IWindowable
         UIManager.Instance.Window.Open(WindowType.StageSelect);
     }
 
+    public void OpenDungeon()
+    {
+        UIManager.Instance.Window.Open(WindowType.Dungeon);
+    }
+
     // 설정 Pop 위 열기
     public void OpenSettingsPopUp()
     {

@@ -34,6 +34,24 @@ public sealed class GameManager : Singleton<GameManager>
     public StageProgression Stages { get; private set; }
     // 액티브 스테이지 ID
     public int ActiveStageId { get; private set; }
+    internal DungeonProgression Dungeons { get; private set; }
+    internal int ActiveDungeon { get; private set; } = -1;
+    internal bool IsDungeonBattle => ActiveDungeon >= 0;
+
+    internal bool TryEnterDungeon(int dungeon, int stage)
+    {
+        if (_isLoading || SceneManager.GetActiveScene().buildIndex != (int)SceneType.Lobby
+            || Dungeons == null || !Dungeons.CanEnter(dungeon, stage, Dungeons.Now))
+        {
+            return false;
+        }
+
+        ActiveDungeon = dungeon;
+        ActiveStageId = stage;
+        _hasSettledStage = false;
+        StartAsyncLoad(SceneType.Game);
+        return true;
+    }
     // 저장
     public SaveLoadManager Save => _save;
 
@@ -133,6 +151,7 @@ public sealed class GameManager : Singleton<GameManager>
         }
 
         // 액티브 스테이지 ID에 스테이지 ID 설정
+        ActiveDungeon = -1;
         ActiveStageId = stageId;
         // 보유 Settled 스테이지에 거짓 설정
         _hasSettledStage = false;
@@ -182,6 +201,19 @@ public sealed class GameManager : Singleton<GameManager>
     /// </returns>
     public bool TrySettleBattle(bool isVictory, long collectedSilver, long collectedGold, out long silver, out long gold)
     {
+        if (IsDungeonBattle)
+        {
+            silver = gold = 0;
+            if (_hasSettledStage || SceneManager.GetActiveScene().buildIndex != (int)SceneType.Game)
+            {
+                return false;
+            }
+
+            _hasSettledStage = Dungeons.TrySettle(ActiveDungeon, ActiveStageId, Dungeons.Now, isVictory,
+                out silver, out gold);
+            return _hasSettledStage;
+        }
+
         // 은자에 금자 설정값 0 설정
         silver = gold = 0;
         // 계산값 또는 계산값 또는 계산값 다름 계산값 또는 반대
@@ -213,6 +245,20 @@ public sealed class GameManager : Singleton<GameManager>
     /// </returns>
     public bool TryRestartBattle(int stageId)
     {
+        if (IsDungeonBattle)
+        {
+            if (!_hasSettledStage || SceneManager.GetActiveScene().buildIndex != (int)SceneType.Game
+                || (stageId != ActiveStageId && stageId != ActiveStageId + 1)
+                || !Dungeons.CanEnter(ActiveDungeon, stageId, Dungeons.Now))
+            {
+                return false;
+            }
+
+            ActiveStageId = stageId;
+            _hasSettledStage = false;
+            return true;
+        }
+
         // 계산값 또는 계산값 또는 계산값 또는 반대 Enter
         // 가능여부 확인
         if (!_hasSettledStage || SceneManager.GetActiveScene().buildIndex != (int)SceneType.Game
@@ -341,6 +387,7 @@ public sealed class GameManager : Singleton<GameManager>
                 Talents = new TalentService(DataManager.Instance.GetTable("AbilityData"), _save.CurData, _save.SaveData);
                 // 스테이지목록에 스테이지 성장 생성 설정
                 Stages = new StageProgression(DataManager.Instance.GetTable("StageData"), _save.CurData, _save.SaveData);
+                Dungeons = new DungeonProgression(DataManager.Instance.GetTable, _save.CurData, _save.SaveData);
                 // 캐릭터목록 초기화
                 Characters.Initialize();
                 // 인스턴스 초기화

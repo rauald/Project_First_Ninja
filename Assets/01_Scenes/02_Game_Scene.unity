@@ -325,6 +325,14 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 2a9e90bc598a4a8693e67f83ccab668f, type: 3}
   - {fileID: 11400000, guid: 35b72e92e89349cfadfd3e53070a47dc, type: 3}
   - {fileID: 11400000, guid: 6327655cab224665871ef228d4220d36, type: 3}
+  - {fileID: 1092576685706814699, guid: d76a700b756d1a8459088ac84be84523, type: 3}
+  - {fileID: 7563531676965444295, guid: 8a1351566047e6e4289a0e33160128eb, type: 3}
+  - {fileID: 1570233207451326361, guid: 1b0a4785073e3b74db0678ad92236aa9, type: 3}
+  - {fileID: 4464542920990216022, guid: 5215e372d0a49b84fb6b49102600e7ea, type: 3}
+  - {fileID: 885269624612023646, guid: 1892bde42826ed348ba26f5e38b48d52, type: 3}
+  - {fileID: 2547135278296127644, guid: 4e996c42eed866a458e31046d0b52cb5, type: 3}
+  - {fileID: 6118796865525836405, guid: 475236a515c50144a878c4e72b4c1694, type: 3}
+  - {fileID: 6316053110824097179, guid: e0debc7db00cb914090847ed5e1b2378, type: 3}
   _characterAnimations:
   - {fileID: 9100000, guid: c2fc44f6c858473685a60aecfa869357, type: 2}
   - {fileID: 9100000, guid: bd6f315d56984ab8a7c1f1893a572d6d, type: 2}

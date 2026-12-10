@@ -1,0 +1,4 @@
+[mcp_servers.unity]
+url = "http://127.0.0.1:8080/mcp"
+enabled_tools = ["manage_scene", "read_console", "manage_editor", "find_gameobjects", "manage_gameobject", "manage_components", "manage_prefabs", "execute_menu_item", "refresh_unity", "manage_animation", "manage_asset", "run_tests", "get_test_job"]
+default_tools_approval_mode = "prompt"

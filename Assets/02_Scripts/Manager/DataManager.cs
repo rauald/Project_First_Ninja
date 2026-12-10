@@ -61,6 +61,18 @@ public sealed class DataManager : Singleton<DataManager>
         CsvTable stages = data["StageData"];
         // 몬스터목록
         CsvTable monsters = data["MonsterData"];
+        foreach (string name in DungeonProgression.TableNames)
+        {
+            CsvTable dungeon = data[name];
+            for (int stage = 1; stage <= DungeonProgression.STAGE_COUNT; stage++)
+            {
+                if (!dungeon.Contains(stage) || !monsters.Contains(dungeon.GetInt(stage, 0))
+                    || dungeon.GetInt(stage, 1) <= 0)
+                {
+                    throw new FormatException($"{name} {stage}단계의 몬스터 또는 제한시간을 확인하세요.");
+                }
+            }
+        }
         // 스테이지 ID 순회 항목
         foreach (int stageId in stages.GetIds())
         {

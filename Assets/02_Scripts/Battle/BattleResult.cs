@@ -57,11 +57,16 @@
         // settled 금자 추출 값
         _isSettled = game.TrySettleBattle(_isVictory, silver, gold, out long settledSilver, out long settledGold);
         // 다음
-        int next = game.Stages.GetNextStage(stage);
+        int next = GetNextStage(game, stage);
+        bool canEnterNext = game.IsDungeonBattle
+            ? game.Dungeons.CanEnter(game.ActiveDungeon, next, System.DateTime.Now)
+            : next > 0 && game.Stages.CanEnter(next);
         // 결과 표시
         hud.ShowResult(_isVictory, kills, _isSettled ? settledSilver : silver, _isSettled ? settledGold : gold,
             // 여부 Settled 인수 전달
-            _isSettled, _isVictory && next > 0 && game.Stages.CanEnter(next));
+            _isSettled, _isVictory && canEnterNext,
+            _isSettled && _isVictory && game.IsDungeonBattle
+                ? game.Dungeons.GetMaterialReward(game.ActiveDungeon, stage) : null);
     }
 
     /// <summary>
@@ -86,7 +91,7 @@
             return false;
         }
 
-        return game.TryRestartBattle(isNext ? game.Stages.GetNextStage(stage) : stage);
+        return game.TryRestartBattle(isNext ? GetNextStage(game, stage) : stage);
     }
 
     /// <summary>
@@ -111,6 +116,12 @@
         {
             // 거짓 반환
             return false;
+        }
+
+        if (game.IsDungeonBattle)
+        {
+            game.StartAsyncLoad(SceneType.Lobby);
+            return true;
         }
 
         // 반대 여부 Settled 확인
@@ -145,4 +156,7 @@
             game.StartAsyncLoad(SceneType.Lobby);
         }
     }
+
+    private static int GetNextStage(GameManager game, int stage) =>
+        game.IsDungeonBattle ? stage + 1 : game.Stages.GetNextStage(stage);
 }
