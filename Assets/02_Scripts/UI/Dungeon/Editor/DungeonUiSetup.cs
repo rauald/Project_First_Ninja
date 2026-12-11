@@ -5,7 +5,7 @@ using UnityEditor.Events;
 using UnityEngine;
 using UnityEngine.UI;
 
-internal static class DungeonUiSetup
+internal static partial class DungeonUiSetup
 {
     private const string PREFAB = "Assets/03_Prefabs/Manager/UIManager.prefab";
     private const string ART = "Assets/04_Arts/00_Image/UI/Etc/";
@@ -110,6 +110,7 @@ internal static class DungeonUiSetup
         modal.gameObject.SetActive(false);
         toast.gameObject.SetActive(false);
         screen.gameObject.SetActive(false);
+        ApplyArtwork(root);
     }
 
     private static void SetReferences(Object component, params (string Name, Object Value)[] references)

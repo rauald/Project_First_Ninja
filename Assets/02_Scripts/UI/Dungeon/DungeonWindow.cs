@@ -16,6 +16,10 @@ public sealed class DungeonWindow : MonoBehaviour, IWindowable
     [SerializeField] private GameObject[] _locks;
     [SerializeField] private DungeonEntryPopUp _entry;
     [SerializeField] private TextMeshProUGUI _toast;
+    [SerializeField] private TextMeshProUGUI[] _categoryAttempts;
+    [SerializeField] private TextMeshProUGUI _elementAttempts;
+    private TextMeshProUGUI _silver;
+    private TextMeshProUGUI _gold;
     private Coroutine _toastRoutine;
 
     public void ResetUI()
@@ -24,6 +28,8 @@ public sealed class DungeonWindow : MonoBehaviour, IWindowable
         _elements.SetActive(false);
         _categories.SetActive(true);
         _toast.gameObject.SetActive(false);
+        RefreshBalances();
+        RefreshAttempts();
     }
 
     public void ShowElements()
@@ -36,6 +42,7 @@ public sealed class DungeonWindow : MonoBehaviour, IWindowable
 
         _categories.SetActive(false);
         _elements.SetActive(true);
+        RefreshAttempts();
     }
 
     public void OpenDungeon(int dungeon)
@@ -75,6 +82,44 @@ public sealed class DungeonWindow : MonoBehaviour, IWindowable
         _toast.text = message;
         _toast.gameObject.SetActive(true);
         _toastRoutine = StartCoroutine(HideToast());
+    }
+
+    private void RefreshBalances()
+    {
+        if (transform.Find("TopBar") == null)
+        {
+            return;
+        }
+
+        LobbyWindow.BindCurrencyLabels(transform, ref _silver, ref _gold);
+        CharacterProgression characters = GameManager.Instance.Characters;
+        _silver.text = CurrencyFormatter.Format(characters.GetAmount(0, 0));
+        _gold.text = CurrencyFormatter.Format(characters.GetAmount(0, 1));
+    }
+
+    private void RefreshAttempts()
+    {
+        if (_categoryAttempts == null || _categoryAttempts.Length != 3 || _elementAttempts == null)
+        {
+            return;
+        }
+
+        DungeonProgression progress = GameManager.Instance.Dungeons;
+        DateTime date = progress.Now;
+        int remaining = 0;
+        int total = 0;
+        for (int dungeon = 0; dungeon < _locks.Length; dungeon++)
+        {
+            if (DungeonProgression.IsOpen(dungeon, date.DayOfWeek))
+            {
+                remaining += progress.GetRemainingEntries(dungeon, date);
+                total += DungeonProgression.DAILY_LIMIT;
+            }
+        }
+
+        _categoryAttempts[0].text = _elementAttempts.text = $"{remaining} / {total}";
+        _categoryAttempts[1].text = $"{progress.GetRemainingEntries(6, date)} / {DungeonProgression.DAILY_LIMIT}";
+        _categoryAttempts[2].text = $"{progress.GetRemainingEntries(7, date)} / {DungeonProgression.DAILY_LIMIT}";
     }
 
     private IEnumerator HideToast()
