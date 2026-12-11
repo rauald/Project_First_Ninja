@@ -129,6 +129,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     private void OnDisable()
     {
         CloseExchange();
+        CloseModal();
         _drawPresentation.Close();
     }
 

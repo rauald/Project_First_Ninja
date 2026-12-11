@@ -482,6 +482,13 @@
 
 ## FUNC-015 — 상점 화면
 
+### 상점 팝업 계층
+
+- 2026-12-11. `UIManager.prefab`에서 `Shop_Modal`과 `Shop_Exchange_PopUp`을 `PopUpManager`의 직속 자식으로 이동했다. 기존 Inspector 참조와 RectTransform 설정을 유지했다.
+- `ShopWindow.OnDisable`에서 확률 모달과 금자 교환 팝업을 모두 닫는다.
+- Unity 6000.3.9f1 Play Mode에서 두 팝업의 직속 부모와 초기 비활성 상태를 확인했다. 고급·일반 확률 버튼과 닫기, 금자 1·10·100개 교환 버튼과 취소, 로비 전환 시 두 팝업이 닫히는 동작을 확인했다. 검증 종료 전 콘솔 오류는 0건이었다.
+- 실제 화면 배치와 교환 확정은 미검증이다.
+
 - 날짜 2026-11-21
 - 관련 기획은 UI_기조.xlsb의 <상점 화면>과 <기능 팝업>, 장비_기조.xlsb의 뽑기 확률 및 N등급 지급 규칙이다.
 - 상점 UI는 00_Tilte_Scene.unity의 Canvas/SafeArea/WindowManager/Shop_Window에 배치했다. ShopContent 아래 PremiumDraw, NormalDraw, GoldExchange의 RectTransform을 Inspector에서 수정할 수 있다. TopBar와 BottomBar는 기존 재화, 설정, 메뉴 구조를 사용한다. 패널과 버튼은 임시 배치다.
