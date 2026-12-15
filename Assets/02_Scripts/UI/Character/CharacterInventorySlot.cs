@@ -14,8 +14,17 @@ public sealed class CharacterInventorySlot : MonoBehaviour
     [SerializeField] private GameObject _lock;
     // 장착된
     [SerializeField] private GameObject _equipped;
-    // 버튼
     [SerializeField] private Button _button;
+    private CharacterWindow _window;
+    private int _characterId;
+
+    public void OpenCharacter()
+    {
+        if (_button.interactable)
+        {
+            _window?.OpenCharacter(_characterId);
+        }
+    }
 
     /// <summary>
     /// 캐릭터 갱신
@@ -53,9 +62,7 @@ public sealed class CharacterInventorySlot : MonoBehaviour
         _lock.SetActive(!state.IsAvailable);
         // 장착된 활성 상태 설정
         _equipped.SetActive(characters.EquippedCharacterId == id);
-        // 전체 Listeners 제거
-        _button.onClick.RemoveAllListeners();
-        // 리스너 추가
-        _button.onClick.AddListener(() => window.OpenCharacter(id));
+        _window = window;
+        _characterId = id;
     }
 }

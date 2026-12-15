@@ -48,8 +48,6 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     [SerializeField] private ScrollRect _oddsScroll;
     // 확률 Headings 배열
     [SerializeField] private RectTransform[] _oddsHeadings;
-    // 닫기
-    [SerializeField] private Button _close;
     // 뽑기 표시
     [SerializeField] private ShopDrawPresentation _drawPresentation;
     // 장비 Art
@@ -72,58 +70,15 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     // 오브젝트 로드 시 초기화
     private void Awake()
     {
-        // 반복인덱스 미만 뽑기 버튼목록 길이 동안 반복
-        // 반복인덱스
-        for (int i = 0; i < _drawButtons.Length; i++)
-        {
-            // Premium 여부
-            bool isPremium = i < 2;
-            // 개수
-            int count = i % 2 == 0 ? 1 : 10;
-            // 리스너 추가
-            _drawButtons[i].onClick.AddListener(() => RequestDraw(isPremium, count));
-        }
-
-        // 리스너 추가
-        _oddsButtons[0].onClick.AddListener(() => ShowOdds(true));
-        // 리스너 추가
-        _oddsButtons[1].onClick.AddListener(() => ShowOdds(false));
-        // 반복인덱스 미만 교환 버튼목록 길이 동안 반복
-        // 반복인덱스
-        for (int i = 0; i < _exchangeButtons.Length; i++)
-        {
-            // 개수
-            int count = EXCHANGE_COUNTS[i];
-            // 리스너 추가
-            _exchangeButtons[i].onClick.AddListener(() => OpenExchange(count));
-        }
-
-        // 리스너 추가
-        _exchangeMin.onClick.AddListener(() => SetExchangeRepetitions(1));
-        // 리스너 추가
-        _exchangeDecrease.onClick.AddListener(() => SetExchangeRepetitions(_exchangeRepetitions - 1));
-        // 리스너 추가
-        _exchangeIncrease.onClick.AddListener(() => SetExchangeRepetitions(_exchangeRepetitions + 1));
-        // 리스너 추가
-        _exchangeMax.onClick.AddListener(() => SetExchangeRepetitions(Shop.GetMaxExchangeRepetitions(_exchangeOffer)));
-        // 리스너 추가
-        _exchangeConfirm.onClick.AddListener(ConfirmExchange);
-        // 리스너 추가
-        _exchangeCancel.onClick.AddListener(CloseExchange);
-        // 전환 순회 항목
-        foreach (Toggle toggle in _skipAnimationToggles)
-        {
-            // 리스너 추가
-            toggle.onValueChanged.AddListener(SetSkipAnimation);
-        }
-        // Skip 애니메이션 설정
         SetSkipAnimation(false);
-
-        // 리스너 추가
-        _close.onClick.AddListener(CloseModal);
-        // 재시도 동작 설정
         _drawPresentation.SetRetryAction(RequestDraw);
     }
+
+    public void RequestPremiumDraw(int count) => RequestDraw(true, count);
+    public void RequestNormalDraw(int count) => RequestDraw(false, count);
+    public void DecreaseExchange() => SetExchangeRepetitions(_exchangeRepetitions - 1);
+    public void IncreaseExchange() => SetExchangeRepetitions(_exchangeRepetitions + 1);
+    public void MaximizeExchange() => SetExchangeRepetitions(Shop.GetMaxExchangeRepetitions(_exchangeOffer));
 
     // 상점 창 비활성화 처리
     private void OnDisable()
@@ -269,7 +224,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     /// <param name="isSkipAnimation">
     /// 건너뛰기 애니메이션 여부
     /// </param>
-    private void SetSkipAnimation(bool isSkipAnimation)
+    public void SetSkipAnimation(bool isSkipAnimation)
     {
         _isSkipAnimation = isSkipAnimation;
         // 전환 순회 항목
@@ -285,7 +240,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     /// <param name="count">
     /// 개수
     /// </param>
-    private void OpenExchange(int count)
+    public void OpenExchange(int count)
     {
         _exchangeOffer = count;
         SetExchangeRepetitions(1);
@@ -299,7 +254,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     /// <param name="repetitions">
     /// 반복횟수
     /// </param>
-    private void SetExchangeRepetitions(int repetitions)
+    public void SetExchangeRepetitions(int repetitions)
     {
         // 최대
         int max = Shop.GetMaxExchangeRepetitions(_exchangeOffer);
@@ -329,7 +284,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     }
 
     // 확인 교환
-    private void ConfirmExchange()
+    public void ConfirmExchange()
     {
         CloseExchange();
         // 메시지 추출 값
@@ -339,7 +294,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     }
 
     // 교환 닫기
-    private void CloseExchange()
+    public void CloseExchange()
     {
         _exchangePopup.SetActive(false);
     }
@@ -350,7 +305,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     /// <param name="isPremium">
     /// 고급 여부
     /// </param>
-    private void ShowOdds(bool isPremium)
+    public void ShowOdds(bool isPremium)
     {
         // 확률 행목록 개수 같음 0 확인
         if (_oddsRows.Count == 0)
@@ -456,7 +411,7 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     }
 
     // 모달 닫기
-    private void CloseModal()
+    public void CloseModal()
     {
         _modal.SetActive(false);
     }

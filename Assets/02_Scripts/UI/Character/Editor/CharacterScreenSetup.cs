@@ -134,6 +134,7 @@ public static class CharacterScreenSetup
             TextMeshProUGUI equipped = Label("Equipped", slot.transform, .02f, .78f, .98f, .99f, "장착 중", 24, new Color(1f, .85f, .3f));
             // 설정
             Set(item, "_portrait", portrait, "_label", label, "_level", level, "_lock", locked.gameObject, "_equipped", equipped.gameObject, "_button", button);
+            UnityEventTools.AddPersistentListener(button.onClick, item.OpenCharacter);
             // 슬롯목록 항목에 아이템 설정
             slots[i] = item;
         }
@@ -440,6 +441,10 @@ public static class CharacterScreenSetup
         SetArray(view, "_stats", stats);
         // 배열 설정
         SetArray(view, "_skills", skills);
+        for (int i = 0; i < skills.Length; i++)
+        {
+            UnityEventTools.AddIntPersistentListener(skills[i].onClick, view.ShowSkill, i);
+        }
         // 배열 설정
         SetArray(view, "_skillIcons", skillIcons);
         // 배열 설정

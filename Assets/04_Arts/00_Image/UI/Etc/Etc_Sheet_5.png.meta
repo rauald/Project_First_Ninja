@@ -272,6 +272,50 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_5_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6564c44f992410fb1c2d96cb599a9bb
+      internalID: 681004192359223901
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Etc_Sheet_5_7
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 80
+        width: 240
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7fbe43a8edb48b0a59bca00ef4d48ce
+      internalID: 681004192359223902
+      vertices: []
+      indices:
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -292,6 +336,8 @@ TextureImporter:
       Etc_Sheet_5_3: 5279488231516352045
       Etc_Sheet_5_4: 5724153739258103882
       Etc_Sheet_5_5: 5693267707625671612
+      Etc_Sheet_5_6: 681004192359223901
+      Etc_Sheet_5_7: 681004192359223902
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

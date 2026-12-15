@@ -36,12 +36,6 @@ public sealed class PopUpManager : MonoBehaviour
     // 오브젝트 로드 시 초기화
     private void Awake()
     {
-        // 리스너 추가
-        _alertConfirm.onClick.AddListener(ConfirmAlert);
-        // 리스너 추가
-        _alertCancel.onClick.AddListener(CloseAlert);
-        // 리스너 추가
-        _alertDismiss.onClick.AddListener(CloseAlert);
         // alert 확인 navigation에
         // Navigation 생성 설정
         _alertConfirm.navigation = new Navigation { mode = Navigation.Mode.Explicit, selectOnRight = _alertCancel };
@@ -181,7 +175,7 @@ public sealed class PopUpManager : MonoBehaviour
     }
 
     // 확인 Alert
-    private void ConfirmAlert()
+    public void ConfirmAlert()
     {
         // 동작 콜백
         Action action = _onConfirm;
@@ -190,7 +184,7 @@ public sealed class PopUpManager : MonoBehaviour
     }
 
     // Alert 닫기
-    private void CloseAlert()
+    public void CloseAlert()
     {
         // 시점 확인에 빈 참조 설정
         _onConfirm = null;

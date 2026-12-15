@@ -64,19 +64,17 @@ public sealed class EquipmentFusionView : MonoBehaviour
     {
         // 창에 창 설정
         _window = window;
-        // 리스너 추가
-        _confirm.onClick.AddListener(RequestFusion);
-        // 리스너 추가
-        _batch.onClick.AddListener(() => UIManager.Instance.PopUp.ShowChoice("일괄 합성하시겠습니까?", ConfirmBatch));
-        // 리스너 추가
-        _reset.onClick.AddListener(() =>
-        {
-            // 선택 초기화
-            ResetSelection();
-            // 장비 갱신
-            _window.RefreshEquipment();
-        // 이어진 식을 마무리
-        });
+    }
+
+    public void RequestBatchFusion()
+    {
+        UIManager.Instance.PopUp.ShowChoice("일괄 합성하시겠습니까?", ConfirmBatch);
+    }
+
+    public void ResetFusionSelection()
+    {
+        ResetSelection();
+        _window.RefreshEquipment();
     }
 
     // 선택 초기화
@@ -255,7 +253,7 @@ public sealed class EquipmentFusionView : MonoBehaviour
     }
 
     // 요청 합성
-    private void RequestFusion()
+    public void RequestFusion()
     {
         UIManager.Instance.PopUp.ShowChoice("합성하시겠습니까?", Confirm,
             (_targetIcon.sprite, _required.Count, _cost.RequiredCount, false),

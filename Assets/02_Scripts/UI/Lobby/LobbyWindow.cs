@@ -45,18 +45,6 @@ public sealed class LobbyWindow : MonoBehaviour, IWindowable
             return;
         }
 
-        // 리스너 추가
-        _testMenuButton.onClick.AddListener(() => _testMenuPanel.SetActive(!_testMenuPanel.activeSelf));
-        // 리스너 추가
-        _testModeButton.onClick.AddListener(ToggleTestMode);
-        // 리스너 추가
-        _testSilverButton.onClick.AddListener(AddTestSilver);
-        // 리스너 추가
-        _testGoldButton.onClick.AddListener(AddTestGold);
-        // 리스너 추가
-        _testMaterialsButton.onClick.AddListener(AddTestMaterials);
-        // 리스너 추가
-        _testResetButton.onClick.AddListener(RequestAccountReset);
         // 게임 객체 활성화
         _testMenuButton.gameObject.SetActive(true);
     }
@@ -71,7 +59,9 @@ public sealed class LobbyWindow : MonoBehaviour, IWindowable
     }
 
     // 테스트 모드 전환
-    private void ToggleTestMode()
+    public void ToggleTestMenu() => _testMenuPanel.SetActive(!_testMenuPanel.activeSelf);
+
+    public void ToggleTestMode()
     {
         // 캐릭터목록
         CharacterProgression characters = GameManager.Instance.Characters;
@@ -109,19 +99,19 @@ public sealed class LobbyWindow : MonoBehaviour, IWindowable
     }
 
     // 테스트 은자 추가
-    private void AddTestSilver()
+    public void AddTestSilver()
     {
         ReportTestReward(LobbyTestRewards.AddCurrency(GameManager.Instance.Save, 0));
     }
 
     // 테스트 금자 추가
-    private void AddTestGold()
+    public void AddTestGold()
     {
         ReportTestReward(LobbyTestRewards.AddCurrency(GameManager.Instance.Save, 1));
     }
 
     // 테스트 재료목록 추가
-    private void AddTestMaterials()
+    public void AddTestMaterials()
     {
         ReportTestReward(LobbyTestRewards.AddMaterials(GameManager.Instance.Save, DataManager.Instance.GetTable));
     }
@@ -144,7 +134,7 @@ public sealed class LobbyWindow : MonoBehaviour, IWindowable
     }
 
     // 요청 Account 초기화
-    private void RequestAccountReset()
+    public void RequestAccountReset()
     {
         UIManager.Instance.PopUp.ShowChoice("저장 정보를 모두 지우고 다시 시작할까요?", ResetAccount);
     }

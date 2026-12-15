@@ -41,6 +41,9 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
     // 합성 탭
     [SerializeField] private Button _fusionTab;
 
+    [SerializeField] private Sprite _selectedButtonSprite;
+    [SerializeField] private Sprite _unselectedButtonSprite;
+
     // 인벤토리 버튼목록
     private readonly List<Button> _inventoryButtons = new();
     // filter 버튼목록
@@ -53,21 +56,7 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
     {
         // 합성 초기화
         _fusion.Initialize(this);
-        // 리스너 추가
-        _equipmentTab.onClick.AddListener(() => SetFusionTab(false));
-        // 리스너 추가
-        _fusionTab.onClick.AddListener(OpenFusionTab);
-        // 인덱스 미만 filter 버튼목록 길이 동안 반복
-        // 인덱스
-        for (int index = 0; index < _filterButtons.Length; index++)
-        {
-            // 슬롯
-            EquipmentSlotType slot = (EquipmentSlotType)(index - 1);
-            // 리스너 추가
-            _filterButtons[index].onClick.AddListener(() => SelectInventoryFilter(slot));
-        }
-        // Filter 색상목록 갱신
-        RefreshFilterColors();
+        RefreshFilterSprites();
     }
 
     /// <summary>
@@ -106,7 +95,9 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
     }
 
     // 합성 탭 열기
-    internal void OpenFusionTab() => SetFusionTab(true);
+    public void OpenFusionTab() => SetFusionTab(true);
+
+    public void OpenEquipmentTab() => SetFusionTab(false);
 
     /// <summary>
     /// 합성 탭 설정
@@ -126,6 +117,8 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
         _equipmentTab.interactable = showFusion;
         // 합성 탭 interactable에 반대 표시 합성 설정
         _fusionTab.interactable = !showFusion;
+        _equipmentTab.image.sprite = showFusion ? _unselectedButtonSprite : _selectedButtonSprite;
+        _fusionTab.image.sprite = showFusion ? _selectedButtonSprite : _unselectedButtonSprite;
         // 장비 갱신
         RefreshEquipment();
         // 두루마리 인벤토리 끝 위
@@ -185,7 +178,7 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
             // 버튼
             Button button = _equipped[i];
             // 연결
-            Bind(button, item, GetSlotName(slot), false, inventory, false);
+            Bind(button, item, GetSlotName(slot), IsSpecial(item, inventory.Definitions), inventory, false);
         }
 
         // 인덱스
@@ -202,7 +195,7 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
                 && (_filter == EquipmentSlotType.None || entry.Slot == _filter))
             // Select 처리
             // 항목 입력
-            .Select(entry => (entry.Item, entry.Slot, IsSpecial: inventory.Definitions.GetInt(entry.Item.DefinitionId, 2) == 1))
+            .Select(entry => (entry.Item, entry.Slot, IsSpecial: IsSpecial(entry.Item, inventory.Definitions)))
             // 순서 By Descending 처리
             // 항목 입력
             .OrderByDescending(entry => entry.Item.IsEquipped)
@@ -274,6 +267,11 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
     internal Sprite GetRankSprite(int rank)
     {
         return (uint)rank < (uint)_rankSprites.Length ? _rankSprites[rank] : null;
+    }
+
+    private static bool IsSpecial(EquipmentInstanceData item, CsvTable definitions)
+    {
+        return item != null && definitions.GetInt(item.DefinitionId, 2) == 1;
     }
 
     /// <summary>
@@ -369,27 +367,23 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
         // 선택
         string selection = isFusion && isInventorySlot ? _fusion.GetSlotLabel(item) : "";
         // 그리기
-        button.GetComponent<EquipmentSlotView>().Render(icon, rank, label, item != null && item.IsEquipped, isSpecial, selection);
+        EquipmentSlotView view = button.GetComponent<EquipmentSlotView>();
+        view.Render(icon, rank, label, item != null && item.IsEquipped, isSpecial, selection);
         // 버튼 interactable에 아이템 다름 빈 참조
         // 그리고 계산값 또는 계산값 설정
         button.interactable = item != null && (!isFusion || isInventorySlot);
-        // 전체 Listeners 제거
-        button.onClick.RemoveAllListeners();
-        // 버튼 interactable 확인
-        if (button.interactable)
+        view.BindClick(this, button.interactable ? item : null);
+    }
+
+    internal void SelectEquipment(EquipmentInstanceData item)
+    {
+        if (_fusion.gameObject.activeSelf)
         {
-            // 여부 합성 확인
-            if (isFusion)
-            {
-                // 리스너 추가
-                button.onClick.AddListener(() => _fusion.Select(item));
-            }
-            // 앞선 조건과 다른 경우
-            else
-            {
-                // 리스너 추가
-                button.onClick.AddListener(() => _equipmentPopUp.ShowEquipment(item));
-            }
+            _fusion.Select(item);
+        }
+        else
+        {
+            _equipmentPopUp.ShowEquipment(item);
         }
     }
 
@@ -399,8 +393,9 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
     /// <param name="slot">
     /// 슬롯
     /// </param>
-    private void SelectInventoryFilter(EquipmentSlotType slot)
+    public void SelectInventoryFilter(int slotIndex)
     {
+        EquipmentSlotType slot = (EquipmentSlotType)slotIndex;
         // filter 같음 슬롯 확인
         if (_filter == slot)
         {
@@ -410,23 +405,21 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
 
         // filter에 슬롯 설정
         _filter = slot;
-        // Filter 색상목록 갱신
-        RefreshFilterColors();
+        RefreshFilterSprites();
         // 장비 갱신
         RefreshEquipment();
         // 두루마리 인벤토리 끝 위
         ScrollInventoryToTop();
     }
 
-    // Filter 색상목록 갱신
-    private void RefreshFilterColors()
+    private void RefreshFilterSprites()
     {
         // 인덱스
         for (int index = 0; index < _filterButtons.Length; index++)
         {
-            _filterButtons[index].image.color = index == (int)_filter + 1
-                ? new Color(.49f, .30f, .12f)
-                : new Color(.23f, .19f, .16f);
+            _filterButtons[index].image.sprite = index == (int)_filter + 1
+                ? _selectedButtonSprite
+                : _unselectedButtonSprite;
         }
     }
 

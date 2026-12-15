@@ -41,8 +41,6 @@ public sealed class TalentWindow : MonoBehaviour, IWindowable
     [SerializeField] private TextMeshProUGUI _detailStatus;
     // learn
     [SerializeField] private Button _learn;
-    // 닫기
-    [SerializeField] private Button _close;
 
     // nodes By ID 조회표
     private Dictionary<int, TalentNodeView> _nodesById;
@@ -56,15 +54,9 @@ public sealed class TalentWindow : MonoBehaviour, IWindowable
     {
         // node 입력
         _nodesById = _nodes.ToDictionary(node => node.Id);
-        // node 순회 항목
-        foreach (TalentNodeView node in _nodes)
-        {
-            node.Button.onClick.AddListener(() => OpenDetails(node));
-        }
-
-        _learn.onClick.AddListener(LearnSelected);
-        _close.onClick.AddListener(CloseDetails);
     }
+
+    public void OpenTalentDetails(int id) => OpenDetails(_nodesById[id]);
 
     // 화면 초기화
     public void ResetUI()
@@ -179,7 +171,7 @@ public sealed class TalentWindow : MonoBehaviour, IWindowable
     }
 
     // Learn 선택
-    private void LearnSelected()
+    public void LearnSelected()
     {
         // Learn 시도 확인
         // 메시지 추출 값
@@ -200,7 +192,7 @@ public sealed class TalentWindow : MonoBehaviour, IWindowable
     }
 
     // Details 닫기
-    private void CloseDetails()
+    public void CloseDetails()
     {
         _details.SetActive(false);
         _selected = null;
