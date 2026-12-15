@@ -20,6 +20,7 @@ public sealed class TalentTreeView : MonoBehaviour
     [SerializeField] private Color _unlearnedColor = new(0.72f, 0.72f, 0.72f, 1f);
     // nodes By ID 조회표
     private Dictionary<int, TalentNodeView> _nodesById;
+    private System.Action<TalentNodeView> _openDetails;
 
     // 시작 지점인 루트 특성 ID
     private const int ROOT_ID = 1;
@@ -34,13 +35,10 @@ public sealed class TalentTreeView : MonoBehaviour
     {
         // 선행 특성을 번호로 찾을 수 있게 한다.
         _nodesById = _nodes.ToDictionary(node => node.Id);
-        // 노드마다 선택 입력을 연결한다.
-        foreach (TalentNodeView node in _nodes)
-        {
-            // 선택한 노드를 상세 화면에 넘긴다.
-            node.Button.onClick.AddListener(() => openDetails(node));
-        }
+        _openDetails = openDetails;
     }
+
+    public void OpenTalentDetails(int id) => _openDetails(_nodesById[id]);
 
     // 특성 아이콘과 노드 연결을 배치한다.
     public void ResetTree()

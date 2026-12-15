@@ -33,15 +33,14 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
     // 합성 탭
     [SerializeField] private Button _fusionTab;
 
+    [SerializeField] private Sprite _selectedButtonSprite;
+    [SerializeField] private Sprite _unselectedButtonSprite;
+
     // 오브젝트 로드 시 초기화
     private void Awake()
     {
         // 합성 초기화
         _fusion.Initialize(this);
-        // 리스너 추가
-        _equipmentTab.onClick.AddListener(() => SetFusionTab(false));
-        // 리스너 추가
-        _fusionTab.onClick.AddListener(OpenFusionTab);
         _inventoryView.Initialize(Bind, RefreshEquipment);
     }
 
@@ -76,7 +75,9 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
     }
 
     // 합성 탭 열기
-    internal void OpenFusionTab() => SetFusionTab(true);
+    public void OpenFusionTab() => SetFusionTab(true);
+
+    public void OpenEquipmentTab() => SetFusionTab(false);
 
     /// <summary>
     /// 합성 탭 설정
@@ -96,6 +97,8 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
         _equipmentTab.interactable = showFusion;
         // 합성 탭 interactable에 반대 표시 합성 설정
         _fusionTab.interactable = !showFusion;
+        _equipmentTab.image.sprite = showFusion ? _unselectedButtonSprite : _selectedButtonSprite;
+        _fusionTab.image.sprite = showFusion ? _selectedButtonSprite : _unselectedButtonSprite;
         // 장비 목록을 다시 표시한다.
         RefreshEquipment();
         // 두루마리 인벤토리 끝 위
@@ -104,6 +107,11 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
 
     // 로딩 중 보유 장비 슬롯을 준비한다.
     internal void PrepareInventorySlots() => _inventoryView.PrepareInventorySlots();
+
+    internal static bool IsSpecial(EquipmentInstanceData item, CsvTable definitions)
+    {
+        return item != null && definitions.GetInt(item.DefinitionId, 2) == 1;
+    }
 
     // 장비 갱신
     public void RefreshEquipment()
@@ -121,7 +129,7 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
             // 버튼
             Button button = _equipped[i];
             // 연결
-            Bind(button, item, GetSlotName(slot), false, inventory, false);
+            Bind(button, item, GetSlotName(slot), IsSpecial(item, inventory.Definitions), inventory, false);
         }
 
         _inventoryView.Refresh(inventory);
@@ -215,27 +223,23 @@ public sealed class EquipmentWindow : MonoBehaviour, IWindowable
         // 선택
         string selection = isFusion && isInventorySlot ? _fusion.GetSlotLabel(item) : "";
         // 그리기
-        button.GetComponent<EquipmentSlotView>().Render(icon, rank, label, item != null && item.IsEquipped, isSpecial, selection);
+        EquipmentSlotView view = button.GetComponent<EquipmentSlotView>();
+        view.Render(icon, rank, label, item != null && item.IsEquipped, isSpecial, selection);
         // 버튼 interactable에 아이템 다름 빈 참조
         // 그리고 계산값 또는 계산값 설정
         button.interactable = item != null && (!isFusion || isInventorySlot);
-        // 전체 Listeners 제거
-        button.onClick.RemoveAllListeners();
-        // 버튼 interactable 확인
-        if (button.interactable)
+        view.BindClick(this, button.interactable ? item : null);
+    }
+
+    internal void SelectEquipment(EquipmentInstanceData item)
+    {
+        if (_fusion.gameObject.activeSelf)
         {
-            // 여부 합성 확인
-            if (isFusion)
-            {
-                // 리스너 추가
-                button.onClick.AddListener(() => _fusion.Select(item));
-            }
-            // 앞선 조건과 다른 경우
-            else
-            {
-                // 리스너 추가
-                button.onClick.AddListener(() => _equipmentPopUp.ShowEquipment(item));
-            }
+            _fusion.Select(item);
+        }
+        else
+        {
+            _equipmentPopUp.ShowEquipment(item);
         }
     }
 

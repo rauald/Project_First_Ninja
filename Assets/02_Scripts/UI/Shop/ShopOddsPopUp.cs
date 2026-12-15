@@ -28,20 +28,13 @@ public sealed class ShopOddsPopUp : MonoBehaviour
     private ShopService Shop => GameManager.Instance.Shop;
 
     // 확률 안내 버튼을 연결한다.
-    public void Initialize()
-    {
-        _oddsButtons[0].onClick.AddListener(() => ShowOdds(true));
-        _oddsButtons[1].onClick.AddListener(() => ShowOdds(false));
-        _close.onClick.AddListener(CloseModal);
-    }
-
     /// <summary>
     /// 확률 표시
     /// </summary>
     /// <param name="isPremium">
     /// 고급 여부
     /// </param>
-    private void ShowOdds(bool isPremium)
+    public void ShowOdds(bool isPremium)
     {
         // 확률 행목록 개수 같음 0 확인
         if (_oddsRows.Count == 0)

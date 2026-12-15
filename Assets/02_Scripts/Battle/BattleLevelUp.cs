@@ -33,6 +33,8 @@ internal sealed class BattleLevelUp
     /// </param>
     public void AddExperience(float amount) => Experience += amount;
 
+    internal void AdvanceDungeonLevel() => Level++;
+
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
     // For Testing 진행
     public void AdvanceForTesting()

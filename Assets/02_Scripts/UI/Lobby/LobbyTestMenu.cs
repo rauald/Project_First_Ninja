@@ -24,29 +24,7 @@ public sealed class LobbyTestMenu : MonoBehaviour
     // 테스트 초기화 버튼
     [SerializeField] private Button _testResetButton;
 
-    // 오브젝트 로드 시 초기화
-    private void Awake()
-    {
-        // 테스트 메뉴 버튼 같음 빈 참조 확인
-        if (_testMenuButton == null)
-        {
-            // 함수 실행 종료
-            return;
-        }
-
-        // 리스너 추가
-        _testMenuButton.onClick.AddListener(() => _testMenuPanel.SetActive(!_testMenuPanel.activeSelf));
-        // 리스너 추가
-        _testModeButton.onClick.AddListener(ToggleTestMode);
-        // 리스너 추가
-        _testSilverButton.onClick.AddListener(AddTestSilver);
-        // 리스너 추가
-        _testGoldButton.onClick.AddListener(AddTestGold);
-        // 리스너 추가
-        _testMaterialsButton.onClick.AddListener(AddTestMaterials);
-        // 리스너 추가
-        _testResetButton.onClick.AddListener(RequestAccountReset);
-    }
+    public void ToggleTestMenu() => _testMenuPanel.SetActive(!_testMenuPanel.activeSelf);
 
     // 로비 창 비활성화 처리
     private void OnDisable()
@@ -58,7 +36,7 @@ public sealed class LobbyTestMenu : MonoBehaviour
     }
 
     // 테스트 모드 전환
-    private void ToggleTestMode()
+    public void ToggleTestMode()
     {
         // 캐릭터목록
         CharacterProgression characters = GameManager.Instance.Characters;
@@ -96,19 +74,19 @@ public sealed class LobbyTestMenu : MonoBehaviour
     }
 
     // 테스트 은자 추가
-    private void AddTestSilver()
+    public void AddTestSilver()
     {
         ReportTestReward(LobbyTestRewards.AddCurrency(GameManager.Instance.Save, 0));
     }
 
     // 테스트 금자 추가
-    private void AddTestGold()
+    public void AddTestGold()
     {
         ReportTestReward(LobbyTestRewards.AddCurrency(GameManager.Instance.Save, 1));
     }
 
     // 테스트 재료목록 추가
-    private void AddTestMaterials()
+    public void AddTestMaterials()
     {
         ReportTestReward(LobbyTestRewards.AddMaterials(GameManager.Instance.Save, DataManager.Instance.GetTable));
     }
@@ -131,7 +109,7 @@ public sealed class LobbyTestMenu : MonoBehaviour
     }
 
     // 요청 Account 초기화
-    private void RequestAccountReset()
+    public void RequestAccountReset()
     {
         UIManager.Instance.PopUp.ShowChoice("저장 정보를 모두 지우고 다시 시작할까요?", ResetAccount);
     }

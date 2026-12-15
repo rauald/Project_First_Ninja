@@ -43,8 +43,6 @@ public sealed class TalentDetailsPopUp : MonoBehaviour
     public void Initialize(System.Action treeChanged)
     {
         _treeChanged = treeChanged;
-        _learn.onClick.AddListener(LearnSelected);
-        _close.onClick.AddListener(CloseDetails);
     }
 
     /// <summary>
@@ -100,7 +98,7 @@ public sealed class TalentDetailsPopUp : MonoBehaviour
     }
 
     // Learn 선택
-    private void LearnSelected()
+    public void LearnSelected()
     {
         // Learn 시도 확인
         // 메시지 추출 값

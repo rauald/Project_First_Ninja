@@ -47,7 +47,7 @@ public sealed class TitleScreen : MonoBehaviour, IWindowable
         if (!IsIntroComplete)
         {
             // 인트로의 마지막 상태를 적용한다.
-            _intro.SkipIntro();
+            SkipIntro();
             // 같은 입력으로 로비에 진입하지 않는다.
             return;
         }
@@ -59,6 +59,8 @@ public sealed class TitleScreen : MonoBehaviour, IWindowable
             GameManager.Instance.StartAsyncLoad(SceneType.Lobby);
         }
     }
+
+    public void SkipIntro() => _intro.SkipIntro();
 
     // 인트로가 끝나면 로비 진입을 허용한다.
     private void OnIntroCompleted()

@@ -34,28 +34,14 @@ public sealed class ShopDrawController : MonoBehaviour
         _refreshShop = refreshShop;
         // 확률표를 닫을 동작
         _closeOdds = closeOdds;
-        // 뽑기 상품 버튼을 순회한다.
-        for (int i = 0; i < _drawButtons.Length; i++)
-        {
-            // 앞의 두 상품은 고급 뽑기다.
-            bool isPremium = i < 2;
-            // 상품 순서에 맞는 뽑기 횟수
-            int count = i % 2 == 0 ? 1 : 10;
-            // 클릭 시 뽑기를 요청한다.
-            _drawButtons[i].onClick.AddListener(() => RequestDraw(isPremium, count));
-        }
-
-        // 연출 생략 토글을 순회한다.
-        foreach (Toggle toggle in _skipAnimationToggles)
-        {
-            // 모든 토글을 같은 상태로 맞춘다.
-            toggle.onValueChanged.AddListener(SetSkipAnimation);
-        }
         // 연출 생략을 기본 해제한다.
         SetSkipAnimation(false);
         // 결과의 재시도 버튼을 연결한다.
         _drawPresentation.SetRetryAction(RequestDraw);
     }
+
+    public void RequestPremiumDraw(int count) => RequestDraw(true, count);
+    public void RequestNormalDraw(int count) => RequestDraw(false, count);
 
     // 현재 뽑기 연출과 결과를 닫는다.
     public void Close() => _drawPresentation.Close();
@@ -133,7 +119,7 @@ public sealed class ShopDrawController : MonoBehaviour
     /// <param name="isSkipAnimation">
     /// 건너뛰기 애니메이션 여부
     /// </param>
-    private void SetSkipAnimation(bool isSkipAnimation)
+    public void SetSkipAnimation(bool isSkipAnimation)
     {
         _isSkipAnimation = isSkipAnimation;
         // 전환 순회 항목

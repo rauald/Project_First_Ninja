@@ -48,8 +48,9 @@ public static class SpriteSheetJsonSlicer
         {
             ValidateFileNames(importer.assetPath, jsonPath);
             importer.GetSourceTextureWidthAndHeight(out int width, out int height);
-            SpriteRect[] slices = ReadSlices(File.ReadAllText(jsonPath), width, height);
-            ApplySlices(importer, slices, width, height);
+            string sheetName = Path.GetFileNameWithoutExtension(importer.assetPath);
+            SpriteRect[] slices = ReadSlices(File.ReadAllText(jsonPath), sheetName, width, height, out string[] legacyNames);
+            ApplySlices(importer, slices, legacyNames, width, height);
             EditorUtility.DisplayDialog("스프라이트 시트", $"{slices.Length}개의 스프라이트를 적용했습니다.", "확인");
         }
         catch (Exception error)
@@ -81,7 +82,7 @@ public static class SpriteSheetJsonSlicer
             throw new FormatException($"PNG와 JSON의 이름이 일치해야 합니다.\n필요한 파일: {expectedName}\n선택한 파일: {actualName}");
     }
 
-    private static SpriteRect[] ReadSlices(string json, int width, int height)
+    private static SpriteRect[] ReadSlices(string json, string sheetName, int width, int height, out string[] legacyNames)
     {
         SheetLayout layout = JsonUtility.FromJson<SheetLayout>(json);
         if (layout == null || layout.width != width || layout.height != height)
@@ -89,20 +90,22 @@ public static class SpriteSheetJsonSlicer
         if (layout.sprites == null || layout.sprites.Length == 0)
             throw new FormatException("JSON에 스프라이트 영역이 없습니다.");
 
-        var names = new HashSet<string>(StringComparer.Ordinal);
         var slices = new SpriteRect[layout.sprites.Length];
+        legacyNames = new string[slices.Length];
         for (int i = 0; i < slices.Length; i++)
         {
             SpriteRegion region = layout.sprites[i];
-            if (region == null || string.IsNullOrWhiteSpace(region.name) || !names.Add(region.name))
-                throw new FormatException($"{i + 1}번째 스프라이트의 이름이 비어 있거나 중복됩니다.");
+            string spriteName = $"{sheetName}_{i}";
+            if (region == null)
+                throw new FormatException($"{spriteName}의 영역이 비어 있습니다.");
             if (region.width <= 0 || region.height <= 0 || region.x < 0 || region.y < 0 ||
                 region.x > width - region.width || region.y > height - region.height)
-                throw new FormatException($"{region.name}의 영역이 PNG 범위를 벗어납니다.");
+                throw new FormatException($"{spriteName}의 영역이 PNG 범위를 벗어납니다.");
 
+            legacyNames[i] = region.name;
             slices[i] = new SpriteRect
             {
-                name = region.name,
+                name = spriteName,
                 rect = new Rect(region.x, height - region.y - region.height, region.width, region.height),
                 alignment = SpriteAlignment.Center,
                 pivot = new Vector2(0.5f, 0.5f)
@@ -112,7 +115,7 @@ public static class SpriteSheetJsonSlicer
         return slices;
     }
 
-    private static void ApplySlices(TextureImporter importer, SpriteRect[] slices, int width, int height)
+    private static void ApplySlices(TextureImporter importer, SpriteRect[] slices, string[] legacyNames, int width, int height)
     {
         var factories = new SpriteDataProviderFactories();
         factories.Init();
@@ -129,10 +132,23 @@ public static class SpriteSheetJsonSlicer
         foreach (SpriteRect previous in provider.GetSpriteRects())
             existing[previous.name] = previous;
 
-        var pairs = new List<SpriteNameFileIdPair>(slices.Length);
+        var numberedNames = new HashSet<string>(StringComparer.Ordinal);
         foreach (SpriteRect slice in slices)
+            numberedNames.Add(slice.name);
+
+        var pairs = new List<SpriteNameFileIdPair>(slices.Length);
+        for (int i = 0; i < slices.Length; i++)
         {
-            if (existing.TryGetValue(slice.name, out SpriteRect previous))
+            SpriteRect slice = slices[i];
+            string legacyName = legacyNames[i];
+            if (!existing.TryGetValue(slice.name, out SpriteRect previous) &&
+                !string.IsNullOrEmpty(legacyName) && !numberedNames.Contains(legacyName) &&
+                existing.TryGetValue(legacyName, out previous))
+            {
+                existing.Remove(legacyName);
+            }
+
+            if (previous != null)
             {
                 slice.spriteID = previous.spriteID;
                 slice.alignment = previous.alignment;

@@ -27,7 +27,6 @@ public sealed class NoticePopUp : MonoBehaviour
     // 닫기 버튼과 키보드 이동을 설정한다.
     private void Awake()
     {
-        _alertDismiss.onClick.AddListener(Close);
         _alertConfirm.navigation = new Navigation { mode = Navigation.Mode.Explicit, selectOnRight = _alertCancel };
         _alertCancel.navigation = new Navigation { mode = Navigation.Mode.Explicit, selectOnLeft = _alertConfirm };
         _alertDismiss.navigation = new Navigation { mode = Navigation.Mode.None };

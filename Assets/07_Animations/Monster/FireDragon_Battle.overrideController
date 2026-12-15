@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FireDragon_Battle
+  m_Controller: {fileID: 9100000, guid: d295b18308ac4e0f915b636069efae91, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 70adeb82dea241ab970a628571739415, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: da01a3bbccb15ce48920e37fb4bb4931, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d194355967324975bceb7060103726d4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 63d01295d6bfe4843892b4a51181b098, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 64e0a042aeef4ceba41092fd0619a180, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b124bc80828332a45b3f485ee885cc64, type: 2}

@@ -1,0 +1,687 @@
+fileFormatVersion: 2
+guid: 86c46d8f2d9791a49a60ee15e4ffcb50
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4008580867544183383
+    second: SilverPig_Death_0
+  - first:
+      213: -9082808715571871323
+    second: SilverPig_Death_1
+  - first:
+      213: -7213947324684866114
+    second: SilverPig_Death_2
+  - first:
+      213: 1137374625699520992
+    second: SilverPig_Death_3
+  - first:
+      213: -6232990102852965613
+    second: SilverPig_Death_4
+  - first:
+      213: -5982710545332491160
+    second: SilverPig_Death_5
+  - first:
+      213: -3601550178694867731
+    second: SilverPig_Death_6
+  - first:
+      213: 5533582891035224431
+    second: SilverPig_Death_7
+  - first:
+      213: 7465626285247328127
+    second: SilverPig_Death_8
+  - first:
+      213: 6761866567910284873
+    second: SilverPig_Death_9
+  - first:
+      213: -729423554185088095
+    second: SilverPig_Death_10
+  - first:
+      213: 6722566168323103643
+    second: SilverPig_Death_11
+  - first:
+      213: -4515134231520072567
+    second: SilverPig_Death_12
+  - first:
+      213: -2212499033056705353
+    second: SilverPig_Death_13
+  - first:
+      213: -3135101396405919848
+    second: SilverPig_Death_14
+  - first:
+      213: -8135929055544191070
+    second: SilverPig_Death_15
+  - first:
+      213: -4025377593600491496
+    second: SilverPig_Death_16
+  - first:
+      213: -5235251294424296013
+    second: SilverPig_Death_17
+  - first:
+      213: 2022131771222941481
+    second: SilverPig_Death_18
+  - first:
+      213: -1710857341689329534
+    second: SilverPig_Death_19
+  - first:
+      213: -3229882348808431511
+    second: SilverPig_Death_20
+  - first:
+      213: -6954795275569860544
+    second: SilverPig_Death_21
+  - first:
+      213: 5553797978354414221
+    second: SilverPig_Death_22
+  - first:
+      213: -3971648455424926683
+    second: SilverPig_Death_23
+  - first:
+      213: 2828133232724806534
+    second: SilverPig_Death_24
+  - first:
+      213: 7688187635482114803
+    second: SilverPig_Death_25
+  - first:
+      213: 2453889802665655795
+    second: SilverPig_Death_26
+  - first:
+      213: -5749831813960024540
+    second: SilverPig_Death_27
+  - first:
+      213: -4479617236555471600
+    second: SilverPig_Death_28
+  - first:
+      213: 230033042659220303
+    second: SilverPig_Death_29
+  - first:
+      213: -4325983442984491014
+    second: SilverPig_Death_30
+  - first:
+      213: 5290058419066797120
+    second: SilverPig_Death_31
+  - first:
+      213: -4022799477557348329
+    second: SilverPig_Death_32
+  - first:
+      213: -5998407738813980076
+    second: SilverPig_Death_33
+  - first:
+      213: -5840874876791779473
+    second: SilverPig_Death_34
+  - first:
+      213: 8844714852846862875
+    second: SilverPig_Death_35
+  - first:
+      213: 5039720860614568456
+    second: SilverPig_Death_36
+  - first:
+      213: -7059078694465210425
+    second: SilverPig_Death_37
+  - first:
+      213: 5997045191839304627
+    second: SilverPig_Death_38
+  - first:
+      213: -2509633655169367259
+    second: SilverPig_Death_39
+  - first:
+      213: 285143107342616063
+    second: SilverPig_Death_40
+  - first:
+      213: 2681632447146627430
+    second: SilverPig_Death_41
+  - first:
+      213: 4550877517896066266
+    second: SilverPig_Death_42
+  - first:
+      213: -7973512357945109477
+    second: SilverPig_Death_43
+  - first:
+      213: 1206326554880262761
+    second: SilverPig_Death_44
+  - first:
+      213: -3368383445805093843
+    second: SilverPig_Death_45
+  - first:
+      213: 1128908052823213654
+    second: SilverPig_Death_46
+  - first:
+      213: -2506381071259337152
+    second: SilverPig_Death_47
+  - first:
+      213: -4265841561374550265
+    second: SilverPig_Death_48
+  - first:
+      213: 2559555153731118743
+    second: SilverPig_Death_49
+  - first:
+      213: 7703422205837012753
+    second: SilverPig_Death_50
+  - first:
+      213: -8816117516454749552
+    second: SilverPig_Death_51
+  - first:
+      213: -2396967945013386887
+    second: SilverPig_Death_52
+  - first:
+      213: 1876462419270429980
+    second: SilverPig_Death_53
+  - first:
+      213: 5511593980405539990
+    second: SilverPig_Death_54
+  - first:
+      213: 4717623185507498785
+    second: SilverPig_Death_55
+  - first:
+      213: -8749483764499850942
+    second: SilverPig_Death_56
+  - first:
+      213: 6951758186576030124
+    second: SilverPig_Death_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SilverPig_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752f5678f0751a730800000000000000
+      internalID: 4008580867544183383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a14481989163f180800000000000000
+      internalID: -9082808715571871323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd67cb1129e2eb90800000000000000
+      internalID: -7213947324684866114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1ec5d2234c8cf00800000000000000
+      internalID: 1137374625699520992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b6ce67688ff79a0800000000000000
+      internalID: -6232990102852965613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c297fe47429fca0800000000000000
+      internalID: -5982710545332491160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_6
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4d52eb139b40ec0800000000000000
+      internalID: -3601550178694867731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_7
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69655b325c3bcc40800000000000000
+      internalID: 5533582891035224431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f6cf54d8b3b9760800000000000000
+      internalID: 7465626285247328127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ed1ee41d9f6dd50800000000000000
+      internalID: 6761866567910284873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_10
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3bef1642190e5f0800000000000000
+      internalID: -729423554185088095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_11
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b15f9ff4a5b4d50800000000000000
+      internalID: 6722566168323103643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c2a01b6550751c0800000000000000
+      internalID: -4515134231520072567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b482cc0adf9b41e0800000000000000
+      internalID: -2212499033056705353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fd464f3e1ed74d0800000000000000
+      internalID: -3135101396405919848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SilverPig_Death_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7528641af571f80800000000000000
+      internalID: -8135929055544191070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 85f7294a72f62bd488d566e71d59591f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":256.0,"y":256.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      SilverPig_Death_0: 4008580867544183383
+      SilverPig_Death_1: -9082808715571871323
+      SilverPig_Death_10: -729423554185088095
+      SilverPig_Death_11: 6722566168323103643
+      SilverPig_Death_12: -4515134231520072567
+      SilverPig_Death_13: -2212499033056705353
+      SilverPig_Death_14: -3135101396405919848
+      SilverPig_Death_15: -8135929055544191070
+      SilverPig_Death_2: -7213947324684866114
+      SilverPig_Death_3: 1137374625699520992
+      SilverPig_Death_4: -6232990102852965613
+      SilverPig_Death_5: -5982710545332491160
+      SilverPig_Death_6: -3601550178694867731
+      SilverPig_Death_7: 5533582891035224431
+      SilverPig_Death_8: 7465626285247328127
+      SilverPig_Death_9: 6761866567910284873
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

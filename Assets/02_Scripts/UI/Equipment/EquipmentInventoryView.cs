@@ -14,6 +14,9 @@ public sealed class EquipmentInventoryView : MonoBehaviour
     [SerializeField] private ScrollRect _inventoryScroll;
     // filter 버튼목록
     [SerializeField] private Button[] _filterButtons;
+    [SerializeField] private Sprite _selectedButtonSprite;
+    [SerializeField] private Sprite _unselectedButtonSprite;
+
     // 인벤토리 버튼목록
     private readonly List<Button> _inventoryButtons = new();
     // filter
@@ -36,16 +39,7 @@ public sealed class EquipmentInventoryView : MonoBehaviour
         _bind = bind;
         // 필터 변경 알림을 저장한다.
         _changed = changed;
-        // 부위 버튼을 순회한다.
-        for (int index = 0; index < _filterButtons.Length; index++)
-        {
-            // 첫 버튼은 모든 부위를 선택한다.
-            EquipmentSlotType slot = (EquipmentSlotType)(index - 1);
-            // 버튼에 부위 선택을 연결한다.
-            _filterButtons[index].onClick.AddListener(() => SelectInventoryFilter(slot));
-        }
-        // 선택한 부위의 색을 표시한다.
-        RefreshFilterColors();
+        RefreshFilterSprites();
     }
 
     /// <summary>
@@ -70,7 +64,7 @@ public sealed class EquipmentInventoryView : MonoBehaviour
                 && (_filter == EquipmentSlotType.None || entry.Slot == _filter))
             // Select 처리
             // 항목 입력
-            .Select(entry => (entry.Item, entry.Slot, IsSpecial: inventory.Definitions.GetInt(entry.Item.DefinitionId, 2) == 1))
+            .Select(entry => (entry.Item, entry.Slot, IsSpecial: EquipmentWindow.IsSpecial(entry.Item, inventory.Definitions)))
             // 순서 By Descending 처리
             // 항목 입력
             .OrderByDescending(entry => entry.Item.IsEquipped)
@@ -190,8 +184,9 @@ public sealed class EquipmentInventoryView : MonoBehaviour
     /// <param name="slot">
     /// 슬롯
     /// </param>
-    private void SelectInventoryFilter(EquipmentSlotType slot)
+    public void SelectInventoryFilter(int slotIndex)
     {
+        EquipmentSlotType slot = (EquipmentSlotType)slotIndex;
         // filter 같음 슬롯 확인
         if (_filter == slot)
         {
@@ -201,27 +196,24 @@ public sealed class EquipmentInventoryView : MonoBehaviour
 
         // filter에 슬롯 설정
         _filter = slot;
-        // Filter 색상목록 갱신
-        RefreshFilterColors();
+        RefreshFilterSprites();
         // 장비 갱신
         _changed();
         // 두루마리 인벤토리 끝 위
         ScrollInventoryToTop();
     }
 
-    // Filter 색상목록 갱신
-    private void RefreshFilterColors()
+    private void RefreshFilterSprites()
     {
         // 인덱스
         for (int index = 0; index < _filterButtons.Length; index++)
         {
-            _filterButtons[index].image.color = index == (int)_filter + 1
-                ? new Color(.49f, .30f, .12f)
-                : new Color(.23f, .19f, .16f);
+            _filterButtons[index].image.sprite = index == (int)_filter + 1
+                ? _selectedButtonSprite
+                : _unselectedButtonSprite;
         }
     }
 
-    // 두루마리 인벤토리 끝 위
     public void ScrollInventoryToTop()
     {
         _inventoryScroll.StopMovement();

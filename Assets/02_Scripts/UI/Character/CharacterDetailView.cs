@@ -38,6 +38,10 @@ public sealed class CharacterDetailView : MonoBehaviour
     // locks 배열
     [SerializeField] private GameObject[] _locks;
 
+    private Action<int> _showSkill;
+
+    public void ShowSkill(int index) => _showSkill?.Invoke(index);
+
     // 공격 Timer
     private float _attackTimer;
 
@@ -52,6 +56,7 @@ public sealed class CharacterDetailView : MonoBehaviour
     /// </param>
     public void RefreshCharacter(CharacterPresentation presentation, Action<int> onSkill)
     {
+        _showSkill = onSkill;
         // 캐릭터목록
         CharacterProgression characters = GameManager.Instance.Characters;
         // 상태
@@ -104,17 +109,11 @@ public sealed class CharacterDetailView : MonoBehaviour
         // 반복인덱스
         for (int i = 0; i < _skills.Length; i++)
         {
-            // 슬롯
-            int slot = i;
             // 스킬 Icons 항목 스프라이트에 표시 스킬 Icons
             // 항목 설정
             _skillIcons[i].sprite = presentation.SkillIcons[i];
             // locks 항목 활성 상태 설정
             _locks[i].SetActive(!IsSkillUnlocked(id, i));
-            // 전체 Listeners 제거
-            _skills[i].onClick.RemoveAllListeners();
-            // 리스너 추가
-            _skills[i].onClick.AddListener(() => onSkill(slot));
         }
 
         // 표시 적용

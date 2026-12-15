@@ -45,28 +45,11 @@ public sealed class ShopExchangePopUp : MonoBehaviour
     {
         // 교환 완료 후 호출할 동작
         _refreshShop = refreshShop;
-        // 수량별 교환 상품을 순회한다.
-        for (int i = 0; i < _exchangeButtons.Length; i++)
-        {
-            // 이 버튼이 교환할 금자 단위
-            int count = ShopPriceView.GetExchangeCount(i);
-            // 클릭 시 수량 선택을 연다.
-            _exchangeButtons[i].onClick.AddListener(() => OpenExchange(count));
-        }
-
-        // 최소 수량을 선택한다.
-        _exchangeMin.onClick.AddListener(() => SetExchangeRepetitions(1));
-        // 수량을 하나 줄인다.
-        _exchangeDecrease.onClick.AddListener(() => SetExchangeRepetitions(_exchangeRepetitions - 1));
-        // 수량을 하나 늘린다.
-        _exchangeIncrease.onClick.AddListener(() => SetExchangeRepetitions(_exchangeRepetitions + 1));
-        // 보유량 내에서 최대치를 선택한다.
-        _exchangeMax.onClick.AddListener(() => SetExchangeRepetitions(Shop.GetMaxExchangeRepetitions(_exchangeOffer)));
-        // 교환을 확정한다.
-        _exchangeConfirm.onClick.AddListener(ConfirmExchange);
-        // 수량 선택을 닫는다.
-        _exchangeCancel.onClick.AddListener(CloseExchange);
     }
+
+    public void DecreaseExchange() => SetExchangeRepetitions(_exchangeRepetitions - 1);
+    public void IncreaseExchange() => SetExchangeRepetitions(_exchangeRepetitions + 1);
+    public void MaximizeExchange() => SetExchangeRepetitions(Shop.GetMaxExchangeRepetitions(_exchangeOffer));
 
     /// <summary>
     /// 교환 열기
@@ -74,7 +57,7 @@ public sealed class ShopExchangePopUp : MonoBehaviour
     /// <param name="count">
     /// 개수
     /// </param>
-    private void OpenExchange(int count)
+    public void OpenExchange(int count)
     {
         _exchangeOffer = count;
         SetExchangeRepetitions(1);
@@ -88,7 +71,7 @@ public sealed class ShopExchangePopUp : MonoBehaviour
     /// <param name="repetitions">
     /// 반복횟수
     /// </param>
-    private void SetExchangeRepetitions(int repetitions)
+    public void SetExchangeRepetitions(int repetitions)
     {
         // 최대
         int max = Shop.GetMaxExchangeRepetitions(_exchangeOffer);
@@ -118,7 +101,7 @@ public sealed class ShopExchangePopUp : MonoBehaviour
     }
 
     // 확인 교환
-    private void ConfirmExchange()
+    public void ConfirmExchange()
     {
         CloseExchange();
         // 메시지 추출 값

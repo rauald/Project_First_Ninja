@@ -24,4 +24,14 @@ public sealed class SaveLoadData
     public List<int> LearnedTalentIds = new();
     // Cleared 스테이지 ID목록
     public List<int> ClearedStageIds = new();
+    public List<DungeonProgressData> Dungeons = new();
+}
+
+[Serializable]
+public sealed class DungeonProgressData
+{
+    public int Dungeon;
+    public int Date;
+    public int Attempts;
+    public int HighestClear;
 }

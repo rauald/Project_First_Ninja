@@ -15,7 +15,6 @@ public sealed class ShopWindow : MonoBehaviour, IWindowable
     private void Awake()
     {
         _exchange.Initialize(RefreshShop);
-        _odds.Initialize();
         _draw.Initialize(RefreshShop, _odds.CloseModal);
     }
 

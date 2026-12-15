@@ -78,12 +78,7 @@ public sealed class ShopDrawPresentation : MonoBehaviour, IPointerDownHandler
     // Playing 여부
     public bool IsPlaying { get; private set; }
 
-    // 오브젝트 로드 시 초기화
-    private void Awake()
-    {
-        _return.onClick.AddListener(Close);
-        _retry.onClick.AddListener(() => _retryAction(_isPremium, _equipmentIds.Length));
-    }
+    public void RetryDraw() => _retryAction(_isPremium, _equipmentIds.Length);
 
     /// <summary>
     /// 재시도 동작 설정

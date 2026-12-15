@@ -17,6 +17,23 @@ public sealed class EquipmentSlotView : MonoBehaviour
     // 선택 문구
     [SerializeField] private TextMeshProUGUI _selectionLabel;
 
+    private EquipmentWindow _window;
+    private EquipmentInstanceData _item;
+
+    internal void BindClick(EquipmentWindow window, EquipmentInstanceData item)
+    {
+        _window = window;
+        _item = item;
+    }
+
+    public void ClickEquipment()
+    {
+        if (_item != null)
+        {
+            _window.SelectEquipment(_item);
+        }
+    }
+
     /// <summary>
     /// 장비 슬롯 표시 객체 그리기
     /// </summary>

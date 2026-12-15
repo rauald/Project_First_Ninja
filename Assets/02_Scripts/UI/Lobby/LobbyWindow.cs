@@ -1,4 +1,5 @@
 using UnityEngine;
+using TMPro;
 
 public sealed class LobbyWindow : MonoBehaviour, IWindowable
 {
@@ -35,6 +36,38 @@ public sealed class LobbyWindow : MonoBehaviour, IWindowable
         CurrencyTopBar.Find(transform).Refresh(characters.GetAmount(0, 0), characters.GetAmount(0, 1));
     }
 
+    internal static void BindCurrencyLabels(Transform window, ref TextMeshProUGUI silver, ref TextMeshProUGUI gold)
+    {
+        // 은자 다름 빈 참조 그리고 금자 다름 빈 참조 확인
+        if (silver != null && gold != null)
+        {
+            // 함수 실행 종료
+            return;
+        }
+
+        // 위 막대 트랜스폼
+        Transform topBar = window.Find("TopBar");
+        // 문구 순회 항목
+        foreach (TextMeshProUGUI label in topBar.GetComponentsInChildren<TextMeshProUGUI>(true))
+        {
+            // 문구 이름 같음 문자열 확인
+            if (label.name == "EunjaAmount")
+            {
+                // 은자에 문구 설정
+                silver = label;
+            }
+            // 앞선 조건과 다른 경우
+            else if (label.name == "GeumjaAmount")
+            {
+                // 금자에 문구 설정
+                gold = label;
+            }
+        }
+    }
+
+
     // 공용 상단바에서 설정을 연다.
+    public void OpenDungeon() => UIManager.Instance.Window.Open(WindowType.Dungeon);
+
     public void OpenSettingsPopUp() => UIManager.Instance.PopUp.Open(PopUpType.Settings);
 }

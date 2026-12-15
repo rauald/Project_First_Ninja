@@ -15,13 +15,6 @@ public sealed class ChoicePopUp : MonoBehaviour
     // 대기 중인 확인 동작
     private Action _onConfirm;
 
-    // 확인과 취소 버튼을 연결한다.
-    private void Awake()
-    {
-        _confirm.onClick.AddListener(Confirm);
-        _cancel.onClick.AddListener(_notice.Close);
-    }
-
     // 숨겨진 팝업의 확인 동작을 지운다.
     private void OnDisable() => Clear();
 
@@ -54,7 +47,7 @@ public sealed class ChoicePopUp : MonoBehaviour
     }
 
     // 팝업을 닫고 확인 동작을 실행한다.
-    private void Confirm()
+    public void Confirm()
     {
         Action action = _onConfirm;
         _notice.Close();

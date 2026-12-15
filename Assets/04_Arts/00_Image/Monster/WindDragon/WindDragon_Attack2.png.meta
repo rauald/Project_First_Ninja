@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 24b7f733413cfba4ca609d8cf77c90b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -537506434150285856
+    second: WindDragon_Attack2_0
+  - first:
+      213: 2200385595374124823
+    second: WindDragon_Attack2_1
+  - first:
+      213: -7687854929862451616
+    second: WindDragon_Attack2_2
+  - first:
+      213: 1817554166919574304
+    second: WindDragon_Attack2_3
+  - first:
+      213: 9085449434135374058
+    second: WindDragon_Attack2_4
+  - first:
+      213: 2967109891054732897
+    second: WindDragon_Attack2_5
+  - first:
+      213: 8815000397859852347
+    second: WindDragon_Attack2_6
+  - first:
+      213: 2002578024753804977
+    second: WindDragon_Attack2_7
+  - first:
+      213: -2886204186096250384
+    second: WindDragon_Attack2_8
+  - first:
+      213: 2470144447099693532
+    second: WindDragon_Attack2_9
+  - first:
+      213: 6488952115933632128
+    second: WindDragon_Attack2_10
+  - first:
+      213: 1365864947116865934
+    second: WindDragon_Attack2_11
+  - first:
+      213: 4746572279979770839
+    second: WindDragon_Attack2_12
+  - first:
+      213: -1441504380230685539
+    second: WindDragon_Attack2_13
+  - first:
+      213: 1137724348860639172
+    second: WindDragon_Attack2_14
+  - first:
+      213: 2906999556558124914
+    second: WindDragon_Attack2_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WindDragon_Attack2_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 801
+        width: 188
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed3cf7feb46a88f0800000000000000
+      internalID: -537506434150285856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 801
+        width: 187
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f39257a07598e10800000000000000
+      internalID: 2200385595374124823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_2
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 802
+        width: 191
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e10dc5ca04f4590800000000000000
+      internalID: -7687854929862451616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_3
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 802
+        width: 194
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023b54f82ef393910800000000000000
+      internalID: 1817554166919574304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_4
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 547
+        width: 199
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8a962af10061e70800000000000000
+      internalID: 9085449434135374058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_5
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 547
+        width: 206
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1668dd9b9ba4d2920800000000000000
+      internalID: 2967109891054732897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_6
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 547
+        width: 205
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b301d51782c255a70800000000000000
+      internalID: 8815000397859852347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_7
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 547
+        width: 209
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b634787a169acb10800000000000000
+      internalID: 2002578024753804977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_8
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 294
+        width: 206
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f1dc72a59422f7d0800000000000000
+      internalID: -2886204186096250384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_9
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 294
+        width: 205
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9e7498947b74220800000000000000
+      internalID: 2470144447099693532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_10
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 294
+        width: 207
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0865ebac1936d0a50800000000000000
+      internalID: 6488952115933632128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_11
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 294
+        width: 205
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89fe08cee684f210800000000000000
+      internalID: 1365864947116865934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_12
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 38
+        width: 194
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d309e817563fd140800000000000000
+      internalID: 4746572279979770839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_13
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 38
+        width: 190
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c2e22576fbefbe0800000000000000
+      internalID: -1441504380230685539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_14
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 38
+        width: 190
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7a62274420acf00800000000000000
+      internalID: 1137724348860639172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WindDragon_Attack2_15
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 37
+        width: 187
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2777ddad1bcb75820800000000000000
+      internalID: 2906999556558124914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WindDragon_Attack2_0: -537506434150285856
+      WindDragon_Attack2_1: 2200385595374124823
+      WindDragon_Attack2_10: 6488952115933632128
+      WindDragon_Attack2_11: 1365864947116865934
+      WindDragon_Attack2_12: 4746572279979770839
+      WindDragon_Attack2_13: -1441504380230685539
+      WindDragon_Attack2_14: 1137724348860639172
+      WindDragon_Attack2_15: 2906999556558124914
+      WindDragon_Attack2_2: -7687854929862451616
+      WindDragon_Attack2_3: 1817554166919574304
+      WindDragon_Attack2_4: 9085449434135374058
+      WindDragon_Attack2_5: 2967109891054732897
+      WindDragon_Attack2_6: 8815000397859852347
+      WindDragon_Attack2_7: 2002578024753804977
+      WindDragon_Attack2_8: -2886204186096250384
+      WindDragon_Attack2_9: 2470144447099693532
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
