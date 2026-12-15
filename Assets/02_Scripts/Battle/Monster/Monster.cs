@@ -38,16 +38,19 @@ public abstract class Monster : MonoBehaviour
     /// <param name="data">
     /// 데이터
     /// </param>
-    internal void LoadStats(CsvTable data)
+    /// <param name="stage">
+    /// 스테이지
+    /// </param>
+    internal void LoadStats(CsvTable data, int stage)
     {
+        int stagesCleared = stage - 1;
         // 등급에 데이터 정수 열 조회 설정
         Grade = data.GetInt(DataId, 1);
-        // 공격 Power에 데이터 정수 열 조회 설정
-        AttackPower = data.GetInt(DataId, 2);
-        // 방어력에 데이터 정수 열 조회 설정
-        Defense = data.GetInt(DataId, 3);
-        // 최대 체력에 데이터 정수 열 조회 설정
-        MaxHealth = data.GetInt(DataId, 4);
+        // 스테이지 기조에 따라 공격력은 0.5에서 올림한다.
+        AttackPower = (int)System.Math.Round(data.GetInt(DataId, 2) * (1 + stagesCleared * 1.5),
+            System.MidpointRounding.AwayFromZero);
+        Defense = data.GetInt(DataId, 3) * stage;
+        MaxHealth = data.GetInt(DataId, 4) * (1 + stagesCleared * 2);
         // 체력에 최대 체력 설정
         Health = MaxHealth;
         // 감속 시간에 화상 시간 설정값 화상 피해 설정값 0

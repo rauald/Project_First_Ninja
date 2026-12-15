@@ -854,7 +854,7 @@ public sealed class BattleSession : MonoBehaviour
             return;
         }
 
-        _enemyRoster.Advance(delta, player, _playerBodyRadius, _stageId, _character.Passives[7], dodge,
+        _enemyRoster.Advance(delta, player, _playerBodyRadius, _character.Passives[7], dodge,
             RemoveEnemy, ApplyMonsterHit);
     }
 

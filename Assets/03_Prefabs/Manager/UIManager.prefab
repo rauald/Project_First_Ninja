@@ -192,8 +192,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -462,8 +462,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -732,8 +732,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -1002,8 +1002,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -1272,8 +1272,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -1542,8 +1542,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -1812,8 +1812,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -2082,8 +2082,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -2352,8 +2352,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 3682876205790756376}
-        m_TargetAssemblyTypeName: EquipmentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130061}
+        m_TargetAssemblyTypeName: EquipmentInventoryView, Assembly-CSharp
         m_MethodName: SelectInventoryFilter
         m_Mode: 3
         m_Arguments:
@@ -45499,6 +45499,8 @@ GameObject:
   - component: {fileID: 824000002}
   - component: {fileID: 824000100}
   - component: {fileID: 824000101}
+  - component: {fileID: 8400130011}
+  - component: {fileID: 8400130012}
   m_Layer: 5
   m_Name: Choice_Alert_PopUp
   m_TagString: Untagged
@@ -45947,9 +45949,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5094751681380625649}
-        m_TargetAssemblyTypeName: PopUpManager, Assembly-CSharp
-        m_MethodName: ConfirmAlert
+      - m_Target: {fileID: 8400130011}
+        m_TargetAssemblyTypeName: ChoicePopUp, Assembly-CSharp
+        m_MethodName: Confirm
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -46217,9 +46219,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5094751681380625649}
-        m_TargetAssemblyTypeName: PopUpManager, Assembly-CSharp
-        m_MethodName: CloseAlert
+      - m_Target: {fileID: 8400130012}
+        m_TargetAssemblyTypeName: NoticePopUp, Assembly-CSharp
+        m_MethodName: Close
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -46487,9 +46489,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5094751681380625649}
-        m_TargetAssemblyTypeName: PopUpManager, Assembly-CSharp
-        m_MethodName: CloseAlert
+      - m_Target: {fileID: 8400130012}
+        m_TargetAssemblyTypeName: NoticePopUp, Assembly-CSharp
+        m_MethodName: Close
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -47283,6 +47285,7 @@ GameObject:
   - component: {fileID: 825600002}
   - component: {fileID: 825600003}
   - component: {fileID: 825600004}
+  - component: {fileID: 8400130033}
   m_Layer: 5
   m_Name: Shop_Exchange_PopUp
   m_TagString: Untagged
@@ -47827,8 +47830,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: SetExchangeRepetitions
         m_Mode: 3
         m_Arguments:
@@ -48097,8 +48100,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: DecreaseExchange
         m_Mode: 1
         m_Arguments:
@@ -48504,8 +48507,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: IncreaseExchange
         m_Mode: 1
         m_Arguments:
@@ -48774,8 +48777,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: MaximizeExchange
         m_Mode: 1
         m_Arguments:
@@ -49044,8 +49047,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: CloseExchange
         m_Mode: 1
         m_Arguments:
@@ -49314,8 +49317,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: ConfirmExchange
         m_Mode: 1
         m_Arguments:
@@ -49588,8 +49591,8 @@ MonoBehaviour:
   onValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130032}
+        m_TargetAssemblyTypeName: ShopDrawController, Assembly-CSharp
         m_MethodName: SetSkipAnimation
         m_Mode: 0
         m_Arguments:
@@ -50014,8 +50017,8 @@ MonoBehaviour:
   onValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130032}
+        m_TargetAssemblyTypeName: ShopDrawController, Assembly-CSharp
         m_MethodName: SetSkipAnimation
         m_Mode: 0
         m_Arguments:
@@ -50440,8 +50443,8 @@ MonoBehaviour:
   onValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130032}
+        m_TargetAssemblyTypeName: ShopDrawController, Assembly-CSharp
         m_MethodName: SetSkipAnimation
         m_Mode: 0
         m_Arguments:
@@ -50833,6 +50836,7 @@ GameObject:
   - component: {fileID: 8400120021}
   - component: {fileID: 8400120022}
   - component: {fileID: 8400120023}
+  - component: {fileID: 8400130023}
   m_Layer: 5
   m_Name: Test_Menu
   m_TagString: Untagged
@@ -50942,8 +50946,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5207518525762293751}
-        m_TargetAssemblyTypeName: LobbyWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130023}
+        m_TargetAssemblyTypeName: LobbyTestMenu, Assembly-CSharp
         m_MethodName: ToggleTestMenu
         m_Mode: 1
         m_Arguments:
@@ -51212,8 +51216,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5207518525762293751}
-        m_TargetAssemblyTypeName: LobbyWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130023}
+        m_TargetAssemblyTypeName: LobbyTestMenu, Assembly-CSharp
         m_MethodName: AddTestSilver
         m_Mode: 1
         m_Arguments:
@@ -51482,8 +51486,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5207518525762293751}
-        m_TargetAssemblyTypeName: LobbyWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130023}
+        m_TargetAssemblyTypeName: LobbyTestMenu, Assembly-CSharp
         m_MethodName: AddTestGold
         m_Mode: 1
         m_Arguments:
@@ -51752,8 +51756,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5207518525762293751}
-        m_TargetAssemblyTypeName: LobbyWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130023}
+        m_TargetAssemblyTypeName: LobbyTestMenu, Assembly-CSharp
         m_MethodName: AddTestMaterials
         m_Mode: 1
         m_Arguments:
@@ -52022,8 +52026,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5207518525762293751}
-        m_TargetAssemblyTypeName: LobbyWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130023}
+        m_TargetAssemblyTypeName: LobbyTestMenu, Assembly-CSharp
         m_MethodName: RequestAccountReset
         m_Mode: 1
         m_Arguments:
@@ -52292,8 +52296,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5207518525762293751}
-        m_TargetAssemblyTypeName: LobbyWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130023}
+        m_TargetAssemblyTypeName: LobbyTestMenu, Assembly-CSharp
         m_MethodName: ToggleTestMode
         m_Mode: 1
         m_Arguments:
@@ -53011,8 +53015,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -53205,6 +53209,8 @@ GameObject:
   - component: {fileID: 8977850075277921680}
   - component: {fileID: 7133516661458684974}
   - component: {fileID: 872917316215373490}
+  - component: {fileID: 8400130021}
+  - component: {fileID: 8400130022}
   m_Layer: 5
   m_Name: Non_Ninja
   m_TagString: Untagged
@@ -53449,8 +53455,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -54663,8 +54669,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -55235,8 +55241,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -56278,8 +56284,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -56429,8 +56435,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -57053,8 +57059,6 @@ MonoBehaviour:
   _characterWindow: {fileID: 3814815674588985450}
   _equipmentArt: {fileID: 11400000, guid: 4ec77f0250b58c2ec7b71e76150c1c54, type: 2}
   _character: {fileID: 5523228875839703884}
-  _silver: {fileID: 2498502745705504968}
-  _gold: {fileID: 3559042209054681887}
   _equipped:
   - {fileID: 2283172285163094914}
   - {fileID: 6652424193239408188}
@@ -57069,9 +57073,6 @@ MonoBehaviour:
   - {fileID: -4852159113027675666, guid: c82674211f07a934e835c69752f6b180, type: 3}
   - {fileID: 1979370087015663060, guid: c82674211f07a934e835c69752f6b180, type: 3}
   - {fileID: 2922415568497635505, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  _inventoryTemplate: {fileID: 5068547514897576909, guid: 535219b23a55ca141b0a9185056abeeb, type: 3}
-  _empty: {fileID: 214510550535369158}
-  _inventoryScroll: {fileID: 4591693146073922129}
   _equipmentPopUp: {fileID: 7017672600712205275}
   _fusion: {fileID: 821000064}
   _equipmentOverview: {fileID: 3567991039256104665}
@@ -57079,16 +57080,7 @@ MonoBehaviour:
   _fusionTab: {fileID: 821000044}
   _selectedButtonSprite: {fileID: 681004192359223901, guid: a5b278d887be7684d89730c0a2689847, type: 3}
   _unselectedButtonSprite: {fileID: 681004192359223902, guid: a5b278d887be7684d89730c0a2689847, type: 3}
-  _filterButtons:
-  - {fileID: 812000024}
-  - {fileID: 812000044}
-  - {fileID: 812000064}
-  - {fileID: 812000084}
-  - {fileID: 812000104}
-  - {fileID: 812000124}
-  - {fileID: 812000144}
-  - {fileID: 812000164}
-  - {fileID: 812000184}
+  _inventoryView: {fileID: 8400130061}
 --- !u!1 &612949930025495361
 GameObject:
   m_ObjectHideFlags: 0
@@ -57285,8 +57277,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -57511,8 +57503,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -57662,8 +57654,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -57814,8 +57806,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130032}
+        m_TargetAssemblyTypeName: ShopDrawController, Assembly-CSharp
         m_MethodName: RequestPremiumDraw
         m_Mode: 3
         m_Arguments:
@@ -58542,8 +58534,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -58693,8 +58685,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -59129,8 +59121,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -59355,8 +59347,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -59581,8 +59573,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -59732,8 +59724,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -59958,8 +59950,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -60109,8 +60101,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -60839,8 +60831,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -61019,6 +61011,7 @@ GameObject:
   - component: {fileID: 3593123578734385717}
   - component: {fileID: 804492625948718003}
   - component: {fileID: 3542305018499183879}
+  - component: {fileID: 8400130081}
   m_Layer: 5
   m_Name: TalentViewport
   m_TagString: Untagged
@@ -61342,6 +61335,7 @@ GameObject:
   - component: {fileID: 180539894887287760}
   - component: {fileID: 6928221443810134372}
   - component: {fileID: 3081655072768620533}
+  - component: {fileID: 8400130071}
   m_Layer: 5
   m_Name: Settings_PopUp
   m_TagString: Untagged
@@ -61419,12 +61413,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e8a74d3c799db04486f75ad753df686, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterSettingsPopUp
-  _bgm: {fileID: 1695576419848776082}
-  _sfx: {fileID: 391245995346075344}
-  _bgmValue: {fileID: 1595632144015804423}
-  _sfxValue: {fileID: 2644830168557364885}
-  _damageValue: {fileID: 96562903534635364}
   _status: {fileID: 7818274741629379619}
+  _audio: {fileID: 8400130071}
+  _damage: {fileID: 8400130072}
 --- !u!1 &1066640886785885164
 GameObject:
   m_ObjectHideFlags: 0
@@ -62686,8 +62677,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130032}
+        m_TargetAssemblyTypeName: ShopDrawController, Assembly-CSharp
         m_MethodName: RequestNormalDraw
         m_Mode: 3
         m_Arguments:
@@ -62924,8 +62915,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -63075,8 +63066,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -63226,8 +63217,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -63377,8 +63368,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -63666,8 +63657,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -64378,8 +64369,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -65299,8 +65290,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -65450,8 +65441,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -65492,6 +65483,7 @@ GameObject:
   - component: {fileID: 1970267395515760603}
   - component: {fileID: 5310023263659616183}
   - component: {fileID: 7985204133859713084}
+  - component: {fileID: 8400130063}
   m_Layer: 5
   m_Name: Equip
   m_TagString: Untagged
@@ -65811,8 +65803,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -66037,8 +66029,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -66504,8 +66496,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -67030,8 +67022,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -67181,8 +67173,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -67770,8 +67762,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -68353,6 +68345,7 @@ GameObject:
   - component: {fileID: 6560802233712580315}
   - component: {fileID: 295830816327008271}
   - component: {fileID: 6831222443939599442}
+  - component: {fileID: 8400130053}
   m_Layer: 5
   m_Name: SkillOverlay
   m_TagString: Untagged
@@ -69048,8 +69041,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -69827,8 +69820,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -70636,8 +70629,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -71155,8 +71148,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -73100,8 +73093,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -73365,6 +73358,8 @@ MonoBehaviour:
   _safeArea: {fileID: 429460764943242127}
   _animation: {fileID: 8884714125033749480}
   _scroll: {fileID: 5746950472914037594}
+  _transformation: {fileID: 826110004}
+  _lightning: {fileID: 826110008}
   _smoke: {fileID: 8762558942959656269}
   _revealedItem: {fileID: 7031101837007943339}
   _revealSpecialBadge: {fileID: 9058056602180678084}
@@ -73673,8 +73668,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -73974,8 +73969,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -74200,8 +74195,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -74501,8 +74496,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -75399,8 +75394,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -75550,8 +75545,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -75856,8 +75851,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -76381,8 +76376,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -76532,8 +76527,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -77421,8 +77416,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -77822,8 +77817,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: OpenExchange
         m_Mode: 3
         m_Arguments:
@@ -77955,8 +77950,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -78106,8 +78101,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -78582,8 +78577,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -78871,8 +78866,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130032}
+        m_TargetAssemblyTypeName: ShopDrawController, Assembly-CSharp
         m_MethodName: RequestPremiumDraw
         m_Mode: 3
         m_Arguments:
@@ -79004,8 +78999,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -79232,8 +79227,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -79915,8 +79910,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -80066,8 +80061,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -80584,15 +80579,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fae9f6cd9c644038b708fcacaf7900c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _silver: {fileID: 5336760464429151080}
-  _gold: {fileID: 6469366266337163455}
-  _scroll: {fileID: 5928024750622207310}
+  _list: {fileID: 8400130041}
   _entryPopUp: {fileID: 480978011519035701}
-  _mapPreviews:
-  - {fileID: 5042231791213470892, guid: 64e776de303803641978c39018e0bef6, type: 3}
-  - {fileID: 8147479066574595808, guid: 64e776de303803641978c39018e0bef6, type: 3}
-  - {fileID: -4890475400499337338, guid: 64e776de303803641978c39018e0bef6, type: 3}
-  - {fileID: -6957889897750228716, guid: 64e776de303803641978c39018e0bef6, type: 3}
 --- !u!1 &3064722051889278475
 GameObject:
   m_ObjectHideFlags: 0
@@ -80867,8 +80855,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -81217,19 +81205,8 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 6072205310858281829}
   - {fileID: 7824040829696591779}
-  _alertOverlay: {fileID: 824000003}
-  _alertMessage: {fileID: 824000010}
-  _alertConfirm: {fileID: 824000015}
-  _alertCancel: {fileID: 824000024}
-  _alertDismiss: {fileID: 824000033}
-  _alertMaterials:
-  - _icon: {fileID: 824000041}
-    _amount: {fileID: 824000045}
-  - _icon: {fileID: 824000049}
-    _amount: {fileID: 824000053}
-  - _icon: {fileID: 824000057}
-    _amount: {fileID: 824000061}
-  _alertSourceFont: {fileID: 12800000, guid: 764540375a24901499f8333e2fd6a43f, type: 3}
+  _choice: {fileID: 8400130011}
+  _notice: {fileID: 8400130012}
 --- !u!1 &3164957249539064706
 GameObject:
   m_ObjectHideFlags: 0
@@ -81351,8 +81328,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -81502,8 +81479,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -82321,8 +82298,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -82472,8 +82449,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -82699,8 +82676,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -82850,8 +82827,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -83076,8 +83053,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -83377,8 +83354,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -83664,8 +83641,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -84040,8 +84017,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -84708,8 +84685,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -85069,8 +85046,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130034}
+        m_TargetAssemblyTypeName: ShopOddsPopUp, Assembly-CSharp
         m_MethodName: ShowOdds
         m_Mode: 6
         m_Arguments:
@@ -85314,8 +85291,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -85690,8 +85667,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -85916,8 +85893,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -86039,191 +86016,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: edbac80237be4a3f9a4c9a2fe8c8e814, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _viewport: {fileID: 3542305018499183879}
-  _nodes:
-  - {fileID: 6188085620595589600}
-  - {fileID: 4034247184338401086}
-  - {fileID: 6968515592312028234}
-  - {fileID: 6407060355322341420}
-  - {fileID: 8620271520082742549}
-  - {fileID: 9161565665508886492}
-  - {fileID: 4028525233213479062}
-  - {fileID: 8635356223182180012}
-  - {fileID: 9050439491689993982}
-  - {fileID: 3323484815769690477}
-  - {fileID: 2121999978901326276}
-  - {fileID: 2734091114166720854}
-  - {fileID: 5834997545376684076}
-  - {fileID: 2486645411861902318}
-  - {fileID: 6954876455821092098}
-  - {fileID: 1162623889568547956}
-  - {fileID: 625286518988388308}
-  - {fileID: 3811366103065615965}
-  - {fileID: 7177349551533056809}
-  - {fileID: 1633254511714473493}
-  - {fileID: 3344538669178805209}
-  - {fileID: 5848000470618221043}
-  - {fileID: 2489572183726369344}
-  - {fileID: 5028155821634034242}
-  - {fileID: 8673908120015445881}
-  - {fileID: 8687953514917728568}
-  - {fileID: 823398403371141285}
-  - {fileID: 3404083109127172969}
-  - {fileID: 3157354262389596364}
-  - {fileID: 2009086922170068791}
-  - {fileID: 6380163443981073923}
-  - {fileID: 1882099743529883770}
-  - {fileID: 4064411663537980084}
-  - {fileID: 8095783687845598348}
-  - {fileID: 8300434430604417837}
-  - {fileID: 5846096308972902834}
-  - {fileID: 4323958926968486642}
-  - {fileID: 5350183049552762341}
-  - {fileID: 730746296860532080}
-  - {fileID: 8606756185795051405}
-  - {fileID: 8360110801283994516}
-  - {fileID: 1936406922832806840}
-  - {fileID: 5461481727603444391}
-  - {fileID: 5784926571338933576}
-  - {fileID: 658361805330187259}
-  - {fileID: 7205281736672431557}
-  - {fileID: 7604761974109102896}
-  - {fileID: 494286058419836844}
-  - {fileID: 7014068455283261523}
-  - {fileID: 6247935218299357344}
-  - {fileID: 6481319647629018954}
-  - {fileID: 7137811539279474951}
-  - {fileID: 3891098076965445031}
-  - {fileID: 3565175033767576368}
-  - {fileID: 7596115841929388335}
-  - {fileID: 5490919537055665659}
-  - {fileID: 5605417282414719613}
-  - {fileID: 6587639704927043719}
-  - {fileID: 3962291988380838018}
-  - {fileID: 7416636663965902239}
-  - {fileID: 5392319636642789046}
-  - {fileID: 6121752350573182139}
-  - {fileID: 1946879303220249871}
-  - {fileID: 8093599389681944652}
-  - {fileID: 1792618868173324808}
-  - {fileID: 5796430925560096660}
-  - {fileID: 9098935417210304123}
-  - {fileID: 1666292520485816326}
-  - {fileID: 2834183899531603925}
-  - {fileID: 3490638777701206877}
-  - {fileID: 1350973490031097468}
-  - {fileID: 8880176882122887459}
-  - {fileID: 2542114120729081595}
-  - {fileID: 3912012656464251860}
-  - {fileID: 7186106771543797025}
-  - {fileID: 1433819909313378270}
-  - {fileID: 1770295009335554402}
-  - {fileID: 8711567210642183238}
-  - {fileID: 3075455765502562904}
-  - {fileID: 1894512962468503358}
-  - {fileID: 2774538669454332836}
-  - {fileID: 1990854974099535541}
-  - {fileID: 6549166273168148318}
-  - {fileID: 8666498625896528988}
-  - {fileID: 1834203242487964673}
-  - {fileID: 6860946624373172840}
-  - {fileID: 3304633589102873413}
-  - {fileID: 7014586810300578108}
-  - {fileID: 4017786992518619185}
-  - {fileID: 834832740892890956}
-  - {fileID: 7865916195583852101}
-  - {fileID: 1090295729409125987}
-  - {fileID: 4034870552984179998}
-  - {fileID: 2639788237849762488}
-  - {fileID: 1634187539528277862}
-  - {fileID: 3447689082049240150}
-  - {fileID: 73553819133354829}
-  - {fileID: 8310212583573737216}
-  - {fileID: 329529361238682243}
-  - {fileID: 6706674015376832534}
-  - {fileID: 5854242727960436546}
-  - {fileID: 8734033160871774289}
-  - {fileID: 2129852827354041643}
-  - {fileID: 4156500660215226514}
-  - {fileID: 2008123732347895145}
-  - {fileID: 2915475356065938493}
-  - {fileID: 4168634878088740276}
-  - {fileID: 80298809140287515}
-  - {fileID: 4625666375549876008}
-  - {fileID: 1274911988441915637}
-  - {fileID: 8338454427925160082}
-  - {fileID: 5765306793388404764}
-  - {fileID: 2431051374264343375}
-  - {fileID: 1440139160508964462}
-  - {fileID: 5218948728782895781}
-  - {fileID: 4810472807845498360}
-  - {fileID: 6275469627080133124}
-  - {fileID: 8323538256068652470}
-  - {fileID: 8733804725519801664}
-  - {fileID: 5146076318678380392}
-  - {fileID: 8857069249600957745}
-  - {fileID: 7927557460251859493}
-  - {fileID: 7038554995612177022}
-  - {fileID: 549438967613964527}
-  - {fileID: 6678462518937448135}
-  - {fileID: 6563756086964369484}
-  - {fileID: 1841370414338053963}
-  - {fileID: 8294008356082430812}
-  - {fileID: 6036462846310756519}
-  - {fileID: 8492226252548890726}
-  - {fileID: 7211584225920427919}
-  - {fileID: 6969594341423225461}
-  - {fileID: 8066726918369277057}
-  - {fileID: 3807430869759422798}
-  - {fileID: 7188203188696462915}
-  - {fileID: 5730353473788509038}
-  - {fileID: 2011144823008194823}
-  - {fileID: 8904347554205975335}
-  - {fileID: 4568816348787317661}
-  - {fileID: 3438352243075251909}
-  - {fileID: 3659252528117203766}
-  - {fileID: 7956931525926979881}
-  - {fileID: 6724937195944209377}
-  - {fileID: 7493047761661141387}
-  - {fileID: 8909635703449210135}
-  - {fileID: 7173140438453419580}
-  - {fileID: 9068095972874827686}
-  - {fileID: 2519816448014836383}
-  - {fileID: 7341010520864397114}
-  - {fileID: 7306068426307043186}
-  - {fileID: 15775349941687650}
-  _talentIcons:
-  - {fileID: 2742337142912793494, guid: 64e776de303803641978c39018e0bef6, type: 3}
-  - {fileID: -3807385504548674171, guid: 64e776de303803641978c39018e0bef6, type: 3}
-  - {fileID: 3772536449993381713, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 2191435968497677096, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: -7622691466516870975, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 1747850876943699898, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 1447344315647697285, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 7233249449867988949, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 2597473628238513169, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: -566964471613219104, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 8965526748961866723, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 7442926186180492724, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 735171240, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
-  - {fileID: 1394853626, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
-  - {fileID: 1077434808, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
-  - {fileID: -469754525, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
-  - {fileID: -557878146, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
-  - {fileID: 7283712268983010424, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  - {fileID: 3423422840086001525, guid: c82674211f07a934e835c69752f6b180, type: 3}
-  _learnedAuraSprite: {fileID: -1585619512, guid: 580936220cbc0d04482ef1fc9b245875, type: 3}
-  _unlearnedColor: {r: 0.72, g: 0.72, b: 0.72, a: 1}
-  _silver: {fileID: 600182901036189375}
-  _gold: {fileID: 1989590621715205480}
-  _details: {fileID: 4009004115940432404}
-  _detailIcon: {fileID: 2211597564759410665}
-  _detailName: {fileID: 5958360983157743162}
-  _detailEffect: {fileID: 4819165722625535885}
-  _detailRequirements: {fileID: 1290293529530763568}
-  _detailCost: {fileID: 6839255401639585306}
-  _detailStatus: {fileID: 3565143000644322619}
-  _learn: {fileID: 1723273477553848070}
+  _tree: {fileID: 8400130081}
+  _detailsPopUp: {fileID: 8400130042}
 --- !u!1 &3692822962708085386
 GameObject:
   m_ObjectHideFlags: 0
@@ -86495,8 +86289,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -86819,6 +86613,7 @@ GameObject:
   - component: {fileID: 1739976089319858734}
   - component: {fileID: 8326013834709948162}
   - component: {fileID: 96562903534635364}
+  - component: {fileID: 8400130072}
   m_Layer: 5
   m_Name: DamageValue
   m_TagString: Untagged
@@ -88143,8 +87938,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130042}
+        m_TargetAssemblyTypeName: TalentDetailsPopUp, Assembly-CSharp
         m_MethodName: LearnSelected
         m_Mode: 1
         m_Arguments:
@@ -88429,8 +88224,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -88581,8 +88376,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -88733,8 +88528,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -88911,6 +88706,7 @@ GameObject:
   - component: {fileID: 7225693731439030987}
   - component: {fileID: 8607226428364526549}
   - component: {fileID: 3927362066900680716}
+  - component: {fileID: 8400130042}
   m_Layer: 5
   m_Name: TalentDetails
   m_TagString: Untagged
@@ -89097,8 +88893,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -89778,8 +89574,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -90141,8 +89937,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -90480,8 +90276,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -90805,8 +90601,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: OpenExchange
         m_Mode: 3
         m_Arguments:
@@ -91450,8 +91246,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -92262,8 +92058,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -92413,8 +92209,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -93348,8 +93144,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -93893,8 +93689,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130034}
+        m_TargetAssemblyTypeName: ShopOddsPopUp, Assembly-CSharp
         m_MethodName: ShowOdds
         m_Mode: 6
         m_Arguments:
@@ -94026,8 +93822,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -94389,8 +94185,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -95481,8 +95277,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -95632,8 +95428,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -96138,8 +95934,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130034}
+        m_TargetAssemblyTypeName: ShopOddsPopUp, Assembly-CSharp
         m_MethodName: CloseModal
         m_Mode: 1
         m_Arguments:
@@ -97031,8 +96827,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -97499,8 +97295,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -97864,8 +97660,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -98205,6 +98001,7 @@ GameObject:
   - component: {fileID: 534653643010107062}
   - component: {fileID: 6447125637394298100}
   - component: {fileID: 270640344935042797}
+  - component: {fileID: 8400130034}
   m_Layer: 5
   m_Name: Shop_Modal
   m_TagString: Untagged
@@ -98466,8 +98263,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -98830,8 +98627,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -98982,8 +98779,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -99209,8 +99006,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -99404,6 +99201,7 @@ GameObject:
   - component: {fileID: 8141615969198734761}
   - component: {fileID: 7780956560687802233}
   - component: {fileID: 5928024750622207310}
+  - component: {fileID: 8400130041}
   m_Layer: 5
   m_Name: StageViewport
   m_TagString: Untagged
@@ -99859,8 +99657,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -100357,6 +100155,7 @@ GameObject:
   - component: {fileID: 4947922612366870351}
   - component: {fileID: 6169433312741392800}
   - component: {fileID: 4591693146073922129}
+  - component: {fileID: 8400130061}
   m_Layer: 5
   m_Name: InventoryPanel
   m_TagString: Untagged
@@ -100574,8 +100373,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -100800,8 +100599,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -101242,8 +101041,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -101980,8 +101779,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -102644,8 +102443,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -102933,8 +102732,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -103084,8 +102883,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -103635,8 +103434,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -104086,8 +103885,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -104274,8 +104073,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -104425,8 +104224,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -104679,13 +104478,15 @@ GameObject:
   - component: {fileID: 1041698537937896486}
   - component: {fileID: 6767719870699719098}
   - component: {fileID: 4066405532614132054}
+  - component: {fileID: 8400130031}
+  - component: {fileID: 8400130032}
   m_Layer: 5
   m_Name: Shop_Window
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &7031557548830806291
 RectTransform:
   m_ObjectHideFlags: 0
@@ -104759,49 +104560,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ad841437e62e4eedbbaf2e84ad086d99, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _silver: {fileID: 7684819221526823053}
-  _gold: {fileID: 8749864431921220442}
-  _drawButtons:
-  - {fileID: 6587158379238882912}
-  - {fileID: 2373279185220427141}
-  - {fileID: 8504007130521917964}
-  - {fileID: 8447577089106642965}
-  _oddsButtons:
-  - {fileID: 9005046578288062361}
-  - {fileID: 436882909708141513}
-  _exchangeButtons:
-  - {fileID: 3993340114231235912}
-  - {fileID: 1052115132082730417}
-  - {fileID: 9161401654618866310}
-  _exchangePopup: {fileID: 825600001}
-  _exchangeQuantity: {fileID: 825600038}
-  _exchangeSummary: {fileID: 825600016}
-  _exchangeMin: {fileID: 825600025}
-  _exchangeDecrease: {fileID: 825600034}
-  _exchangeIncrease: {fileID: 825600047}
-  _exchangeMax: {fileID: 825600056}
-  _exchangeConfirm: {fileID: 825600074}
-  _exchangeCancel: {fileID: 825600065}
-  _skipAnimationToggles:
-  - {fileID: 825600091}
-  - {fileID: 825600108}
-  - {fileID: 825600125}
-  _modal: {fileID: 5114222464771598504}
-  _modalTitle: {fileID: 5554247792972256766}
-  _oddsScroll: {fileID: 7895759602590330498}
-  _oddsHeadings:
-  - {fileID: 958121360766948236}
-  - {fileID: 177646900325979612}
-  _drawPresentation: {fileID: 1270404133178449346}
-  _equipmentArt: {fileID: 11400000, guid: 4ec77f0250b58c2ec7b71e76150c1c54, type: 2}
-  _offerPrices:
-  - {fileID: 7237297440323638453}
-  - {fileID: 5298730309196395740}
-  - {fileID: 8704986733960128470}
-  - {fileID: 7731197440539969092}
-  - {fileID: 1732312019367063261}
-  - {fileID: 5982580506290807104}
-  - {fileID: 8831935866334809048}
+  _prices: {fileID: 8400130031}
+  _draw: {fileID: 8400130032}
+  _exchange: {fileID: 8400130033}
+  _odds: {fileID: 8400130034}
 --- !u!1 &5985267174755678121
 GameObject:
   m_ObjectHideFlags: 0
@@ -105358,8 +105120,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -106015,8 +105777,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -106058,6 +105820,7 @@ GameObject:
   - component: {fileID: 4713237258929742311}
   - component: {fileID: 2801250494405325435}
   - component: {fileID: 2506188176355877624}
+  - component: {fileID: 8400130004}
   m_Layer: 5
   m_Name: SceneFade
   m_TagString: Untagged
@@ -106249,31 +106012,9 @@ MonoBehaviour:
   _window: {fileID: 3814815674588985450}
   _infoPanel: {fileID: 8032636969160890352}
   _detail: {fileID: 4399058850368568236}
-  _equip: {fileID: 324993014534186449}
-  _growthButtons:
-  - {fileID: 3767634704801184583}
-  - {fileID: 7190443592131954014}
-  - {fileID: 547053921266252565}
-  _skillPanel: {fileID: 1827747257865412277}
-  _skillTitle: {fileID: 6686221304923653811}
-  _skillDescription: {fileID: 4123124656857200304}
-  _skillIcon: {fileID: 4321188108239373109}
-  _silverIcon: {fileID: -1706640960586323762, guid: df715e38db7d39444a94e783aa012a0b, type: 3}
-  _goldIcon: {fileID: 1896016330513818074, guid: 973ede6a419633344a2e4bb6289e1f4a, type: 3}
-  _fragmentIcons:
-  - {fileID: 3100000000000000034, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000035, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000036, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000037, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000038, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000039, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  _stoneIcons:
-  - {fileID: 3100000000000000040, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000041, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000042, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000043, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000044, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
-  - {fileID: 3100000000000000045, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  _growth: {fileID: 8400130052}
+  _skill: {fileID: 8400130053}
+  _equipButton: {fileID: 8400130054}
 --- !u!1 &6086465261117248855
 GameObject:
   m_ObjectHideFlags: 0
@@ -106607,8 +106348,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -108020,8 +107761,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -108322,8 +108063,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130032}
+        m_TargetAssemblyTypeName: ShopDrawController, Assembly-CSharp
         m_MethodName: RequestNormalDraw
         m_Mode: 3
         m_Arguments:
@@ -109294,8 +109035,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -110094,8 +109835,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -110519,8 +110260,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -110882,8 +110623,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -111246,8 +110987,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -111418,30 +111159,8 @@ MonoBehaviour:
     - {fileID: -4485327150078033066, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
     - {fileID: 1981945927, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
   _detail: {fileID: 1785729193850651635}
-  _slots:
-  - {fileID: 3544214933042526571}
-  - {fileID: 3924984578067065621}
-  - {fileID: 6144334868564306987}
-  - {fileID: 976076093696249381}
-  - {fileID: 7434491847801519043}
-  - {fileID: 5022872618935591286}
-  - {fileID: 4112246120104860076}
-  - {fileID: 4112246120104860065}
-  - {fileID: 4112246120104860066}
-  - {fileID: 4112246120104860071}
-  - {fileID: 4112246120104860056}
-  - {fileID: 4112246120104860061}
-  - {fileID: 4112246120104860062}
-  - {fileID: 4112246120104860051}
-  - {fileID: 4112246120104860052}
-  - {fileID: 4112246120104860041}
-  - {fileID: 4112246120104860042}
-  - {fileID: 4112246120104860047}
-  - {fileID: 4112246120104860032}
-  - {fileID: 4112246120104860037}
   _characterPopUp: {fileID: 1221226479067220162}
-  _silver: {fileID: 6633232647443278445}
-  _gold: {fileID: 5748225868827681210}
+  _inventory: {fileID: 8400130051}
 --- !u!1 &6635860501871898244
 GameObject:
   m_ObjectHideFlags: 0
@@ -111640,8 +111359,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -111934,8 +111653,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -112235,8 +111954,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -112537,8 +112256,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -113262,8 +112981,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -113413,8 +113132,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -114002,8 +113721,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -114503,8 +114222,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -115016,8 +114735,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -115168,8 +114887,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -115544,8 +115263,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -116049,18 +115768,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6fe6cb6263dd4d72954637caddcd0a31, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _characterAnimator: {fileID: 872917316215373490}
-  _characterWindow: {fileID: 3814815674588985450}
-  _silver: {fileID: 7021528385586414495}
-  _gold: {fileID: 8266726377269315656}
-  _testMenuButton: {fileID: 8400120023}
-  _testMenuPanel: {fileID: 8400120002}
-  _testModeButton: {fileID: 8400120073}
-  _testModeLabel: {fileID: 8400120077}
-  _testSilverButton: {fileID: 8400120033}
-  _testGoldButton: {fileID: 8400120043}
-  _testMaterialsButton: {fileID: 8400120053}
-  _testResetButton: {fileID: 8400120063}
+  _characterDisplay: {fileID: 8400130021}
+  _testMenu: {fileID: 8400130023}
 --- !u!1 &7209927538032232903
 GameObject:
   m_ObjectHideFlags: 0
@@ -116402,8 +116111,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -116981,8 +116690,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -117569,8 +117278,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -117945,8 +117654,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -118171,8 +117880,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -118421,6 +118130,7 @@ GameObject:
   - component: {fileID: 2177683321911827087}
   - component: {fileID: 155183155045393609}
   - component: {fileID: 324993014534186449}
+  - component: {fileID: 8400130054}
   m_Layer: 5
   m_Name: Equip
   m_TagString: Untagged
@@ -119301,8 +119011,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -119938,8 +119648,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -120076,8 +119786,8 @@ MonoBehaviour:
   _rankUpButton: {fileID: 8103700000000000014}
   _rankImage: {fileID: 5059494694420926174}
   _itemImage: {fileID: 8586137805687671024}
-  _silverIcon: {fileID: -1706640960586323762, guid: df715e38db7d39444a94e783aa012a0b, type: 3}
-  _equipmentStoneIcon: {fileID: 855070166, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  _growth: {fileID: 8400130062}
+  _equipAction: {fileID: 8400130063}
 --- !u!1 &7830785654267675010
 GameObject:
   m_ObjectHideFlags: 0
@@ -120274,8 +119984,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -121129,8 +120839,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -121245,6 +120955,8 @@ GameObject:
   - component: {fileID: 8873292443647860848}
   - component: {fileID: 5599435792794204010}
   - component: {fileID: 7297471229101565395}
+  - component: {fileID: 8400130001}
+  - component: {fileID: 8400130002}
   m_Layer: 5
   m_Name: Title_Window
   m_TagString: Untagged
@@ -121288,15 +121000,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04f9cc101b2647d393939e213a4933c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _status: {fileID: 904230218601021996}
-  _desktopPrompt: {fileID: 3233970222382348319}
-  _mobilePrompt: {fileID: 1997642611213979427}
-  _loadingBar: {fileID: 8343824233467381161}
-  _fill: {fileID: 6075125838815986093}
-  _percentage: {fileID: 2689353800369649695}
-  _fade: {fileID: 2801250494405325435}
-  _fadeAnimator: {fileID: 2506188176355877624}
-  _introAnimator: {fileID: 7297471229101565395}
+  _startInput: {fileID: 8400130001}
+  _intro: {fileID: 8400130002}
+  _loading: {fileID: 8400130003}
+  _titleFade: {fileID: 8400130004}
 --- !u!95 &7297471229101565395
 Animator:
   serializedVersion: 7
@@ -121517,8 +121224,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -121913,6 +121620,7 @@ GameObject:
   - component: {fileID: 4732815712853908095}
   - component: {fileID: 1879903256988498024}
   - component: {fileID: 7479912674692139734}
+  - component: {fileID: 8400130052}
   m_Layer: 5
   m_Name: CharacterInfoPanel
   m_TagString: Untagged
@@ -122104,8 +121812,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -122255,8 +121963,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -122407,8 +122115,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -125918,6 +125626,7 @@ GameObject:
   - component: {fileID: 8103700000000000003}
   - component: {fileID: 8103700000000000004}
   - component: {fileID: 8103700000000000005}
+  - component: {fileID: 8400130062}
   m_Layer: 5
   m_Name: LevelUp
   m_TagString: Untagged
@@ -126458,6 +126167,7 @@ GameObject:
   - component: {fileID: 8103800000000000003}
   - component: {fileID: 8103800000000000004}
   - component: {fileID: 8103800000000000005}
+  - component: {fileID: 8400130024}
   m_Layer: 5
   m_Name: StageSelectButton
   m_TagString: Untagged
@@ -126568,8 +126278,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 5207518525762293751}
-        m_TargetAssemblyTypeName: LobbyWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130024}
+        m_TargetAssemblyTypeName: LobbyNavigation, Assembly-CSharp
         m_MethodName: OpenStageSelect
         m_Mode: 1
         m_Arguments:
@@ -126913,8 +126623,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -127413,8 +127123,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -127716,8 +127426,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -127867,8 +127577,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -128580,8 +128290,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 4066405532614132054}
-        m_TargetAssemblyTypeName: ShopWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130033}
+        m_TargetAssemblyTypeName: ShopExchangePopUp, Assembly-CSharp
         m_MethodName: OpenExchange
         m_Mode: 3
         m_Arguments:
@@ -128679,6 +128389,7 @@ GameObject:
   - component: {fileID: 4934327374482443813}
   - component: {fileID: 3737194653322757795}
   - component: {fileID: 117720655550611047}
+  - component: {fileID: 8400130003}
   m_Layer: 5
   m_Name: LoadingBar
   m_TagString: Untagged
@@ -129078,8 +128789,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130042}
+        m_TargetAssemblyTypeName: TalentDetailsPopUp, Assembly-CSharp
         m_MethodName: CloseDetails
         m_Mode: 1
         m_Arguments:
@@ -129387,6 +129098,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7985595732222297496}
+  - component: {fileID: 8400130051}
   m_Layer: 5
   m_Name: Inventory
   m_TagString: Untagged
@@ -130471,8 +130183,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -130622,8 +130334,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -131135,8 +130847,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -132077,8 +131789,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -133103,6 +132815,8 @@ RectTransform:
   - {fileID: 3297813911109063536}
   - {fileID: 7201026024148082456}
   - {fileID: 3174638954948268891}
+  - {fileID: 826110002}
+  - {fileID: 826110006}
   m_Father: {fileID: 3238627487546230491}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -134043,8 +133757,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -134194,8 +133908,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -134558,8 +134272,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -135571,8 +135285,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -135873,8 +135587,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -137395,8 +137109,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8025788588925249871}
-        m_TargetAssemblyTypeName: TalentWindow, Assembly-CSharp
+      - m_Target: {fileID: 8400130081}
+        m_TargetAssemblyTypeName: TalentTreeView, Assembly-CSharp
         m_MethodName: OpenTalentDetails
         m_Mode: 3
         m_Arguments:
@@ -172008,28 +171722,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
---- !u!114 &2498502745705504968 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3985099268334137401, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 1576714697483538673}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
---- !u!114 &3559042209054681887 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2631755442215697390, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 1576714697483538673}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!224 &9104977190686596967 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7762795265048465302, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
@@ -172541,28 +172233,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
---- !u!114 &600182901036189375 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3985099268334137401, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 4546856066276603526}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
---- !u!114 &1989590621715205480 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2631755442215697390, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 4546856066276603526}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!224 &6098807014122813712 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7762795265048465302, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
@@ -172578,51 +172248,51 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 626834490242504689, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 626834490242504689, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 626834490242504689, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 108
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 626834490242504689, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -115
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1086153357357261822, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1086153357357261822, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1086153357357261822, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 756
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1086153357357261822, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -115
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4451316264808046976, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4451316264808046976, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4451316264808046976, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 972
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4451316264808046976, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -115
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6596168471267041864, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_Pivot.x
@@ -172706,35 +172376,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7274396604392169208, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7274396604392169208, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7274396604392169208, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 540
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7274396604392169208, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -115
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7461478832043663028, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7461478832043663028, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7461478832043663028, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 324
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7461478832043663028, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -115
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7515391584955017511, guid: 6d486948666dcb34b8dea768f097d370, type: 3}
       propertyPath: m_Name
@@ -173418,28 +173088,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7762795265048465302, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
   m_PrefabInstance: {fileID: 6214000425977967526}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &7021528385586414495 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3985099268334137401, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 6214000425977967526}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
---- !u!114 &8266726377269315656 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2631755442215697390, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 6214000425977967526}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &6255062896926997336
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -173858,28 +173506,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7762795265048465302, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
   m_PrefabInstance: {fileID: 6766690283507347636}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &7684819221526823053 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3985099268334137401, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 6766690283507347636}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
---- !u!114 &8749864431921220442 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2631755442215697390, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 6766690283507347636}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &6790650870880736570
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -174199,28 +173825,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7762795265048465302, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
   m_PrefabInstance: {fileID: 7728198235232721492}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5748225868827681210 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2631755442215697390, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 7728198235232721492}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
---- !u!114 &6633232647443278445 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3985099268334137401, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 7728198235232721492}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &7806059825005478610
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -174713,25 +174317,797 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 7762795265048465302, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
   m_PrefabInstance: {fileID: 9025796353042432849}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5336760464429151080 stripped
+--- !u!114 &8400130011
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3985099268334137401, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 9025796353042432849}
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 824000003}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Script: {fileID: 11500000, guid: fa6fc18d5a7f47588225e6f8390caff2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
---- !u!114 &6469366266337163455 stripped
+  m_EditorClassIdentifier: 
+  _notice: {fileID: 8400130012}
+  _confirm: {fileID: 824000015}
+  _cancel: {fileID: 824000024}
+  _materials:
+  - _icon: {fileID: 824000041}
+    _amount: {fileID: 824000045}
+  - _icon: {fileID: 824000049}
+    _amount: {fileID: 824000053}
+  - _icon: {fileID: 824000057}
+    _amount: {fileID: 824000061}
+--- !u!114 &8400130012
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2631755442215697390, guid: f5934fe97b10ab14d806b8b469cfe288, type: 3}
-  m_PrefabInstance: {fileID: 9025796353042432849}
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 824000003}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Script: {fileID: 11500000, guid: 301a441f100a42dfae7b953d1bb71282, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_EditorClassIdentifier: 
+  _alertMessage: {fileID: 824000010}
+  _alertConfirm: {fileID: 824000015}
+  _alertCancel: {fileID: 824000024}
+  _alertDismiss: {fileID: 824000033}
+  _alertMaterials:
+  - _icon: {fileID: 824000041}
+    _amount: {fileID: 824000045}
+  - _icon: {fileID: 824000049}
+    _amount: {fileID: 824000053}
+  - _icon: {fileID: 824000057}
+    _amount: {fileID: 824000061}
+  _alertSourceFont: {fileID: 12800000, guid: 764540375a24901499f8333e2fd6a43f, type: 3}
+--- !u!114 &8400130033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 825600001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89ef16fa865643018ef7ab43c882f05c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _exchangeButtons:
+  - {fileID: 3993340114231235912}
+  - {fileID: 1052115132082730417}
+  - {fileID: 9161401654618866310}
+  _exchangePopup: {fileID: 825600001}
+  _exchangeQuantity: {fileID: 825600038}
+  _exchangeSummary: {fileID: 825600016}
+  _exchangeMin: {fileID: 825600025}
+  _exchangeDecrease: {fileID: 825600034}
+  _exchangeIncrease: {fileID: 825600047}
+  _exchangeMax: {fileID: 825600056}
+  _exchangeConfirm: {fileID: 825600074}
+  _exchangeCancel: {fileID: 825600065}
+--- !u!1 &826110001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 826110002}
+  - component: {fileID: 826110003}
+  - component: {fileID: 826110004}
+  m_Layer: 5
+  m_Name: ScrollTransformation
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &826110002
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826110001}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5372277488952253181}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.15, y: 0.36}
+  m_AnchorMax: {x: 0.85, y: 0.64}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &826110003
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826110001}
+  m_CullTransparentMesh: 1
+--- !u!114 &826110004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826110001}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23386071ec354bafb2c7867a89c94960, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &826110005
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 826110006}
+  - component: {fileID: 826110007}
+  - component: {fileID: 826110008}
+  m_Layer: 5
+  m_Name: ScrollLightning
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &826110006
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826110005}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5372277488952253181}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &826110007
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826110005}
+  m_CullTransparentMesh: 1
+--- !u!114 &826110008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826110005}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9be59cf5e93646e294c16ed424cd96dc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &8400130023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8400120024}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b58937c116474e25bbb8486cd05d3dba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _lobby: {fileID: 5207518525762293751}
+  _testMenuButton: {fileID: 8400120023}
+  _testMenuPanel: {fileID: 8400120002}
+  _testModeButton: {fileID: 8400120073}
+  _testModeLabel: {fileID: 8400120077}
+  _testSilverButton: {fileID: 8400120033}
+  _testGoldButton: {fileID: 8400120043}
+  _testMaterialsButton: {fileID: 8400120053}
+  _testResetButton: {fileID: 8400120063}
+--- !u!114 &8400130021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 102580029136685763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0959222d9114adfb2416cc83b4b93c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _characterAnimator: {fileID: 872917316215373490}
+  _characterWindow: {fileID: 3814815674588985450}
+--- !u!114 &8400130022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 102580029136685763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70be8a5df64d4817ab0a06f64a170b05, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _characterAnimator: {fileID: 872917316215373490}
+--- !u!114 &8400130081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1008531876396310868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed52cd1912314c1da1914032355afa1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _viewport: {fileID: 3542305018499183879}
+  _nodes:
+  - {fileID: 6188085620595589600}
+  - {fileID: 4034247184338401086}
+  - {fileID: 6968515592312028234}
+  - {fileID: 6407060355322341420}
+  - {fileID: 8620271520082742549}
+  - {fileID: 9161565665508886492}
+  - {fileID: 4028525233213479062}
+  - {fileID: 8635356223182180012}
+  - {fileID: 9050439491689993982}
+  - {fileID: 3323484815769690477}
+  - {fileID: 2121999978901326276}
+  - {fileID: 2734091114166720854}
+  - {fileID: 5834997545376684076}
+  - {fileID: 2486645411861902318}
+  - {fileID: 6954876455821092098}
+  - {fileID: 1162623889568547956}
+  - {fileID: 625286518988388308}
+  - {fileID: 3811366103065615965}
+  - {fileID: 7177349551533056809}
+  - {fileID: 1633254511714473493}
+  - {fileID: 3344538669178805209}
+  - {fileID: 5848000470618221043}
+  - {fileID: 2489572183726369344}
+  - {fileID: 5028155821634034242}
+  - {fileID: 8673908120015445881}
+  - {fileID: 8687953514917728568}
+  - {fileID: 823398403371141285}
+  - {fileID: 3404083109127172969}
+  - {fileID: 3157354262389596364}
+  - {fileID: 2009086922170068791}
+  - {fileID: 6380163443981073923}
+  - {fileID: 1882099743529883770}
+  - {fileID: 4064411663537980084}
+  - {fileID: 8095783687845598348}
+  - {fileID: 8300434430604417837}
+  - {fileID: 5846096308972902834}
+  - {fileID: 4323958926968486642}
+  - {fileID: 5350183049552762341}
+  - {fileID: 730746296860532080}
+  - {fileID: 8606756185795051405}
+  - {fileID: 8360110801283994516}
+  - {fileID: 1936406922832806840}
+  - {fileID: 5461481727603444391}
+  - {fileID: 5784926571338933576}
+  - {fileID: 658361805330187259}
+  - {fileID: 7205281736672431557}
+  - {fileID: 7604761974109102896}
+  - {fileID: 494286058419836844}
+  - {fileID: 7014068455283261523}
+  - {fileID: 6247935218299357344}
+  - {fileID: 6481319647629018954}
+  - {fileID: 7137811539279474951}
+  - {fileID: 3891098076965445031}
+  - {fileID: 3565175033767576368}
+  - {fileID: 7596115841929388335}
+  - {fileID: 5490919537055665659}
+  - {fileID: 5605417282414719613}
+  - {fileID: 6587639704927043719}
+  - {fileID: 3962291988380838018}
+  - {fileID: 7416636663965902239}
+  - {fileID: 5392319636642789046}
+  - {fileID: 6121752350573182139}
+  - {fileID: 1946879303220249871}
+  - {fileID: 8093599389681944652}
+  - {fileID: 1792618868173324808}
+  - {fileID: 5796430925560096660}
+  - {fileID: 9098935417210304123}
+  - {fileID: 1666292520485816326}
+  - {fileID: 2834183899531603925}
+  - {fileID: 3490638777701206877}
+  - {fileID: 1350973490031097468}
+  - {fileID: 8880176882122887459}
+  - {fileID: 2542114120729081595}
+  - {fileID: 3912012656464251860}
+  - {fileID: 7186106771543797025}
+  - {fileID: 1433819909313378270}
+  - {fileID: 1770295009335554402}
+  - {fileID: 8711567210642183238}
+  - {fileID: 3075455765502562904}
+  - {fileID: 1894512962468503358}
+  - {fileID: 2774538669454332836}
+  - {fileID: 1990854974099535541}
+  - {fileID: 6549166273168148318}
+  - {fileID: 8666498625896528988}
+  - {fileID: 1834203242487964673}
+  - {fileID: 6860946624373172840}
+  - {fileID: 3304633589102873413}
+  - {fileID: 7014586810300578108}
+  - {fileID: 4017786992518619185}
+  - {fileID: 834832740892890956}
+  - {fileID: 7865916195583852101}
+  - {fileID: 1090295729409125987}
+  - {fileID: 4034870552984179998}
+  - {fileID: 2639788237849762488}
+  - {fileID: 1634187539528277862}
+  - {fileID: 3447689082049240150}
+  - {fileID: 73553819133354829}
+  - {fileID: 8310212583573737216}
+  - {fileID: 329529361238682243}
+  - {fileID: 6706674015376832534}
+  - {fileID: 5854242727960436546}
+  - {fileID: 8734033160871774289}
+  - {fileID: 2129852827354041643}
+  - {fileID: 4156500660215226514}
+  - {fileID: 2008123732347895145}
+  - {fileID: 2915475356065938493}
+  - {fileID: 4168634878088740276}
+  - {fileID: 80298809140287515}
+  - {fileID: 4625666375549876008}
+  - {fileID: 1274911988441915637}
+  - {fileID: 8338454427925160082}
+  - {fileID: 5765306793388404764}
+  - {fileID: 2431051374264343375}
+  - {fileID: 1440139160508964462}
+  - {fileID: 5218948728782895781}
+  - {fileID: 4810472807845498360}
+  - {fileID: 6275469627080133124}
+  - {fileID: 8323538256068652470}
+  - {fileID: 8733804725519801664}
+  - {fileID: 5146076318678380392}
+  - {fileID: 8857069249600957745}
+  - {fileID: 7927557460251859493}
+  - {fileID: 7038554995612177022}
+  - {fileID: 549438967613964527}
+  - {fileID: 6678462518937448135}
+  - {fileID: 6563756086964369484}
+  - {fileID: 1841370414338053963}
+  - {fileID: 8294008356082430812}
+  - {fileID: 6036462846310756519}
+  - {fileID: 8492226252548890726}
+  - {fileID: 7211584225920427919}
+  - {fileID: 6969594341423225461}
+  - {fileID: 8066726918369277057}
+  - {fileID: 3807430869759422798}
+  - {fileID: 7188203188696462915}
+  - {fileID: 5730353473788509038}
+  - {fileID: 2011144823008194823}
+  - {fileID: 8904347554205975335}
+  - {fileID: 4568816348787317661}
+  - {fileID: 3438352243075251909}
+  - {fileID: 3659252528117203766}
+  - {fileID: 7956931525926979881}
+  - {fileID: 6724937195944209377}
+  - {fileID: 7493047761661141387}
+  - {fileID: 8909635703449210135}
+  - {fileID: 7173140438453419580}
+  - {fileID: 9068095972874827686}
+  - {fileID: 2519816448014836383}
+  - {fileID: 7341010520864397114}
+  - {fileID: 7306068426307043186}
+  - {fileID: 15775349941687650}
+  _talentIcons:
+  - {fileID: 2742337142912793494, guid: 64e776de303803641978c39018e0bef6, type: 3}
+  - {fileID: -3807385504548674171, guid: 64e776de303803641978c39018e0bef6, type: 3}
+  - {fileID: 3772536449993381713, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 2191435968497677096, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: -7622691466516870975, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 1747850876943699898, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 1447344315647697285, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 7233249449867988949, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 2597473628238513169, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: -566964471613219104, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 8965526748961866723, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 7442926186180492724, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 735171240, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
+  - {fileID: 1394853626, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
+  - {fileID: 1077434808, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
+  - {fileID: -469754525, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
+  - {fileID: -557878146, guid: caba118b7d6ae5f4aafb3c96249c11f3, type: 3}
+  - {fileID: 7283712268983010424, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  - {fileID: 3423422840086001525, guid: c82674211f07a934e835c69752f6b180, type: 3}
+  _learnedAuraSprite: {fileID: -1585619512, guid: 580936220cbc0d04482ef1fc9b245875, type: 3}
+  _unlearnedColor: {r: 0.72, g: 0.72, b: 0.72, a: 1}
+--- !u!114 &8400130071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1038611049836324230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc51dccbbc9941ba899880fd106517cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _bgm: {fileID: 1695576419848776082}
+  _sfx: {fileID: 391245995346075344}
+  _bgmValue: {fileID: 1595632144015804423}
+  _sfxValue: {fileID: 2644830168557364885}
+--- !u!114 &8400130063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414230325696433493}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46bf152e660a4ffb8070848828be53fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &8400130053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827747257865412277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f5cdf9aa61c4146a509603f1fa5ba12, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _skillPanel: {fileID: 1827747257865412277}
+  _skillTitle: {fileID: 6686221304923653811}
+  _skillDescription: {fileID: 4123124656857200304}
+  _skillIcon: {fileID: 4321188108239373109}
+--- !u!114 &8400130072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3734115011900910496}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81d02e089b1d4428863432f0ec0e6c00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _damageValue: {fileID: 96562903534635364}
+--- !u!114 &8400130042
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4009004115940432404}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d58225ff35c94e8c9ff0a944e655b66f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _unlearnedColor: {r: 0.72, g: 0.72, b: 0.72, a: 1}
+  _details: {fileID: 4009004115940432404}
+  _detailIcon: {fileID: 2211597564759410665}
+  _detailName: {fileID: 5958360983157743162}
+  _detailEffect: {fileID: 4819165722625535885}
+  _detailRequirements: {fileID: 1290293529530763568}
+  _detailCost: {fileID: 6839255401639585306}
+  _detailStatus: {fileID: 3565143000644322619}
+  _learn: {fileID: 1723273477553848070}
+  _close: {fileID: 911750299981840096}
+--- !u!114 &8400130034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5114222464771598504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccb022ce7a804f418fe5a8fbc59aa83d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _oddsButtons:
+  - {fileID: 9005046578288062361}
+  - {fileID: 436882909708141513}
+  _modal: {fileID: 5114222464771598504}
+  _modalTitle: {fileID: 5554247792972256766}
+  _oddsScroll: {fileID: 7895759602590330498}
+  _oddsHeadings:
+  - {fileID: 958121360766948236}
+  - {fileID: 177646900325979612}
+  _close: {fileID: 3755472528946165249}
+  _equipmentArt: {fileID: 11400000, guid: 4ec77f0250b58c2ec7b71e76150c1c54, type: 2}
+--- !u!114 &8400130041
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5303993425011443370}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0143a1967d184f868b913ce856d0631c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _scroll: {fileID: 5928024750622207310}
+  _mapPreviews:
+  - {fileID: 5042231791213470892, guid: 64e776de303803641978c39018e0bef6, type: 3}
+  - {fileID: 8147479066574595808, guid: 64e776de303803641978c39018e0bef6, type: 3}
+  - {fileID: -4890475400499337338, guid: 64e776de303803641978c39018e0bef6, type: 3}
+  - {fileID: -6957889897750228716, guid: 64e776de303803641978c39018e0bef6, type: 3}
+--- !u!114 &8400130061
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5545437882768460294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a12c2fb7a0f4e9696cdcaa732f60f18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _inventoryTemplate: {fileID: 5068547514897576909, guid: 535219b23a55ca141b0a9185056abeeb, type: 3}
+  _empty: {fileID: 214510550535369158}
+  _inventoryScroll: {fileID: 4591693146073922129}
+  _filterButtons:
+  - {fileID: 812000024}
+  - {fileID: 812000044}
+  - {fileID: 812000064}
+  - {fileID: 812000084}
+  - {fileID: 812000104}
+  - {fileID: 812000124}
+  - {fileID: 812000144}
+  - {fileID: 812000164}
+  - {fileID: 812000184}
+  _selectedButtonSprite: {fileID: 681004192359223901, guid: a5b278d887be7684d89730c0a2689847, type: 3}
+  _unselectedButtonSprite: {fileID: 681004192359223902, guid: a5b278d887be7684d89730c0a2689847, type: 3}
+--- !u!114 &8400130031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5968661989182236096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9fb45b47a104616aa22bde4830b8c94, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _drawButtons:
+  - {fileID: 6587158379238882912}
+  - {fileID: 2373279185220427141}
+  - {fileID: 8504007130521917964}
+  - {fileID: 8447577089106642965}
+  _exchangeButtons:
+  - {fileID: 3993340114231235912}
+  - {fileID: 1052115132082730417}
+  - {fileID: 9161401654618866310}
+  _offerPrices:
+  - {fileID: 7237297440323638453}
+  - {fileID: 5298730309196395740}
+  - {fileID: 8704986733960128470}
+  - {fileID: 7731197440539969092}
+  - {fileID: 1732312019367063261}
+  - {fileID: 5982580506290807104}
+  - {fileID: 8831935866334809048}
+--- !u!114 &8400130032
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5968661989182236096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78b56656ff3749e0845b7a4e36135ffe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _drawButtons:
+  - {fileID: 6587158379238882912}
+  - {fileID: 2373279185220427141}
+  - {fileID: 8504007130521917964}
+  - {fileID: 8447577089106642965}
+  _skipAnimationToggles:
+  - {fileID: 825600091}
+  - {fileID: 825600108}
+  - {fileID: 825600125}
+  _drawPresentation: {fileID: 1270404133178449346}
+--- !u!114 &8400130004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6067719328685423217}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3df70c5639d2423bba3cd9984f681395, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _fade: {fileID: 2801250494405325435}
+  _fadeAnimator: {fileID: 2506188176355877624}
+--- !u!114 &8400130054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7630586267421412258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54d7a2561e0f4575a859d2d16f4329a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _equip: {fileID: 324993014534186449}
+--- !u!114 &8400130001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7956475303530481827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e517226ec4447e9a81e7a933cceda9a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &8400130002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7956475303530481827}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 68e17adae0934a6b98e341bb7dde8181, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _introAnimator: {fileID: 7297471229101565395}
+--- !u!114 &8400130052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8032636969160890352}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae4102cf03684132a78489fb903f71a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _growthButtons:
+  - {fileID: 3767634704801184583}
+  - {fileID: 7190443592131954014}
+  - {fileID: 547053921266252565}
+  _silverIcon: {fileID: -1706640960586323762, guid: df715e38db7d39444a94e783aa012a0b, type: 3}
+  _goldIcon: {fileID: 1896016330513818074, guid: 973ede6a419633344a2e4bb6289e1f4a, type: 3}
+  _fragmentIcons:
+  - {fileID: 3100000000000000034, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000035, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000036, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000037, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000038, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000039, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  _stoneIcons:
+  - {fileID: 3100000000000000040, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000041, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000042, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000043, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000044, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+  - {fileID: 3100000000000000045, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+--- !u!114 &8400130062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8103700000000000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ebbbffc94694eb5910dd3ab6f626066, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _silverIcon: {fileID: -1706640960586323762, guid: df715e38db7d39444a94e783aa012a0b, type: 3}
+  _equipmentStoneIcon: {fileID: 855070166, guid: fcc934ce2095466478a801fe12ddf583, type: 3}
+--- !u!114 &8400130024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8103800000000000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1f0be795b214d58af10d644c25de007, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &8400130003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8343824233467381161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02daa6208b1f4d32b8597829854c46e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _status: {fileID: 904230218601021996}
+  _desktopPrompt: {fileID: 3233970222382348319}
+  _mobilePrompt: {fileID: 1997642611213979427}
+  _fill: {fileID: 6075125838815986093}
+  _percentage: {fileID: 2689353800369649695}
+--- !u!114 &8400130051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8425684029404206985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ba29f13ffed4008af2d569c76e18d1b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _slots:
+  - {fileID: 3544214933042526571}
+  - {fileID: 3924984578067065621}
+  - {fileID: 6144334868564306987}
+  - {fileID: 976076093696249381}
+  - {fileID: 7434491847801519043}
+  - {fileID: 5022872618935591286}
+  - {fileID: 4112246120104860076}
+  - {fileID: 4112246120104860065}
+  - {fileID: 4112246120104860066}
+  - {fileID: 4112246120104860071}
+  - {fileID: 4112246120104860056}
+  - {fileID: 4112246120104860061}
+  - {fileID: 4112246120104860062}
+  - {fileID: 4112246120104860051}
+  - {fileID: 4112246120104860052}
+  - {fileID: 4112246120104860041}
+  - {fileID: 4112246120104860042}
+  - {fileID: 4112246120104860047}
+  - {fileID: 4112246120104860032}
+  - {fileID: 4112246120104860037}
